@@ -1,0 +1,718 @@
+{
+  "verified_at": "2026-12-17T14:44:23.267356+00:00",
+  "results_file": "data/eval_results_prod.json",
+  "evaluation_scope": "production_14909_chunks",
+  "total_numbers": 22,
+  "total_verified": 22,
+  "all_verified": true,
+  "claims_total": 32,
+  "claims_verified": 32,
+  "all_claims_verified": true,
+  "cases": [
+    {
+      "id": "T1",
+      "cited_pages": [
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 2,
+      "numbers_verified_on_cited_pdf_pages": 2,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 2,
+      "claims_verified": 2,
+      "claim_to_page_checks": [
+        {
+          "claim": "* **Total Non-Current Assets:** \u20b91,02,776 crore [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf#page=364)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_FY25.pdf p.364"
+          ],
+          "numbers_verified": [
+            "1,02,776"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Total Assets:** \u20b91,11,398 crore [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf#page=364)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_FY25.pdf p.364"
+          ],
+          "numbers_verified": [
+            "1,11,398"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        }
+      ],
+      "checks": [
+        {
+          "value": "1,02,776",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "1,11,398",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T1_followup",
+      "cited_pages": [
+        "agel_FY24.pdf p.416",
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 2,
+      "numbers_verified_on_cited_pdf_pages": 2,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 2,
+      "claims_verified": 2,
+      "claim_to_page_checks": [
+        {
+          "claim": "* **Consolidated Balance Sheet (from the FY24 report):** Total Assets as at March 31, 2024, were **\u20b988,538 crore** (with the comparative figure for March 31, 2023, being \u20b967,361 crore) [agel_FY24.pdf, p. 416](/api/docume",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_FY24.pdf p.416"
+          ],
+          "numbers_verified": [
+            "88,538",
+            "67,361"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Consolidated Balance Sheet comparative (from the FY25 report):** In the later reporting period, the comparative figure for Total Assets as at March 31, 2024, is restated/reported as **\u20b988,538 crore** [agel_FY25.pdf, ",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_FY25.pdf p.364"
+          ],
+          "numbers_verified": [
+            "88,538"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        }
+      ],
+      "checks": [
+        {
+          "value": "88,538",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "67,361",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "cited_pages": [
+        "agel_Q4-FY25.pdf p.21"
+      ],
+      "numbers_in_answer": 3,
+      "numbers_verified_on_cited_pdf_pages": 3,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 3,
+      "claims_verified": 3,
+      "claim_to_page_checks": [
+        {
+          "claim": "* **Full-year FY25 Total Income (for the year ended 31st March, 2025):** \u20b912,422 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_Q4-FY25.pdf p.21"
+          ],
+          "numbers_verified": [
+            "12,422"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Full-year FY25 Power Supply revenue (for the year ended 31st March, 2025):** \u20b99,495 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_Q4-FY25.pdf p.21"
+          ],
+          "numbers_verified": [
+            "9,495"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Q4-FY25 Total Income (3 months ended 31st March, 2025):** \u20b93,278 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "agel_Q4-FY25.pdf p.21"
+          ],
+          "numbers_verified": [
+            "3,278"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        }
+      ],
+      "checks": [
+        {
+          "value": "12,422",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "9,495",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "3,278",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "cited_pages": [
+        "waree_FY24.pdf p.238",
+        "waree_FY23.pdf p.182",
+        "waree_FY23.pdf p.264",
+        "waree_FY24.pdf p.148",
+        "waree_FY23.pdf p.92"
+      ],
+      "numbers_in_answer": 15,
+      "numbers_verified_on_cited_pdf_pages": 15,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 22,
+      "claims_verified": 22,
+      "claim_to_page_checks": [
+        {
+          "claim": "* **As at March 31, 2024 (reported in FY24 report):** \u20b911,493.50 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238"
+          ],
+          "numbers_verified": [
+            "11,493.50"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY24 report):** \u20b99,912.16 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238"
+          ],
+          "numbers_verified": [
+            "9,912.16"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY23 report):** \u20b99,912.16 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.182"
+          ],
+          "numbers_verified": [
+            "9,912.16"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* *Note:* The FY23 figure for Property, plant and equipment is consistent across both the FY23 and FY24 reports (no restatement difference) [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238); [waree_FY23.pd",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238",
+            "waree_FY23.pdf p.182"
+          ],
+          "numbers_verified": [],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* Originally reported: \u20b95,181.72 million [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.264"
+          ],
+          "numbers_verified": [
+            "5,181.72"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* Restatements: \u20b9466.61 million [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.264"
+          ],
+          "numbers_verified": [
+            "466.61"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* Restated Amount: \u20b95,648.33 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182); [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.182",
+            "waree_FY23.pdf p.264"
+          ],
+          "numbers_verified": [
+            "5,648.33"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2024 (reported in FY24 report):** \u20b933,006.46 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238"
+          ],
+          "numbers_verified": [
+            "33,006.46"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY24 report):** \u20b919,369.79 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238"
+          ],
+          "numbers_verified": [
+            "19,369.79"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY23 report):** \u20b919,678.37 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.182"
+          ],
+          "numbers_verified": [
+            "19,678.37"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* *Note on Comparative Difference:* The Total Non-current assets as at March 31, 2023, is reported as **\u20b919,369.79 million** in the FY24 report [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238), whereas it",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.238",
+            "waree_FY23.pdf p.182"
+          ],
+          "numbers_verified": [
+            "19,369.79",
+            "19,678.37"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2022 (reported in FY23 report):** \u20b98,932.35 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.182"
+          ],
+          "numbers_verified": [
+            "8,932.35"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2024 (reported in FY24 report):** \u20b99,529.18 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148"
+          ],
+          "numbers_verified": [
+            "9,529.18"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY24 report):** \u20b98,755.55 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148"
+          ],
+          "numbers_verified": [
+            "8,755.55"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY23 report):** \u20b98,755.55 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [
+            "8,755.55"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* *Note:* The FY23 figure is identical across both reports [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148); [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92).",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148",
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2022 (reported in FY23 report):** \u20b94,963.63 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [
+            "4,963.63"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2024 (reported in FY24 report):** \u20b930,737.38 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148"
+          ],
+          "numbers_verified": [
+            "30,737.38"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY24 report):** \u20b919,288.85 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148"
+          ],
+          "numbers_verified": [
+            "19,288.85"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2023 (reported in FY23 report):** \u20b919,288.85 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [
+            "19,288.85"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* *Note:* The FY23 standalone figure for Total non-current assets remains consistent at **\u20b919,288.85 million** across both reports [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148); [waree_FY23.pdf, p. 92]",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY24.pdf p.148",
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [
+            "19,288.85"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **As at March 31, 2022 (reported in FY23 report):** \u20b98,360.34 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "waree_FY23.pdf p.92"
+          ],
+          "numbers_verified": [
+            "8,360.34"
+          ],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        }
+      ],
+      "checks": [
+        {
+          "value": "11,493.50",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "9,912.16",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "5,181.72",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "466.61",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "5,648.33",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "33,006.46",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,369.79",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,678.37",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "8,932.35",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "9,529.18",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "8,755.55",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "4,963.63",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "30,737.38",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,288.85",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "8,360.34",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "cited_pages": [
+        "renew_FY24.pdf p.115",
+        "renew_FY24.pdf p.218"
+      ],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 3,
+      "claims_verified": 3,
+      "claim_to_page_checks": [
+        {
+          "claim": "* **Company:** ReNew Energy Global PLC [renew_FY24.pdf, p. 115](/api/documents/renew_FY24.pdf#page=115)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "renew_FY24.pdf p.115"
+          ],
+          "numbers_verified": [],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [
+            "ReNew Energy Global"
+          ],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Reporting Period:** For the year ended March 31, 2024 (FY24) [renew_FY24.pdf, p. 115](/api/documents/renew_FY24.pdf#page=115); [renew_FY24.pdf, p. 218](/api/documents/renew_FY24.pdf#page=218)",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "renew_FY24.pdf p.115",
+            "renew_FY24.pdf p.218"
+          ],
+          "numbers_verified": [],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [
+            "March 31, 2024"
+          ],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        },
+        {
+          "claim": "* **Currency and Units:** The consolidated financial statements are presented in Indian Rupees (INR) as the presentation currency, with amounts in millions (along with convenience translations in U.S. Dollars (USD) in mi",
+          "inline_page_cited": true,
+          "cited_pages": [
+            "renew_FY24.pdf p.115"
+          ],
+          "numbers_verified": [],
+          "numbers_missing_on_line_pages": [],
+          "cues_verified": [
+            "INR",
+            "USD",
+            "million"
+          ],
+          "cues_missing_on_line_pages": [],
+          "line_verified": true
+        }
+      ],
+      "checks": []
+    },
+    {
+      "id": "T5",
+      "cited_pages": [],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "claims_total": 0,
+      "claims_verified": 0,
+      "claim_to_page_checks": [],
+      "checks": []
+    }
+  ]
+}

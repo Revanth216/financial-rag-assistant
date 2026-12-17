@@ -1,0 +1,619 @@
+{
+  "evaluation_scope": "production_14909_chunks",
+  "evaluated_at": "2026-12-17T14:44:14.040Z",
+  "summary": {
+    "citations_total": 11,
+    "citations_valid_in_corpus": 11,
+    "targets_expected_total": 7,
+    "targets_cited_total": 7,
+    "avg_target_citation_coverage": 1,
+    "claim_lines_total": 32,
+    "claim_lines_cited": 32,
+    "claim_citation_rate": 1,
+    "all_inline_citations_valid": true
+  },
+  "per_case_coverage": [
+    {
+      "id": "T1",
+      "expectedTargetsCited": [
+        "agel_FY25.pdf::364"
+      ],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": 1,
+      "claimAttribution": {
+        "totalClaimLines": 2,
+        "citedClaimLines": 2,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": [
+          {
+            "claim": "* **Total Non-Current Assets:** ₹1,02,776 crore [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf#page=364)",
+            "citedPages": [
+              "agel_FY25.pdf::364"
+            ],
+            "numericTokens": [
+              "1,02,776"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Total Assets:** ₹1,11,398 crore [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf#page=364)",
+            "citedPages": [
+              "agel_FY25.pdf::364"
+            ],
+            "numericTokens": [
+              "1,11,398"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T1_followup",
+      "expectedTargetsCited": [
+        "agel_FY25.pdf::364"
+      ],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": 1,
+      "claimAttribution": {
+        "totalClaimLines": 2,
+        "citedClaimLines": 2,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": [
+          {
+            "claim": "* **Consolidated Balance Sheet (from the FY24 report):** Total Assets as at March 31, 2024, were **₹88,538 crore** (with the comparative figure for March 31, 2023, being ₹67,361 crore) [agel_FY24.pdf, p. 416](/api/docume",
+            "citedPages": [
+              "agel_FY24.pdf::416"
+            ],
+            "numericTokens": [
+              "88,538",
+              "67,361"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Consolidated Balance Sheet comparative (from the FY25 report):** In the later reporting period, the comparative figure for Total Assets as at March 31, 2024, is restated/reported as **₹88,538 crore** [agel_FY25.pdf, ",
+            "citedPages": [
+              "agel_FY25.pdf::364"
+            ],
+            "numericTokens": [
+              "88,538"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T2",
+      "expectedTargetsCited": [
+        "agel_Q4-FY25.pdf::21"
+      ],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": 1,
+      "claimAttribution": {
+        "totalClaimLines": 3,
+        "citedClaimLines": 3,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": [
+          {
+            "claim": "* **Full-year FY25 Total Income (for the year ended 31st March, 2025):** ₹12,422 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+            "citedPages": [
+              "agel_Q4-FY25.pdf::21"
+            ],
+            "numericTokens": [
+              "12,422"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Full-year FY25 Power Supply revenue (for the year ended 31st March, 2025):** ₹9,495 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+            "citedPages": [
+              "agel_Q4-FY25.pdf::21"
+            ],
+            "numericTokens": [
+              "9,495"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Q4-FY25 Total Income (3 months ended 31st March, 2025):** ₹3,278 crore [agel_Q4-FY25.pdf, p. 21](/api/documents/agel_Q4-FY25.pdf#page=21)",
+            "citedPages": [
+              "agel_Q4-FY25.pdf::21"
+            ],
+            "numericTokens": [
+              "3,278"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T3",
+      "expectedTargetsCited": [
+        "waree_FY24.pdf::238",
+        "waree_FY23.pdf::182"
+      ],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": 1,
+      "claimAttribution": {
+        "totalClaimLines": 22,
+        "citedClaimLines": 22,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": [
+          {
+            "claim": "* **As at March 31, 2024 (reported in FY24 report):** ₹11,493.50 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+            "citedPages": [
+              "waree_FY24.pdf::238"
+            ],
+            "numericTokens": [
+              "11,493.50"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY24 report):** ₹9,912.16 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+            "citedPages": [
+              "waree_FY24.pdf::238"
+            ],
+            "numericTokens": [
+              "9,912.16"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY23 report):** ₹9,912.16 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+            "citedPages": [
+              "waree_FY23.pdf::182"
+            ],
+            "numericTokens": [
+              "9,912.16"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* *Note:* The FY23 figure for Property, plant and equipment is consistent across both the FY23 and FY24 reports (no restatement difference) [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238); [waree_FY23.pd",
+            "citedPages": [
+              "waree_FY24.pdf::238",
+              "waree_FY23.pdf::182"
+            ],
+            "numericTokens": [],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* Originally reported: ₹5,181.72 million [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+            "citedPages": [
+              "waree_FY23.pdf::264"
+            ],
+            "numericTokens": [
+              "5,181.72"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* Restatements: ₹466.61 million [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+            "citedPages": [
+              "waree_FY23.pdf::264"
+            ],
+            "numericTokens": [
+              "466.61"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* Restated Amount: ₹5,648.33 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182); [waree_FY23.pdf, p. 264](/api/documents/waree_FY23.pdf#page=264)",
+            "citedPages": [
+              "waree_FY23.pdf::182",
+              "waree_FY23.pdf::264"
+            ],
+            "numericTokens": [
+              "5,648.33"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2024 (reported in FY24 report):** ₹33,006.46 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+            "citedPages": [
+              "waree_FY24.pdf::238"
+            ],
+            "numericTokens": [
+              "33,006.46"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY24 report):** ₹19,369.79 million [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238)",
+            "citedPages": [
+              "waree_FY24.pdf::238"
+            ],
+            "numericTokens": [
+              "19,369.79"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY23 report):** ₹19,678.37 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+            "citedPages": [
+              "waree_FY23.pdf::182"
+            ],
+            "numericTokens": [
+              "19,678.37"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* *Note on Comparative Difference:* The Total Non-current assets as at March 31, 2023, is reported as **₹19,369.79 million** in the FY24 report [waree_FY24.pdf, p. 238](/api/documents/waree_FY24.pdf#page=238), whereas it",
+            "citedPages": [
+              "waree_FY24.pdf::238",
+              "waree_FY23.pdf::182"
+            ],
+            "numericTokens": [
+              "19,369.79",
+              "19,678.37"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2022 (reported in FY23 report):** ₹8,932.35 million [waree_FY23.pdf, p. 182](/api/documents/waree_FY23.pdf#page=182)",
+            "citedPages": [
+              "waree_FY23.pdf::182"
+            ],
+            "numericTokens": [
+              "8,932.35"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2024 (reported in FY24 report):** ₹9,529.18 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+            "citedPages": [
+              "waree_FY24.pdf::148"
+            ],
+            "numericTokens": [
+              "9,529.18"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY24 report):** ₹8,755.55 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+            "citedPages": [
+              "waree_FY24.pdf::148"
+            ],
+            "numericTokens": [
+              "8,755.55"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY23 report):** ₹8,755.55 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+            "citedPages": [
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [
+              "8,755.55"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* *Note:* The FY23 figure is identical across both reports [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148); [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92).",
+            "citedPages": [
+              "waree_FY24.pdf::148",
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2022 (reported in FY23 report):** ₹4,963.63 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+            "citedPages": [
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [
+              "4,963.63"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2024 (reported in FY24 report):** ₹30,737.38 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+            "citedPages": [
+              "waree_FY24.pdf::148"
+            ],
+            "numericTokens": [
+              "30,737.38"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY24 report):** ₹19,288.85 million [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148)",
+            "citedPages": [
+              "waree_FY24.pdf::148"
+            ],
+            "numericTokens": [
+              "19,288.85"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2023 (reported in FY23 report):** ₹19,288.85 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+            "citedPages": [
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [
+              "19,288.85"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* *Note:* The FY23 standalone figure for Total non-current assets remains consistent at **₹19,288.85 million** across both reports [waree_FY24.pdf, p. 148](/api/documents/waree_FY24.pdf#page=148); [waree_FY23.pdf, p. 92]",
+            "citedPages": [
+              "waree_FY24.pdf::148",
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [
+              "19,288.85"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **As at March 31, 2022 (reported in FY23 report):** ₹8,360.34 million [waree_FY23.pdf, p. 92](/api/documents/waree_FY23.pdf#page=92)",
+            "citedPages": [
+              "waree_FY23.pdf::92"
+            ],
+            "numericTokens": [
+              "8,360.34"
+            ],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T4",
+      "expectedTargetsCited": [
+        "renew_FY24.pdf::218",
+        "renew_FY24.pdf::115"
+      ],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": 1,
+      "claimAttribution": {
+        "totalClaimLines": 3,
+        "citedClaimLines": 3,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": [
+          {
+            "claim": "* **Company:** ReNew Energy Global PLC [renew_FY24.pdf, p. 115](/api/documents/renew_FY24.pdf#page=115)",
+            "citedPages": [
+              "renew_FY24.pdf::115"
+            ],
+            "numericTokens": [],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Reporting Period:** For the year ended March 31, 2024 (FY24) [renew_FY24.pdf, p. 115](/api/documents/renew_FY24.pdf#page=115); [renew_FY24.pdf, p. 218](/api/documents/renew_FY24.pdf#page=218)",
+            "citedPages": [
+              "renew_FY24.pdf::115",
+              "renew_FY24.pdf::218"
+            ],
+            "numericTokens": [],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          },
+          {
+            "claim": "* **Currency and Units:** The consolidated financial statements are presented in Indian Rupees (INR) as the presentation currency, with amounts in millions (along with convenience translations in U.S. Dollars (USD) in mi",
+            "citedPages": [
+              "renew_FY24.pdf::115"
+            ],
+            "numericTokens": [],
+            "allCitedPagesInSources": true,
+            "allCitedPagesValidInCorpus": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T5",
+      "expectedTargetsCited": [],
+      "expectedTargetsUncited": [],
+      "targetCitationCoverage": 1,
+      "retrievedTargetCitationCoverage": null,
+      "claimAttribution": {
+        "totalClaimLines": 0,
+        "citedClaimLines": 0,
+        "claimCitationRate": 1,
+        "uncitedClaimLines": [],
+        "allInlineCitationsValid": true,
+        "claimPageChecks": []
+      }
+    }
+  ],
+  "citations": [
+    {
+      "caseId": "T1",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.8775,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T1_followup",
+      "chunk_id": "agel_FY24_p416_c1",
+      "source_document": "agel_FY24.pdf",
+      "page_number": 416,
+      "document_type": "text",
+      "score": 0.8809,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 602,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T1_followup",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.8762,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T2",
+      "chunk_id": "agel_Q4-FY25_p21_c0",
+      "source_document": "agel_Q4-FY25.pdf",
+      "page_number": 21,
+      "document_type": "OCR",
+      "score": 0.8628,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 50,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY24_p238_c0",
+      "source_document": "waree_FY24.pdf",
+      "page_number": 238,
+      "document_type": "text",
+      "score": 0.8444,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 348,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p182_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 182,
+      "document_type": "text",
+      "score": 0.8419,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p264_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 264,
+      "document_type": "text",
+      "score": 0.8365,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": false,
+      "documentTypeMatchesTarget": null
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY24_p148_c0",
+      "source_document": "waree_FY24.pdf",
+      "page_number": 148,
+      "document_type": "text",
+      "score": 0.8425,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 348,
+      "matchesExpectedTarget": false,
+      "documentTypeMatchesTarget": null
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p92_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 92,
+      "document_type": "text",
+      "score": 0.8396,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": false,
+      "documentTypeMatchesTarget": null
+    },
+    {
+      "caseId": "T4",
+      "chunk_id": "renew_FY24_p115_c0",
+      "source_document": "renew_FY24.pdf",
+      "page_number": 115,
+      "document_type": "text",
+      "score": 0.8276,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 244,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T4",
+      "chunk_id": "renew_FY24_p218_c1",
+      "source_document": "renew_FY24.pdf",
+      "page_number": 218,
+      "document_type": "text",
+      "score": 0.8228,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 244,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    }
+  ]
+}

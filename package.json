@@ -1,0 +1,31 @@
+{
+  "name": "financial-rag-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .tmp_test/tests/phase5_rag.test.js .tmp_test/tests/phase6_frontend.test.js .tmp_test/tests/phase7_evaluation.test.js",
+    "eval": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js",
+    "eval:dev": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js --data-dir data/dev_index --output data/eval_results_dev.json",
+    "eval:prod": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js --data-dir data --output data/eval_results_prod.json"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.8.0"
+  }
+}

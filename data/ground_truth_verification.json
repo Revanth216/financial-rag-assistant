@@ -1,0 +1,241 @@
+{
+  "verified_at": "2026-12-17T14:43:02.642730+00:00",
+  "corpus_dir": "/Users/valupadasurevanth/R2 of avaada/Assessment_Data",
+  "total_pdfs_inspected": 14,
+  "total_pages_inspected": 4718,
+  "corpus_page_counts": {
+    "agel_FY18.pdf": 168,
+    "agel_FY19.pdf": 248,
+    "agel_FY20.pdf": 141,
+    "agel_FY21.pdf": 411,
+    "agel_FY22.pdf": 540,
+    "agel_FY23.pdf": 607,
+    "agel_FY24.pdf": 602,
+    "agel_FY25.pdf": 584,
+    "agel_Q4-FY25.pdf": 50,
+    "renew_FY22.pdf": 238,
+    "renew_FY23.pdf": 245,
+    "renew_FY24.pdf": 244,
+    "waree_FY23.pdf": 292,
+    "waree_FY24.pdf": 348
+  },
+  "all_passed": true,
+  "cases": [
+    {
+      "id": "T1",
+      "category": "AGEL FY25 Financial Figures (Native Text Table)",
+      "passed": true,
+      "anchor_results": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "total_pages": 584,
+          "passed": true,
+          "matched_substrings": [
+            "ADANI GREEN ENERGY LIMITED",
+            "Consolidated Balance Sheet",
+            "March 31, 2025",
+            "crore",
+            "Total Assets",
+            "1,11,398",
+            "88,538",
+            "Total Non - Current Assets",
+            "1,02,776",
+            "74,675",
+            "76,218",
+            "59,129"
+          ],
+          "missing_substrings": [],
+          "char_count": 3746
+        }
+      ],
+      "out_of_corpus_checks": []
+    },
+    {
+      "id": "T1_followup",
+      "category": "Multi-Turn Follow-Up Resolution",
+      "passed": true,
+      "anchor_results": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "total_pages": 584,
+          "passed": true,
+          "matched_substrings": [
+            "March 31, 2024",
+            "Total Assets",
+            "88,538"
+          ],
+          "missing_substrings": [],
+          "char_count": 3746
+        },
+        {
+          "source_document": "agel_FY24.pdf",
+          "page_number": 416,
+          "total_pages": 602,
+          "passed": true,
+          "matched_substrings": [
+            "ADANI GREEN ENERGY LIMITED",
+            "Consolidated Balance Sheet",
+            "March 31, 2024",
+            "crore",
+            "Total Assets",
+            "88,538"
+          ],
+          "missing_substrings": [],
+          "char_count": 3752
+        }
+      ],
+      "out_of_corpus_checks": []
+    },
+    {
+      "id": "T2",
+      "category": "Scanned-Document OCR Extraction (AGEL Q4-FY25)",
+      "passed": true,
+      "anchor_results": [
+        {
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "total_pages": 50,
+          "passed": true,
+          "matched_substrings": [
+            "31.03.2025",
+            "Power Supply",
+            "9,495",
+            "7,735",
+            "12,422",
+            "10,521",
+            "3,278",
+            "2,636"
+          ],
+          "missing_substrings": [],
+          "char_count": 3846
+        }
+      ],
+      "out_of_corpus_checks": []
+    },
+    {
+      "id": "T3",
+      "category": "Multi-Period Comparison Across Waaree Reports",
+      "passed": true,
+      "anchor_results": [
+        {
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "total_pages": 348,
+          "passed": true,
+          "matched_substrings": [
+            "Waaree Energies Limited",
+            "Consolidated Balance Sheet as at March 31, 2024",
+            "million",
+            "Property, plant and equipment",
+            "11,493.50",
+            "9,912.16",
+            "Total non-current assets",
+            "33,006.46",
+            "19,369.79",
+            "1,128.71"
+          ],
+          "missing_substrings": [],
+          "char_count": 3739
+        },
+        {
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "total_pages": 292,
+          "passed": true,
+          "matched_substrings": [
+            "Waaree Energies Limited",
+            "Consolidated Balance Sheet as at March 31, 2023",
+            "Million",
+            "Property, plant and equipment",
+            "9,912.16",
+            "Total non-current assets",
+            "19,678.37",
+            "1,437.29"
+          ],
+          "missing_substrings": [],
+          "char_count": 4207
+        }
+      ],
+      "out_of_corpus_checks": []
+    },
+    {
+      "id": "T4",
+      "category": "ReNew Document Identification, Period & Units",
+      "passed": true,
+      "anchor_results": [
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 1,
+          "total_pages": 244,
+          "passed": true,
+          "matched_substrings": [
+            "ReNew Energy Global PLC",
+            "MARCH 31, 2024"
+          ],
+          "missing_substrings": [],
+          "char_count": 72
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "total_pages": 244,
+          "passed": true,
+          "matched_substrings": [
+            "ReNew Energy Global Plc",
+            "INR and USD amounts in millions"
+          ],
+          "missing_substrings": [],
+          "char_count": 3336
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 115,
+          "total_pages": 244,
+          "passed": true,
+          "matched_substrings": [
+            "ReNew Energy Global Plc",
+            "INR and USD amounts in millions",
+            "Indian Rupee (INR)",
+            "U.S. Dollars (USD)",
+            "March 31, 2024",
+            "83.34"
+          ],
+          "missing_substrings": [],
+          "char_count": 3996
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 218,
+          "total_pages": 244,
+          "passed": true,
+          "matched_substrings": [
+            "ReNew Energy Global Plc",
+            "year ended March 31, 2024",
+            "comparatives for the year ended March 31, 2023",
+            "USD",
+            "million"
+          ],
+          "missing_substrings": [],
+          "char_count": 3743
+        }
+      ],
+      "out_of_corpus_checks": []
+    },
+    {
+      "id": "T5",
+      "category": "Safe Refusal When Information Is Unavailable",
+      "passed": true,
+      "anchor_results": [],
+      "out_of_corpus_checks": [
+        {
+          "term": "Innovate Inc",
+          "confirmed_absent": true,
+          "hit_count": 0,
+          "hits": []
+        }
+      ]
+    }
+  ]
+}

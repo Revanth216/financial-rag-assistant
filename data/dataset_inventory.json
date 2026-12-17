@@ -1,0 +1,1759 @@
+{
+  "generated_at_epoch": 1797495143,
+  "elapsed_seconds": 35.28,
+  "input_directory": "/Users/valupadasurevanth/R2 of avaada/Assessment_Data",
+  "summary": {
+    "total_files_enumerated": 14,
+    "pdf_files_count": 14,
+    "image_files_count": 0,
+    "unsupported_files_count": 0,
+    "hidden_system_files_ignored": 0,
+    "ok_pdf_count": 14,
+    "failed_or_encrypted_pdf_count": 0,
+    "total_size_bytes": 122113516,
+    "total_size_mb": 116.457,
+    "total_pages": 4718,
+    "total_raw_chars": 14171766,
+    "total_stripped_chars": 13809947,
+    "total_alnum_chars": 10918305,
+    "total_words": 2264095,
+    "total_cid_or_garbled_hits": 0,
+    "page_classification_totals": {
+      "native_text": 4622,
+      "garbled_text_ocr_candidate": 0,
+      "low_text_image_page": 52,
+      "low_text_no_image": 18,
+      "scanned_or_image_only": 7,
+      "blank_or_minimal": 19
+    }
+  },
+  "storage_decision_gate_projections": {
+    "basis_total_stripped_chars": 13809947,
+    "basis_total_raw_chars": 14171766,
+    "vercel_limits": {
+      "serverless_function_unzipped_max_mb": 250,
+      "deployment_upload_compressed_max_mb": 50,
+      "function_memory_mb_range": "1024-3008",
+      "cold_start_note": "Large JSON files loaded into Node.js V8 heap incur ~2-4x memory expansion during JSON.parse and add cold-start latency."
+    },
+    "regimes": [
+      {
+        "name": "baseline_900_150",
+        "description": "Plan Section 5 baseline: 900 chars target, 150-char overlap (~750 stride)",
+        "target_chars": 900,
+        "overlap_chars": 150,
+        "effective_stride": 750,
+        "estimated_chunk_count": 18414,
+        "text_and_metadata_only_mb": 23.71,
+        "formats": [
+          {
+            "format": "json_768d_full_float (~11 B/dim)",
+            "uncompressed_mb": 172.06,
+            "estimated_gzip_mb": 72.27,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": false
+          },
+          {
+            "format": "json_768d_5dec_rounded (~8 B/dim)",
+            "uncompressed_mb": 131.6,
+            "estimated_gzip_mb": 55.27,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": false
+          },
+          {
+            "format": "binary_float32_768d + meta_json",
+            "uncompressed_mb": 77.65,
+            "estimated_gzip_mb": 55.91,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": false
+          },
+          {
+            "format": "json_3072d_full_float (~11 B/dim)",
+            "uncompressed_mb": 617.13,
+            "estimated_gzip_mb": 259.19,
+            "fits_vercel_250mb_unzipped": false,
+            "fits_vercel_50mb_compressed": false
+          },
+          {
+            "format": "binary_float32_3072d + meta_json",
+            "uncompressed_mb": 239.5,
+            "estimated_gzip_mb": 172.44,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": false
+          }
+        ]
+      },
+      {
+        "name": "larger_1500_200",
+        "description": "Larger financial-report chunks: 1,500 chars target, 200-char overlap (~1,300 stride)",
+        "target_chars": 1500,
+        "overlap_chars": 200,
+        "effective_stride": 1300,
+        "estimated_chunk_count": 10624,
+        "text_and_metadata_only_mb": 19.76,
+        "formats": [
+          {
+            "format": "json_768d_full_float (~11 B/dim)",
+            "uncompressed_mb": 105.35,
+            "estimated_gzip_mb": 44.25,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": true
+          },
+          {
+            "format": "json_768d_5dec_rounded (~8 B/dim)",
+            "uncompressed_mb": 82.01,
+            "estimated_gzip_mb": 34.44,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": true
+          },
+          {
+            "format": "binary_float32_768d + meta_json",
+            "uncompressed_mb": 50.88,
+            "estimated_gzip_mb": 36.63,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": true
+          },
+          {
+            "format": "json_3072d_full_float (~11 B/dim)",
+            "uncompressed_mb": 362.13,
+            "estimated_gzip_mb": 152.09,
+            "fits_vercel_250mb_unzipped": false,
+            "fits_vercel_50mb_compressed": false
+          },
+          {
+            "format": "binary_float32_3072d + meta_json",
+            "uncompressed_mb": 144.26,
+            "estimated_gzip_mb": 103.87,
+            "fits_vercel_250mb_unzipped": true,
+            "fits_vercel_50mb_compressed": false
+          }
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "filename": "agel_FY18.pdf",
+      "relative_path": "agel_FY18.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 2933395,
+      "file_size_mb": 2.798,
+      "sha256": "1bffd0ddcd773fa2220b54ae6f8a5dfc31a47ce57b9e1126dcab6a33c59c7c24",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY18",
+      "status": "ok",
+      "error": null,
+      "page_count": 168,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093313"
+      },
+      "total_raw_chars": 506111,
+      "total_stripped_chars": 488024,
+      "total_alnum_chars": 390519,
+      "total_words": 75818,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 5045,
+        "mean": 2324.52,
+        "median": 2151.5
+      },
+      "page_classification_counts": {
+        "native_text": 159,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 4,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 2,
+        "blank_or_minimal": 3
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 4,
+          "first_25_pages": [
+            1,
+            17,
+            21,
+            25
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 2,
+          "first_25_pages": [
+            167,
+            168
+          ]
+        },
+        "blank_or_minimal": {
+          "count": 3,
+          "first_25_pages": [
+            164,
+            165,
+            166
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 91,
+      "financial_statement_candidate_pages": [
+        2,
+        4,
+        5,
+        9,
+        11,
+        15,
+        33,
+        34,
+        35,
+        36,
+        51,
+        52,
+        53,
+        55,
+        56,
+        58,
+        59,
+        61,
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        74,
+        78,
+        80,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "first_two_pages_snippet": "[Page 1] Adani Green Energy Limited [Page 2] Corporate Overview 2 Our Identity 6 Key Projects 7 Financial Performance 8 Chairman\u2019s Perspective 10 CEO\u2019s Message 12 Leading with Strong Track Record 14 Growing with Robust Operations 16 Sustaining with Steady Offtake 18 Moving towards Better Technology 20 Growing with Long-term Opportunity 22 Growing with our People 24 Growing with Inclusion 30 Corporate Information Statutory Reports 32 Directors\u2019 Report and Annexure Financial Statements 50 Standalone 94 Consolidated 146 Notice CONTENTS Find more online To learn more about Adani Green Energy Limited, to register to receive our news, or to explore opportunities to join us, please visit www.adanirenewables.com Growth in FY 2017-18 On Consolidated basis 868 73.05% Revenue (C in Crores) 12,063 95."
+    },
+    {
+      "filename": "agel_FY19.pdf",
+      "relative_path": "agel_FY19.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 4961462,
+      "file_size_mb": 4.732,
+      "sha256": "3aae9cfd631ec2bef0a483f8f9b65c64e63ab11d7467de255bf6aba4054e8b7c",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY19",
+      "status": "ok",
+      "error": null,
+      "page_count": 248,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093254"
+      },
+      "total_raw_chars": 748503,
+      "total_stripped_chars": 722662,
+      "total_alnum_chars": 578292,
+      "total_words": 111811,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 5452,
+        "mean": 2331.82,
+        "median": 2156.0
+      },
+      "page_classification_counts": {
+        "native_text": 245,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 2
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 2,
+          "first_25_pages": [
+            227,
+            246
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 140,
+      "financial_statement_candidate_pages": [
+        2,
+        3,
+        8,
+        12,
+        13,
+        17,
+        20,
+        21,
+        39,
+        40,
+        41,
+        42,
+        43,
+        51,
+        59,
+        65,
+        79,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "first_two_pages_snippet": "[Page 1] Renewables Adani Green Energy Limited Annual Report 2018-19 [Page 2] Corporate Review Statutory Reports Financial Statements Find more online www.adanigreenenergy.com Introducing Adani Green Energy Limited Pan-India Portfolio Marquee Projects AGEL Competitive Advantages Operational Highlights Financial Highlights Chairman\u2019s Review CEO\u2019s Message Megatrends Strategic Priorities Robust Project Execution Growing with Efficient Operations Harnessing Technology and Digitalisation for Operational Excellence People Environment Corporate Social Responsibility Corporate Information 2 4 5 6 8 10 12 14 16 18 20 22 24 26 28 30 36 100 159 226 38 58 66 90 Directors\u2019 Report Management Discussion and Analysis Corporate Governance Report Business Responsibility Report Standalone Consolidated Notice"
+    },
+    {
+      "filename": "agel_FY20.pdf",
+      "relative_path": "agel_FY20.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 5240313,
+      "file_size_mb": 4.998,
+      "sha256": "25ac91cc1264d0f7a050659c69b938e8a6d6a8fee54c2b7616603cbd440ecfdf",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY20",
+      "status": "ok",
+      "error": null,
+      "page_count": 141,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093153"
+      },
+      "total_raw_chars": 886836,
+      "total_stripped_chars": 858826,
+      "total_alnum_chars": 691992,
+      "total_words": 131891,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 78,
+        "max": 8957,
+        "mean": 4907.74,
+        "median": 4667
+      },
+      "page_classification_counts": {
+        "native_text": 140,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 0
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 0,
+          "first_25_pages": []
+        }
+      },
+      "financial_statement_candidate_count": 93,
+      "financial_statement_candidate_pages": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        32,
+        33,
+        39,
+        43,
+        47,
+        54,
+        58,
+        59,
+        60,
+        61,
+        62,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "first_two_pages_snippet": "[Page 1] Reshaping a Sustainable Energy Future Adani Green Energy Limited Integrated Report 2019-20 [Page 2] The world is taking significant strides towards a \u2018low carbon\u2019 future, and renewable energy is playing a key role in powering that transition. `2,549 crore Revenue P50-P90 CUF Solar generation 53,437 Total training hours `1,782 crore EBITDA 98.30 % Grid availability 50 % Independent Directors `787 crore Cash Profit 98.90 % Plant availability `8.52 million CSR investment 5.39 X Net Debt*/EBITDA Sovereign - 71 % (on fully built-up basis) Counterparty profile 4 million tonnes CO2 Emissions avoided As one of the most influential economies globally, India too is witnessing a paradigm shift in meeting its energy demand \u2013 from conventional, fossil fuel based energy sources to renewables. T"
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "relative_path": "agel_FY21.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 11609734,
+      "file_size_mb": 11.072,
+      "sha256": "3cbe9350aa995349b07746f5e3baaeee0e55b8f04adf40c1a841d6c8e9f27f98",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY21",
+      "status": "ok",
+      "error": null,
+      "page_count": 411,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093123"
+      },
+      "total_raw_chars": 1078568,
+      "total_stripped_chars": 1041675,
+      "total_alnum_chars": 842122,
+      "total_words": 164518,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4386,
+        "mean": 2048.96,
+        "median": 1986
+      },
+      "page_classification_counts": {
+        "native_text": 396,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 7,
+        "low_text_no_image": 5,
+        "scanned_or_image_only": 2,
+        "blank_or_minimal": 1
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 7,
+          "first_25_pages": [
+            22,
+            39,
+            44,
+            59,
+            115,
+            121,
+            129
+          ]
+        },
+        "low_text_no_image": {
+          "count": 5,
+          "first_25_pages": [
+            4,
+            16,
+            108,
+            140,
+            286
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 2,
+          "first_25_pages": [
+            11,
+            27
+          ]
+        },
+        "blank_or_minimal": {
+          "count": 1,
+          "first_25_pages": [
+            411
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 200,
+      "financial_statement_candidate_pages": [
+        2,
+        6,
+        21,
+        23,
+        24,
+        29,
+        37,
+        38,
+        45,
+        48,
+        49,
+        55,
+        60,
+        61,
+        63,
+        64,
+        71,
+        72,
+        75,
+        76,
+        79,
+        82,
+        86,
+        94,
+        97,
+        98,
+        100,
+        106,
+        107,
+        122,
+        135,
+        142,
+        143,
+        146,
+        147,
+        157,
+        158,
+        163,
+        178,
+        187
+      ],
+      "first_two_pages_snippet": "[Page 1] Adani Green Energy Limited Integrated Annual Report 2020-21 Our Company aspires to become the world\u2019s largest solar power company by 2025 and the largest renewable power company by 2030 [Page 2] About this report This is Adani Green Energy Limited\u2019s (AGEL) second Integrated Annual Report. The report is intended to provide our stakeholder family with a comprehensively transparent insight into our aspirations and initiatives. This Integrated Report has been influenced by the reporting principles of the International Integrated Reporting Council\u2019s (IIRC) International <IR> Integrated Reporting Framework. The AGEL Integrated Report FY 20-21 provides an insight into the Company\u2019s multi-dimensional value-creation business model, comprising tangible and intangible, financial and non-fina"
+    },
+    {
+      "filename": "agel_FY22.pdf",
+      "relative_path": "agel_FY22.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 24476111,
+      "file_size_mb": 23.342,
+      "sha256": "4ea943d5eafa31ff0fb4cb29b4532612f7df6ad651fc06500c393f934961d67b",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY22",
+      "status": "ok",
+      "error": null,
+      "page_count": 540,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711092922"
+      },
+      "total_raw_chars": 1354577,
+      "total_stripped_chars": 1318206,
+      "total_alnum_chars": 1064983,
+      "total_words": 207019,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4258,
+        "mean": 1972.19,
+        "median": 1868.5
+      },
+      "page_classification_counts": {
+        "native_text": 529,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 7,
+        "low_text_no_image": 2,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 2
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 7,
+          "first_25_pages": [
+            4,
+            43,
+            44,
+            57,
+            74,
+            81,
+            88
+          ]
+        },
+        "low_text_no_image": {
+          "count": 2,
+          "first_25_pages": [
+            3,
+            268
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 2,
+          "first_25_pages": [
+            539,
+            540
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 273,
+      "financial_statement_candidate_pages": [
+        2,
+        12,
+        15,
+        16,
+        19,
+        21,
+        27,
+        48,
+        51,
+        53,
+        54,
+        58,
+        60,
+        61,
+        67,
+        68,
+        76,
+        77,
+        78,
+        79,
+        86,
+        87,
+        92,
+        96,
+        97,
+        102,
+        103,
+        110,
+        111,
+        116,
+        122,
+        123,
+        126,
+        128,
+        139,
+        140,
+        145,
+        155,
+        168,
+        169
+      ],
+      "first_two_pages_snippet": "[Page 1] Adani Green Energy Limited Integrated Annual Report 2021-22 Our vision is to commission 25 GW of renewable energy capacity by 2025 and have a 45 GW portfolio by 2030, reinforcing our commitment to retain our presence among the largest renewable energy companies in the world [Page 2] About this report This is Adani Green Energy Limited\u2019s (AGEL) third Integrated Annual Report. The report is intended to provide our stakeholder family with a comprehensively transparent insight into our aspirations and initiatives. This Integrated Report has been influenced by the reporting principles of the International Integrated Reporting Council\u2019s (IIRC) International <IR> Integrated Reporting Framework. The AGEL Integrated Report 2021-22 provides an insight into the Company\u2019s multi-dimensional va"
+    },
+    {
+      "filename": "agel_FY23.pdf",
+      "relative_path": "agel_FY23.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 7899468,
+      "file_size_mb": 7.534,
+      "sha256": "b1e9d1d273a854d014d6327899f82d4ecc18ad27c004023bf7ec3abf2d5c1416",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY23",
+      "status": "ok",
+      "error": null,
+      "page_count": 607,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711092838"
+      },
+      "total_raw_chars": 1563685,
+      "total_stripped_chars": 1513166,
+      "total_alnum_chars": 1222048,
+      "total_words": 237743,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4339,
+        "mean": 2013.26,
+        "median": 1884
+      },
+      "page_classification_counts": {
+        "native_text": 586,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 19,
+        "low_text_no_image": 1,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 1
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 19,
+          "first_25_pages": [
+            4,
+            5,
+            10,
+            12,
+            19,
+            23,
+            29,
+            31,
+            42,
+            43,
+            50,
+            51,
+            69,
+            70,
+            79,
+            87,
+            95,
+            111,
+            125
+          ]
+        },
+        "low_text_no_image": {
+          "count": 1,
+          "first_25_pages": [
+            390
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 1,
+          "first_25_pages": [
+            607
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 305,
+      "financial_statement_candidate_pages": [
+        2,
+        17,
+        26,
+        37,
+        39,
+        40,
+        48,
+        49,
+        54,
+        55,
+        57,
+        58,
+        60,
+        61,
+        63,
+        75,
+        82,
+        86,
+        97,
+        100,
+        102,
+        123,
+        130,
+        140,
+        151,
+        152,
+        153,
+        155,
+        159,
+        160,
+        170,
+        171,
+        172,
+        179,
+        181,
+        193,
+        210,
+        214,
+        215,
+        239
+      ],
+      "first_two_pages_snippet": "[Page 1] Adani Green Energy Limited Integrated Annual Report 2022-23 BUILDING A BETTER TOMORROW Leading to a future powered by renewable energy [Page 2] Building a Better Tomorrow The Adani Group\u2019s Annual Report for the year FY 2022-23 presents a growth narrative powered by sustainable infrastructure and building a better future for the world around sustainable practices. This positioning reflects our Chairman\u2019s vision of long-term growth. From humble origins, the Adani Group has evolved into India\u2019s largest infrastructure platform (outside of the government) with a focus on renewable energy and sustainable development. The Group\u2019s efforts have also contributed to the formulation of policies that offer renewable power options to consumers across India, making it available, affordable and a"
+    },
+    {
+      "filename": "agel_FY24.pdf",
+      "relative_path": "agel_FY24.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 13877936,
+      "file_size_mb": 13.235,
+      "sha256": "edd0e0f76202350184da02a7ab3c32605d52067276d640ec1d379a69a655dcbc",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY24",
+      "status": "ok",
+      "error": null,
+      "page_count": 602,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711092607"
+      },
+      "total_raw_chars": 1626685,
+      "total_stripped_chars": 1571966,
+      "total_alnum_chars": 1265678,
+      "total_words": 247405,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4443,
+        "mean": 2102.46,
+        "median": 1940.0
+      },
+      "page_classification_counts": {
+        "native_text": 594,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 4,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 1,
+        "blank_or_minimal": 3
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 4,
+          "first_25_pages": [
+            18,
+            26,
+            58,
+            88
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "blank_or_minimal": {
+          "count": 3,
+          "first_25_pages": [
+            2,
+            3,
+            601
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 352,
+      "financial_statement_candidate_pages": [
+        9,
+        15,
+        16,
+        24,
+        27,
+        33,
+        34,
+        38,
+        47,
+        48,
+        51,
+        52,
+        53,
+        61,
+        78,
+        85,
+        86,
+        129,
+        145,
+        146,
+        148,
+        149,
+        152,
+        153,
+        165,
+        166,
+        174,
+        176,
+        180,
+        199,
+        212,
+        214,
+        215,
+        222,
+        223,
+        227,
+        228,
+        256,
+        257,
+        258
+      ],
+      "first_two_pages_snippet": "[Page 1]  [Page 2] "
+    },
+    {
+      "filename": "agel_FY25.pdf",
+      "relative_path": "agel_FY25.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 12370520,
+      "file_size_mb": 11.797,
+      "sha256": "26400bd6ae2c3e12cf4c88943f2db3e6c91f37a53382f61abab55f14bb0b8e2d",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "FY25",
+      "status": "ok",
+      "error": null,
+      "page_count": 584,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711092819"
+      },
+      "total_raw_chars": 1875569,
+      "total_stripped_chars": 1816393,
+      "total_alnum_chars": 1468265,
+      "total_words": 287547,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 8002,
+        "mean": 2514.15,
+        "median": 2292.0
+      },
+      "page_classification_counts": {
+        "native_text": 582,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 1
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            14
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 1,
+          "first_25_pages": [
+            583
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 391,
+      "financial_statement_candidate_pages": [
+        4,
+        11,
+        12,
+        13,
+        20,
+        21,
+        24,
+        26,
+        28,
+        30,
+        32,
+        37,
+        47,
+        82,
+        83,
+        84,
+        86,
+        90,
+        91,
+        100,
+        101,
+        106,
+        109,
+        110,
+        129,
+        141,
+        144,
+        145,
+        150,
+        151,
+        155,
+        156,
+        158,
+        192,
+        193,
+        194,
+        196,
+        199,
+        216,
+        217
+      ],
+      "first_two_pages_snippet": "[Page 1] STRENGTH WITH RESILIENCE Adani Green Energy Limited Integrated Annual Report 2024-25 Solar-Wind Hybrid Energy Storage Solar Wind Renewables [Page 2] Strength is what we strive for With a deep sense of responsibility and a commitment to sustained development, we have built a core infrastructure platform \u2013 one that grows alongside India and contributes meaningfully to its progress. Our approach sets new industry benchmarks through scale, strategic capital deployment, innovative project development, and rapid execution. All of this while ensuring that our expansion remains responsible, sustainable, and inclusive, benefiting not just our stakeholders but the nation as a whole. Resilience defines us Our \u2018Hum Karke Dikhate Hain\u2019 spirit gives us the strength to navigate challenges with d"
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "relative_path": "agel_Q4-FY25.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 3448273,
+      "file_size_mb": 3.289,
+      "sha256": "b056d19cd10c12ab5a1f6c8de1e3cb47944d96c8b4165dcd523213e59039b44a",
+      "inferred_company": "Adani Green Energy Limited (AGEL)",
+      "inferred_period": "Q4-FY25",
+      "status": "ok",
+      "error": null,
+      "page_count": 50,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711092703"
+      },
+      "total_raw_chars": 146615,
+      "total_stripped_chars": 142365,
+      "total_alnum_chars": 114343,
+      "total_words": 22107,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 544,
+        "max": 3666,
+        "mean": 2286.86,
+        "median": 2325.5
+      },
+      "page_classification_counts": {
+        "native_text": 50,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 0,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 0
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 0,
+          "first_25_pages": []
+        }
+      },
+      "financial_statement_candidate_count": 32,
+      "financial_statement_candidate_pages": [
+        1,
+        11,
+        12,
+        13,
+        14,
+        16,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50
+      ],
+      "first_two_pages_snippet": "[Page 1] Adani Green Energy Limited Tel +91 79 2555 5555 \u201cAdani Corporate House\u201d, Shantigram, Fax +91 79 2555 5500 Nr. Vaishno Devi Circle, S G Highway, investor.agel@adani.com Khodiyar, www.adanigreenenergy.com Ahmedabad \u2013 382 421 Gujarat, India CIN: L40106GJ2015PLC082007 Registered Office: \u201cAdani Corporate House\u201d, Shantigram, Nr. Vaishno Devi Circle, S G Highway, Khodiyar, Ahmedabad \u2013 382 421, Gujarat, India Date: April 28, 2025 To BSE Limited The National Stock Exchange of India Limited P J Towers, \u201cExchange Plaza\u201d, Dalal Street, Bandra \u2013 Kurla Complex, Mumbai \u2013 400 001 Bandra (E), Mumbai \u2013 400 051 Scrip Code: 541450 Scrip Code: ADANIGREEN Dear Sir/ Madam, Sub: Outcome of Board Meeting held on April 28, 2025 and submission of Audited Financial Results (Standalone and Consolidated) for t"
+    },
+    {
+      "filename": "renew_FY22.pdf",
+      "relative_path": "renew_FY22.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 2458174,
+      "file_size_mb": 2.344,
+      "sha256": "93dd93edbcb29509e5af9c0f2c759325cecccd3361777d3ecbb46c3fdd094a4c",
+      "inferred_company": "ReNew Energy Global Plc / ReNew",
+      "inferred_period": "FY22",
+      "status": "ok",
+      "error": null,
+      "page_count": 238,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093707"
+      },
+      "total_raw_chars": 871904,
+      "total_stripped_chars": 871666,
+      "total_alnum_chars": 634244,
+      "total_words": 169008,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4862,
+        "mean": 2664.89,
+        "median": 2630.0
+      },
+      "page_classification_counts": {
+        "native_text": 236,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 0,
+        "scanned_or_image_only": 1,
+        "blank_or_minimal": 0
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "low_text_no_image": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "scanned_or_image_only": {
+          "count": 1,
+          "first_25_pages": [
+            238
+          ]
+        },
+        "blank_or_minimal": {
+          "count": 0,
+          "first_25_pages": []
+        }
+      },
+      "financial_statement_candidate_count": 179,
+      "financial_statement_candidate_pages": [
+        3,
+        5,
+        8,
+        11,
+        15,
+        16,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        31,
+        32,
+        33,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        46,
+        47,
+        48,
+        49,
+        52,
+        53,
+        54,
+        61,
+        63,
+        64,
+        67,
+        68,
+        69,
+        78,
+        80,
+        84
+      ],
+      "first_two_pages_snippet": "[Page 1] ReNew POWER ReNew Energy Global PLC Annual Report and Accounts for period ended March 31, 2022 ReNe ew [Page 2] ReNew Energy Global PLC Square, London, England, SW1Y 4LB and incorporated in England and Wales with company number 13220321)"
+    },
+    {
+      "filename": "renew_FY23.pdf",
+      "relative_path": "renew_FY23.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 11455541,
+      "file_size_mb": 10.925,
+      "sha256": "c9bea9702e0de973161492862dceb328ee4a810cace8a4178254129e8c5b1de7",
+      "inferred_company": "ReNew Energy Global Plc / ReNew",
+      "inferred_period": "FY23",
+      "status": "ok",
+      "error": null,
+      "page_count": 245,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093656"
+      },
+      "total_raw_chars": 886542,
+      "total_stripped_chars": 886297,
+      "total_alnum_chars": 639402,
+      "total_words": 174114,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 68,
+        "max": 4843,
+        "mean": 2609.8,
+        "median": 2604
+      },
+      "page_classification_counts": {
+        "native_text": 243,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 1,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 0
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "low_text_no_image": {
+          "count": 1,
+          "first_25_pages": [
+            245
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 0,
+          "first_25_pages": []
+        }
+      },
+      "financial_statement_candidate_count": 177,
+      "financial_statement_candidate_pages": [
+        2,
+        6,
+        9,
+        10,
+        15,
+        16,
+        19,
+        20,
+        21,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        37,
+        39,
+        40,
+        42,
+        43,
+        44,
+        48,
+        49,
+        57,
+        58,
+        62,
+        63,
+        65,
+        66,
+        69,
+        70,
+        71,
+        72,
+        74,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "first_two_pages_snippet": "[Page 1] ReNew Energy Global PLC Annual Report and Accounts for period ended March 31, 2023 [Page 2] INDEX Sl No. Contents Page No. 1. Strategic Report (including section 172 statement) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 2. Directors\u2019 Report. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55 3. Directors\u2019 Remuneration Report. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63 4. Independent Auditor\u2019s Report to the members . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . F-1 5. Consolidated Financial Statements and notes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+    },
+    {
+      "filename": "renew_FY24.pdf",
+      "relative_path": "renew_FY24.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 5572193,
+      "file_size_mb": 5.314,
+      "sha256": "e8e7dab6db353c9b29c455be009d9e58624320dcbe00daa265fa2aeaeb50ee31",
+      "inferred_company": "ReNew Energy Global Plc / ReNew",
+      "inferred_period": "FY24",
+      "status": "ok",
+      "error": null,
+      "page_count": 244,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093643"
+      },
+      "total_raw_chars": 897357,
+      "total_stripped_chars": 896824,
+      "total_alnum_chars": 654449,
+      "total_words": 172749,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4803,
+        "mean": 2682.17,
+        "median": 2753.5
+      },
+      "page_classification_counts": {
+        "native_text": 235,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 6,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 2
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            1
+          ]
+        },
+        "low_text_no_image": {
+          "count": 6,
+          "first_25_pages": [
+            4,
+            96,
+            240,
+            241,
+            242,
+            244
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 2,
+          "first_25_pages": [
+            2,
+            243
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 175,
+      "financial_statement_candidate_pages": [
+        3,
+        8,
+        12,
+        15,
+        18,
+        19,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        68,
+        69
+      ],
+      "first_two_pages_snippet": "[Page 1] ReNew Energy Global PLC ANNUAL REPORT FOR PERIOD ENDED MARCH 31, 2024 [Page 2] "
+    },
+    {
+      "filename": "waree_FY23.pdf",
+      "relative_path": "waree_FY23.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 5989285,
+      "file_size_mb": 5.712,
+      "sha256": "bcc60ac683f66aa9f79fb46acc3d1761f230c826b0158a8938f4245768c4e907",
+      "inferred_company": "Waaree Energies Limited",
+      "inferred_period": "FY23",
+      "status": "ok",
+      "error": null,
+      "page_count": 292,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711094116"
+      },
+      "total_raw_chars": 854493,
+      "total_stripped_chars": 831054,
+      "total_alnum_chars": 664787,
+      "total_words": 131608,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 5555,
+        "mean": 2276.67,
+        "median": 1976.5
+      },
+      "page_classification_counts": {
+        "native_text": 284,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 4,
+        "low_text_no_image": 2,
+        "scanned_or_image_only": 1,
+        "blank_or_minimal": 1
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 4,
+          "first_25_pages": [
+            4,
+            22,
+            24,
+            290
+          ]
+        },
+        "low_text_no_image": {
+          "count": 2,
+          "first_25_pages": [
+            82,
+            174
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 1,
+          "first_25_pages": [
+            292
+          ]
+        },
+        "blank_or_minimal": {
+          "count": 1,
+          "first_25_pages": [
+            291
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 209,
+      "financial_statement_candidate_pages": [
+        2,
+        5,
+        7,
+        14,
+        28,
+        43,
+        45,
+        48,
+        49,
+        53,
+        54,
+        55,
+        64,
+        65,
+        77,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "first_two_pages_snippet": "[Page 1] Waaree Energies Limited Annual Report 2022-23 One of the world\u2019s largest solar module manufacturing companies outside China Energy Security Manufacturing Renaissance Energy Transition [Page 2] Forward-looking statement Certain statements in this communication may be \u2018forward-looking statements\u2019 within the meaning of applicable laws and regulations. These forward-looking statements involve a number of risks, uncertainties and other factors that could cause actual results to differ materially from those suggested by the forward-looking statements. Important developments that could affect the Company\u2019s operations include changes in the industry structure, significant changes in political and economic environment in India and overseas, tax laws, import duties, litigation and labour re"
+    },
+    {
+      "filename": "waree_FY24.pdf",
+      "relative_path": "waree_FY24.pdf",
+      "extension": ".pdf",
+      "file_size_bytes": 9821111,
+      "file_size_mb": 9.366,
+      "sha256": "e963c5839202dae9587b5d54a0c90051520cd66e0fcc2228bb6709d92c6ae291",
+      "inferred_company": "Waaree Energies Limited",
+      "inferred_period": "FY24",
+      "status": "ok",
+      "error": null,
+      "page_count": 348,
+      "is_encrypted": false,
+      "pdf_metadata": {
+        "title": "",
+        "author": "",
+        "subject": "",
+        "creator": "PDFium",
+        "producer": "PDFium",
+        "creationDate": "D:20250711093917"
+      },
+      "total_raw_chars": 874321,
+      "total_stripped_chars": 850823,
+      "total_alnum_chars": 687181,
+      "total_words": 130757,
+      "total_cid_or_garbled_hits": 0,
+      "alnum_chars_per_page": {
+        "min": 0,
+        "max": 4202,
+        "mean": 1974.66,
+        "median": 1859.5
+      },
+      "page_classification_counts": {
+        "native_text": 343,
+        "garbled_text_ocr_candidate": 0,
+        "low_text_image_page": 1,
+        "low_text_no_image": 1,
+        "scanned_or_image_only": 0,
+        "blank_or_minimal": 3
+      },
+      "non_native_page_details": {
+        "garbled_text_ocr_candidate": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "low_text_image_page": {
+          "count": 1,
+          "first_25_pages": [
+            10
+          ]
+        },
+        "low_text_no_image": {
+          "count": 1,
+          "first_25_pages": [
+            348
+          ]
+        },
+        "scanned_or_image_only": {
+          "count": 0,
+          "first_25_pages": []
+        },
+        "blank_or_minimal": {
+          "count": 3,
+          "first_25_pages": [
+            345,
+            346,
+            347
+          ]
+        }
+      },
+      "financial_statement_candidate_count": 212,
+      "financial_statement_candidate_pages": [
+        2,
+        4,
+        22,
+        25,
+        47,
+        93,
+        94,
+        96,
+        97,
+        102,
+        104,
+        105,
+        115,
+        116,
+        131,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "first_two_pages_snippet": "[Page 1] ACCELERATING GLOBAL ENERGY TRANSITION WAAREE ENERGIES LIMITED ANNUAL REPORT 2023-24 Manufacturing Renaissance Energy Security Energy Transition [Page 2] 330 331-342 02-83 NOTICE CORPORATE OVERVIEW 02 Highlights of the Fiscal 06 Corporate Identity 08 Business Acumen 10 Offerings 14 Global Presence 16 Milestones 18 Chairman and Managing Director\u2019s Perspective 22 Integrated Value Creation Framework 24 Stakeholder Engagement 28 Operating Environment 30 Strategic Business Objectives 32 Risk Management 36 Materiality Assessment 40 Governance 42 Board of Directors 44 Financial Capital 46 Manufactured Capital 54 Intellectual Capital 60 Human Capital 66 Social and Relationship Capital 80 Natural Capital 84-134 STATUTORY REPORTS 84 Management Discussion & Analysis 94 Board\u2019s Report 121 Corp"
+    }
+  ],
+  "other_files": [],
+  "hidden_files_ignored": []
+}

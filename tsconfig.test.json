@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": ".",
+    "outDir": ".tmp_test",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "incremental": false
+  },
+  "include": ["lib/**/*.ts", "tests/**/*.ts", "scripts/run_evaluation.ts"],
+  "exclude": ["node_modules", ".venv", "ingestion"]
+}

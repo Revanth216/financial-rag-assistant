@@ -1,0 +1,958 @@
+{
+  "generated_at_epoch": 1797495143,
+  "financial_table_extraction_samples": [
+    {
+      "filename": "agel_FY25.pdf",
+      "page_number": 364,
+      "matched_keywords": [
+        "balance_sheet",
+        "consolidated",
+        "total_liabilities",
+        "total_assets"
+      ],
+      "numeric_tokens": 163,
+      "pymupdf_text_first_2000": "Integrated Annual Report 2024-25\n442\nADANI GREEN ENERGY LIMITED\nConsolidated Balance Sheet\nas at March 31, 2025\nAll amounts are in ` crore, unless otherwise stated\nParticulars\nNotes\nAs at \nMarch 31, 2025\nAs at \nMarch 31, 2024\nASSETS\nNon - Current Assets\n(a)\nProperty, Plant and Equipment\n4.1\n 76,218 \n 59,129 \n(b)\nRight of Use Assets\n4.2\n 3,605 \n 3,066 \n(c)\nCapital Work In Progress\n4.3\n 14,479 \n 6,423 \n(d)\nGoodwill\n4.4\n 3 \n 3 \n(e)\nOther Intangible Assets\n4.5\n 88 \n 86 \n(f)\nIntangible asset under development\n4.6\n 1 \n 4 \n(g)\nInvestments accounted for using the Equity Method\n44\n 865 \n 420 \n(h)\nFinancial Assets\n(i)\nInvestments\n5\n 74 \n 74 \n(ii)\nTrade Receivables\n12\n 30 \n 7 \n(iii)\nLoans \n6\n 44 \n 101 \n(iv)\nOther Financial Assets\n7\n 4,582 \n 3,483 \n(i)\nIncome Tax Assets (net)\n 243 \n 168 \n(j)\nDeferred Tax Assets (net)\n8\n 634 \n 452 \n(k)\nOther Non - Current Assets\n9\n 1,910 \n 1,259 \nTotal Non - Current Assets\n 1,02,776 \n 74,675 \nCurrent Assets\n(a)\nInventories\n10\n 101 \n 291 \n(b)\nFinancial Assets\n(i)\nInvestments\n11\n 1,804 \n 1,021 \n(ii)\nTrade Receivables\n12\n 1,540 \n 1,342 \n(iii)\nCash and Cash Equivalents\n13\n 2,212 \n 1,608 \n(iv)\nBank balances other than (iii) above\n14\n 1,120 \n 7,156 \n(v)\nLoans\n6\n 171 \n 46 \n(vi)\nOther Financial Assets \n7\n 481 \n 1,122 \n(c)\nOther Current Assets\n9\n 1,193 \n 720 \nTotal Current Assets\n 8,622 \n 13,306 \nAssets Classified as Held for Sale\n42\n - \n 557 \nTotal Assets\n 1,11,398 \n 88,538 \nEQUITY AND LIABILITIES\nEQUITY\n(a)\nEquity Share Capital\n15\n 1,584 \n 1,584 \n(b)\nInstruments entirely equity in nature\n16\n 1,424 \n 1,424 \n(c)\nOther Equity\n17\n 9,129 \n 7,634 \nTotal Equity attributable to Equity Holders of the Parent\n 12,137 \n 10,642 \n(d)\nNon - Controlling Interests\n18\n 10,436 \n 6,806 \nTotal Equity\n 22,573 \n 17,448 \nLIABILITIES\nNon - Current Liabilities\n(a)\nFinancial Liabilities\n(i)\nBorrowings\n19A\n 67,363 \n 40,503 \n(ia)\nLease Liabilities\n31\n 1,824 \n 1,669 \n(ii)\nOther Financial Liabilities \n20\n 76 \n 51 \n(b)\nProvisions \n22\n 367 \n 283 \n(c)\nDeferred Tax Liabilities (net)\n8\n ",
+      "pymupdf_find_tables": {
+        "table_count": 1,
+        "all_table_dims": [
+          {
+            "rows": 65,
+            "cols": 4
+          }
+        ],
+        "primary_table": {
+          "row_count": 65,
+          "col_count": 4,
+          "first_12_rows": [
+            [
+              "Particulars",
+              "Notes",
+              "As at March 31, 2025",
+              "As at March 31, 2024"
+            ],
+            [
+              "ASSETS",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Non - Current Assets",
+              "",
+              "",
+              ""
+            ],
+            [
+              "(a) Property, Plant and Equipment 4.1",
+              "",
+              "76,218",
+              ""
+            ],
+            [
+              "(b) Right of Use Assets 4.2",
+              "",
+              "3,605",
+              ""
+            ],
+            [
+              "(c) Capital Work In Progress 4.3",
+              "",
+              "14,479",
+              ""
+            ],
+            [
+              "(d) Goodwill 4.4",
+              "",
+              "3",
+              ""
+            ],
+            [
+              "(e) Other Intangible Assets 4.5",
+              "",
+              "88",
+              ""
+            ],
+            [
+              "(f) Intangible asset under development 4.6",
+              "",
+              "1",
+              ""
+            ],
+            [
+              "(g) Investments accounted for using the Equity Method 44",
+              "",
+              "865",
+              ""
+            ],
+            [
+              "(h) Financial Assets",
+              "",
+              "",
+              ""
+            ],
+            [
+              "(i) Investments 5",
+              "",
+              "74",
+              ""
+            ]
+          ]
+        }
+      },
+      "pdfplumber_extract_tables": {
+        "default_strategy": {
+          "table_count": 1,
+          "all_table_dims": [
+            {
+              "rows": 65,
+              "cols": 4
+            }
+          ],
+          "primary_table": {
+            "row_count": 65,
+            "col_count": 4,
+            "first_12_rows": [
+              [
+                "Particulars",
+                "Notes",
+                "As at March 31, 2025",
+                "As at March 31, 2024"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "76,218",
+                ""
+              ],
+              [
+                "",
+                "",
+                "3,605",
+                ""
+              ],
+              [
+                "",
+                "",
+                "14,479",
+                ""
+              ],
+              [
+                "",
+                "",
+                "3",
+                ""
+              ],
+              [
+                "",
+                "",
+                "88",
+                ""
+              ],
+              [
+                "",
+                "",
+                "1",
+                ""
+              ],
+              [
+                "",
+                "",
+                "865",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "74",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 21,
+      "matched_keywords": [
+        "cash_flow",
+        "consolidated"
+      ],
+      "numeric_tokens": 240,
+      "pymupdf_text_first_2000": "cd:.:1r1; \nADAN! GRESN ENERGY LIMITED \n\u00b7\u2022.\u2022\u00b7\u2022\u2022\u2022\u2022\u00b7\u2022\u2022,,r\u2022, .. \n(C/N : L40105GJ201SPLC0112007) \nRegd. Office: \"Adanl Corporate House\", Shantigram, Near Vaisnno Devi Circle, S. G. Highway, Khadiy\u2022r. Ahmedabad \u2022 382421, Gu/orot (Jndio) \nPhone: 079\u202225555555; Fa><: 079-25S6SSOO: Email: investar.agel@ladani.com; Website: www.adanigreenenergy.com \nAUDITED CONSOLIOATEO FINANCIAL RE SUL TS FOR THE' QUARTER AND YEM ENDED 31ST MARCH, 2025 \n~inCror \u2022sJ \nConsolidated \nSr. \n3 Months ended \n3 Months ended \n3 Months ended \nFar the year ended \nFor the year ended \nNo. \nParticulars \n31.03.2025 \n}1.12.2024 \n31.03.2024 \n31,03.2025 \n31.03.2024 \n(Unaudited) \n(Unaudited) \n(Unaudited) \n{Audited) \n(Audited) \n(Refer note 23) \n(Refer note 23.) \n1 Income \n(a) Revenua from oc eratfons \n,. Power Supply \n2.655 \n1,993 \n1,941 \n9,495 \n7,735 \nit, Sale of Goods I Equipments and R=?la\\ed Services \n385 \n268 \n557 \n1,552 \n1,328 \niii. Others (Rarer r>ote 20) \n22 \n79 \n29 \n165 \n157 \n(bl Other Income \n214 \n296 \n279 \n1,199 \n1.240 \n(cl Fore,Qn Exchanqe (loss) I gain {net) (Refer note 21) \n(SI) \n(0) \n35 \n11 \n61 \nTotaf lncame \n3,278 \n2,636 \nZ,841 \n12,422 \n10,521 \n2 Expenses \n(a) Cost of Equipments/ Goo<I< Sold \n371 \n261 \n463 \n1,440 \n1.187 \n(bl Employee benefits expense (net) \n;; \n31 \n18 \n128 \n77 \n(cl Finance Coses (net) (Refer note 21) \n1,358 \n1,251 \n1.224 \n5.492 \n5.088 \n(d} Depreciation and amortisat:iort expensg \n663 \n518 \n497 \n2,496 \n1,90} \n'e) Other Expenses (net) \n255 \n168 \n212 \n767 \n538 \nTotal Expenses \n2,702 \nZ,329 \n2,4'14 \n10.325 \n8,893 \n3 \nProfit before share of profit from Associate and Joint \n575 \n307 \n427 \nZ,097 \n1.628 \nventure, exceptfonal Items and Tax (1\u00b72) \n4 \nExceptional items (Refer note 3) \n(;66) \n(16) \n(!10) \n(325) \n(246) \ns Profit before share of profit from Associate and Jaint \n,no \n291 \n347 \n1,n1 \n1.382 \nVenture, and Ta\u2022 {3+4) \n6 \nTax charge \n- Current T,x char;ie \n98 \na \n17 \n170 \n159 \n, Tax relating co aarller periods charge; (credit) \n0 \n(2) \n(91) \n(2) \n(91) \n\u2022 Deferred Tax charge I (credicl",
+      "pymupdf_find_tables": {
+        "table_count": 1,
+        "all_table_dims": [
+          {
+            "rows": 20,
+            "cols": 9
+          }
+        ],
+        "primary_table": {
+          "row_count": 20,
+          "col_count": 9,
+          "first_12_rows": [
+            [
+              "",
+              "cd:.:1r1; ADAN! GRESN ENERGY LIMITED \u00b7\u2022.\u2022\u00b7\u2022\u2022\u2022\u2022\u00b7\u2022\u2022,,r\u2022, .. (C/N : L40105GJ201SPLC0112007) Regd. Office: \"Adanl Corporate House\", Shantigram, Near Vaisnno Devi Circle, S. G. Highway, Khadiy\u2022r. Ahmedabad \u2022 382421, Gu/orot (Jndio) Phone: 079\u202225555555; Fa><: 079-25S6SSOO: Email: investar.agel@ladani.com; Website: www.adanigreenenergy.com AUDITED CONSOLIOATEO FINANCIAL RE SUL TS FOR THE' QUARTER AND YEM ENDED 31ST MARCH, 2025",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "~inCro",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "r\u2022 sJ"
+            ],
+            [
+              "",
+              "",
+              "Sr. Particulars No.",
+              "Consolidated 3 Months ended 3 Months ended 3 Months ended Far the year ended For the year ended 31.03.2025 }1.12.2024 31.03.2024 31,03.2025 31.03.2024",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "(Unaudited) (Unaudited) (Refer note 23)",
+              "",
+              "(Unaudited) {Audited) (Refer note 23.)",
+              "",
+              "(Audited)",
+              ""
+            ],
+            [
+              "",
+              "",
+              "1 Income (a) Revenua from oc eratfons ,. Power Supply it, Sale of Goods I Equipments and R=?la\\ed Services iii. Others (Rarer r>ote 20) (bl Other Income (cl Fore,Qn Exchanqe (loss) I gain {net) (Refer note 21) Totaf lncame",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "2 Expenses (a) Cost of Equipments/ Goo<I< Sold (bl Employee benefits expense (net) (cl Finance Coses (net) (Refer note 21) (d} Depreciation and amortisat:iort expensg 'e) Other Expenses (net) Total Expenses",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "3",
+              "Profit before share of profit from Associate and Joint venture, exceptfonal Items and Tax (1\u00b72)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "4",
+              "Exceptional items (Refer note 3)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "s",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "6",
+              "Tax charge - Current T,x char;ie , Tax relating co aarller periods charge; (credit) \u2022 Deferred Tax charge I (credicl",
+              "98 0 20",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "7 8 9 10 11",
+              "7",
+              "Profit after ta~ and before share af profit from Associate and Joint venturo (5\u20226)",
+              "292",
+              "400 2.65 1,557 97",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "8",
+              "Share of Prafit from A.ssocrate and Joinc Venture (net of ta~)",
+              "91",
+              "74",
+              "4",
+              "5 444",
+              "?8",
+              ""
+            ]
+          ]
+        }
+      },
+      "pdfplumber_extract_tables": {
+        "default_strategy": {
+          "table_count": 1,
+          "all_table_dims": [
+            {
+              "rows": 20,
+              "cols": 7
+            }
+          ],
+          "primary_table": {
+            "row_count": 20,
+            "col_count": 7,
+            "first_12_rows": [
+              [
+                "cd:.:1r1; ADAN! GRESN ENERGY LIMITED \u00b7\u2022.\u2022\u00b7\u2022\u2022\u2022\u2022\u00b7\u2022\u2022,,r\u2022, .. (C/N : L40105GJ201SPLC0112007) Regd. Office: \"Adanl Corporate House\", Shantigram, Near Vaisnno Devi Circle, S. G. Highway, Khadiy\u2022r. Ahmedabad \u2022 382421, Gu/orot (Jndio) Phone: 079\u202225555555; Fa><: 079-25S6SSOO: Email: investar.agel@ladani.com; Website: www.adanigreenenergy.com AUDITED CONSOLIOATEO FINANCIAL RE SUL TS FOR THE' QUARTER AND YEM ENDED 31ST MARCH, 2025",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "~inCro",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "Sr. Particulars No.",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "(Unaudited) (Unaudited) (Refer note 23)",
+                "",
+                "(Unaudited) {Audited) (Refer note 23.)",
+                "",
+                "(Audited)"
+              ],
+              [
+                "",
+                "1 Income (a) Revenua from oc eratfons ,. Power Supply it, Sale of Goods I Equipments and R=?la\\ed Services iii. Others (Rarer r>ote 20) (bl Other Income (cl Fore,Qn Exchanqe (loss) I gain {net) (Refer note 21) Totaf lncame",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "2 Expenses (a) Cost of Equipments/ Goo<I< Sold (bl Employee benefits expense (net) (cl Finance Coses (net) (Refer note 21) (d} Depreciation and amortisat:iort expensg 'e) Other Expenses (net) Total Expenses",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "3",
+                "Profit before share of profit from Associate and Joint venture, exceptfonal Items and Tax (1\u00b72)",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "4",
+                "Exceptional items (Refer note 3)",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "s",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "6",
+                "Tax charge -Current T,x char;ie , Tax relating co aarller periods charge; (credit) \u2022 Deferred Tax charge I (credicl",
+                "98 0 20",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "7",
+                "Profit after ta~ and before share af profit from Associate and Joint venturo (5\u20226)",
+                "292",
+                "400 2.65 1,557 97",
+                "",
+                "",
+                ""
+              ],
+              [
+                "8",
+                "Share of Prafit from A.ssocrate and Joinc Venture (net of ta~)",
+                "91",
+                "74",
+                "4",
+                "5 444",
+                "?8"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "filename": "renew_FY24.pdf",
+      "page_number": 170,
+      "matched_keywords": [
+        "cash_flow",
+        "consolidated",
+        "total_assets"
+      ],
+      "numeric_tokens": 55,
+      "pymupdf_text_first_2000": "ReNew Energy Global Plc\nNotes to the consolidated financial statements\n(INR and USD amounts in millions, except share and par value data)\nThe results of the subsidiary sold included in the consolidated statement of profit or loss were as follows:\nFor the year ended March 31,\n2024\n2023\nIncome . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n1,816\n2,255\nExpenses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n(1,577)\n(1,698)\nProfit before tax . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n239\n557\nIncome tax expense. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n(74)\n(357)\nProfit after tax. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n165\n200\nImpact on consolidated statement of cash flows\nDuring the year ended March 31, 2024, the aforesaid subsidiary contributed INR 1,468 (March 31, 2023:\nINR 1,956) to the Group\u2019s net operating cash flows, INR 491 (March 31, 2023: used cashflows of INR 1,695)\ntowards investing activities and used cashflows INR 891 (March 31, 2023: INR 271) towards financing\nactivities.\nNet cash inflow arising on disposal\nConsideration received in cash and cash equivalents. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n5,283\nLess: cash and cash equivalents disposed. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n(1,229)\n4,054\nb)\nOn April 24, 2023, the Group through its subsidiary ReNew Solar Power Private Limited (RSPPL) entered\ninto a Share Purchase Agreement with JLT Energy 9 for the sale of entities stated below. Each of the below\nmentioned subsidiary had a capacity of 20MW and carried out business of solar power projects. The total\nsale consideration on account of above transactions was INR 1",
+      "pymupdf_find_tables": {
+        "table_count": 4,
+        "all_table_dims": [
+          {
+            "rows": 3,
+            "cols": 4
+          },
+          {
+            "rows": 2,
+            "cols": 2
+          },
+          {
+            "rows": 6,
+            "cols": 3
+          },
+          {
+            "rows": 2,
+            "cols": 4
+          }
+        ],
+        "primary_table": {
+          "row_count": 6,
+          "col_count": 3,
+          "first_12_rows": [
+            [
+              "Name of subsidiary",
+              "",
+              "Date of loss of control"
+            ],
+            [
+              "Vivasvat Solar Energy Private Limited",
+              "",
+              "August 11, 2023"
+            ],
+            [
+              "Izra Solar Energy Private Limited",
+              "",
+              "September 21, 2023"
+            ],
+            [
+              "Abha Sunlight Private Limited",
+              "",
+              "September 27, 2023"
+            ],
+            [
+              "Nokor Bhoomi Private Limited",
+              "",
+              "September 27, 2023"
+            ],
+            [
+              "Nokor Solar Energy Private Limited",
+              "",
+              "October 12, 2023"
+            ]
+          ]
+        }
+      },
+      "pdfplumber_extract_tables": {
+        "default_strategy": {
+          "table_count": 0,
+          "all_table_dims": [],
+          "primary_table": null
+        },
+        "text_strategy_fallback": {
+          "table_count": 1,
+          "all_table_dims": [
+            {
+              "rows": 58,
+              "cols": 3
+            }
+          ],
+          "primary_table": {
+            "row_count": 58,
+            "col_count": 3,
+            "first_12_rows": [
+              [
+                "ReN",
+                "ew Ener",
+                "gy Global Plc"
+              ],
+              [
+                "Note",
+                "s to the",
+                "consolidated financial statements"
+              ],
+              [
+                "(INR",
+                "and US",
+                "D amounts in millions, except share and par value data)"
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "The resu",
+                "lts of the subsidiary sold included in the consolidated statement of profit or loss were as follows:"
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "FortheyearendedMarch31,"
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "2024 2023"
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "Income.",
+                ".......................................................... 1,816 2,255"
+              ],
+              [
+                "",
+                "Expense",
+                "s ......................................................... (1,577) (1,698"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "filename": "waree_FY24.pdf",
+      "page_number": 238,
+      "matched_keywords": [
+        "balance_sheet",
+        "consolidated",
+        "total_assets"
+      ],
+      "numeric_tokens": 156,
+      "pymupdf_text_first_2000": "As per our report of even date attached\nFor S R B C & CO LLP\nChartered Accountants\nICAI Firm Registration Number: 324982E/E300003\nFor and on behalf of the Board of Directors of \nWaaree Energies Limited\nper Pritesh Maheshwari\nHitesh C Doshi\nHitesh P Mehta\nRajesh Gaur\nAmit Paithankar\nPartner\nChairman & Managing Director\nDirector & Chief Financial Officer\nCompany Secretary \n& Compliance Officer\nChief Executive Officer\nMembership No. 118746\n(DIN 00293668)\n(DIN 00207506)\n(ACS-A34629)\nPlace: Mumbai\nPlace: Mumbai\nPlace: Mumbai\nPlace: Mumbai\nPlace: Edinburgh\nDate: June 20, 2024\nDate: June 20, 2024\nConsolidated Balance Sheet as at March 31, 2024\nCIN No. U29248MH1990PLC059463\nAmount in ` million unless otherwise stated\nParticulars\nNote \nNo.\nAs at \nMarch 31, 2024\nAs at \nMarch 31, 2023\nAssets\nNon-current assets\n\t\n(a)\t\nProperty, plant and equipment\n2 (a)\n11,493.50\n9,912.16\n\t\n(b)\t\nCapital work-in-progress\n2 (b)\n13,412.90\n5,370.43\n\t\n(c)\t\nRight of use assets\n2 (c)\n2,870.32\n1,001.90\n\t\n(d)\t\nInvestment property\n2 (d)\n3.48\n3.48\n\t\n(e)\t\nOther intangible assets\n2 (e)\n67.75\n71.69\n\t\n(f)\t\nIntangible assets under development\n2 (f)\n1.48\n1.47\n\t\n(g)\t\nGoodwill on consolidation\n2 (g)\n63.43\n63.43\n\t\n(h)\t\nFinancial assets\n\t\n\t\n(i)\t\nInvestments\n3\n-\n-\n\t\n\t\n(ii)\t\nSecurity deposit\n4\n231.11\n98.98\n\t\n\t\n(iii)\t Other financial assets\n5\n908.76\n1,574.07\n\t\n(i)\t\nDeferred tax assets\n23\n832.07\n142.77\n\t\n(j)\t\nIncome tax assets (net)\n6\n0.94\n0.70\n\t\n(k)\t\nOther non-current assets\n7\n3,120.72\n1,128.71\nTotal non-current assets\n33,006.46\n19,369.79\nCurrent assets\n\t\n(a)\t\nInventories\n8\n25,855.31\n27,088.67\n\t\n(b)\t\nFinancial assets\n\t\n\t\n(i)\t\nCurrent investments\n9\n711.48\n310.59\n\t\n\t\n(ii)\t\nTrade receivables\n10\n9,713.89\n3,126.13\n\t\n\t\n(iii)\t Cash and cash equivalents\n11\n1,213.85\n2,536.53\n\t\n\t\n(iv)\t Bank balances other than cash and cash equivalents (iii) above\n12\n36,577.84\n14,827.64\n\t\n\t\n(v)\t\nLoans\n13\n246.56\n136.67\n\t\n\t\n(vi)\t Other financial assets\n14\n763.79\n534.91\n\t\n(c)\t\nOther current assets\n15\n5,043.40\n6,200.30\n\t\n(d)\t\nAssets held for Sales\n",
+      "pymupdf_find_tables": {
+        "table_count": 1,
+        "all_table_dims": [
+          {
+            "rows": 62,
+            "cols": 4
+          }
+        ],
+        "primary_table": {
+          "row_count": 62,
+          "col_count": 4,
+          "first_12_rows": [
+            [
+              "Particulars",
+              "Note No.",
+              "As at March 31, 2024",
+              "As at March 31, 2023"
+            ],
+            [
+              "Assets",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Non-current assets",
+              "",
+              "",
+              ""
+            ],
+            [
+              "(a) Property, plant and equipment",
+              "2 (a)",
+              "11,493.50",
+              "9,912.16"
+            ],
+            [
+              "(b) Capital work-in-progress",
+              "2 (b)",
+              "13,412.90",
+              "5,370.43"
+            ],
+            [
+              "(c) Right of use assets",
+              "2 (c)",
+              "2,870.32",
+              "1,001.90"
+            ],
+            [
+              "(d) Investment property",
+              "2 (d)",
+              "3.48",
+              "3.48"
+            ],
+            [
+              "(e) Other intangible assets",
+              "2 (e)",
+              "67.75",
+              "71.69"
+            ],
+            [
+              "(f) Intangible assets under development",
+              "2 (f)",
+              "1.48",
+              "1.47"
+            ],
+            [
+              "(g) Goodwill on consolidation",
+              "2 (g)",
+              "63.43",
+              "63.43"
+            ],
+            [
+              "(h) Financial assets",
+              "",
+              "",
+              ""
+            ],
+            [
+              "(i) Investments",
+              "3",
+              "-",
+              "-"
+            ]
+          ]
+        }
+      },
+      "pdfplumber_extract_tables": {
+        "default_strategy": {
+          "table_count": 1,
+          "all_table_dims": [
+            {
+              "rows": 62,
+              "cols": 2
+            }
+          ],
+          "primary_table": {
+            "row_count": 62,
+            "col_count": 2,
+            "first_12_rows": [
+              [
+                "Note No.",
+                "As at March 31, 2024"
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "2 (a)",
+                "11,493.50"
+              ],
+              [
+                "2 (b)",
+                "13,412.90"
+              ],
+              [
+                "2 (c)",
+                "2,870.32"
+              ],
+              [
+                "2 (d)",
+                "3.48"
+              ],
+              [
+                "2 (e)",
+                "67.75"
+              ],
+              [
+                "2 (f)",
+                "1.48"
+              ],
+              [
+                "2 (g)",
+                "63.43"
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "3",
+                "-"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "filename": "agel_FY24.pdf",
+      "page_number": 560,
+      "matched_keywords": [
+        "profit_and_loss",
+        "consolidated",
+        "total_liabilities",
+        "total_assets"
+      ],
+      "numeric_tokens": 184,
+      "pymupdf_text_first_2000": "558\nADANI GREEN ENERGY LIMITED\nIntegrated Annual Report 2023-24\nParticulars\nNet Assets i.e. Total \nAssets less Total Liabilities\nShare in Profit & Loss\nShare in Other \nComprehensive Income\nShare in Total \nComprehensive Income\n% of \nConsolidated \nNet Assets\n(` in crore)\n% of \nConsolidated \nProfit & Loss\n(` in crore)\n% of \nConsolidated \nOther \nComprehensive \nIncome\n(` in crore)\n% of \nConsolidated \nTotal \nComprehensive \nIncome\n(` in crore)\nVento Energy & Infrastructure Private Limited\n (1)%\n (124)\n 0 %\n 1 \n 0 %\n - \n 0 %\n 1 \nAdani Renewable Energy Thirty Six Ltd\n 0 %\n 55 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Thirty Seven Ltd\n 0 %\n 55 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Ltd\n 0 %\n 55 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty One Ltd \n 1 %\n 119 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Two Ltd \n 1 %\n 101 \n 0 %\n 0 \n 1 %\n (0)\n 0 %\n 0 \nAdani Renewable Energy Forty Three Ltd\n 0 %\n 55 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Four Ltd\n 0 %\n 59 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Five Ltd\n (0)%\n (0)\n (0)%\n (1)\n 0 %\n - \n (0)%\n (1)\nAdani Renewable Energy Forty Seven Ltd\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Eight Ltd\n 1 %\n 237 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Forty Nine Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Thirty Five Ltd\n 0 %\n 55 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty One Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Two Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Three Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Four Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Five Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Six Limited\n 0 %\n 0 \n (0)%\n (0)\n 0 %\n - \n (0)%\n (0)\nAdani Renewable Energy Fifty Se",
+      "pymupdf_find_tables": {
+        "table_count": 1,
+        "all_table_dims": [
+          {
+            "rows": 1,
+            "cols": 30
+          }
+        ],
+        "primary_table": {
+          "row_count": 1,
+          "col_count": 30,
+          "first_12_rows": [
+            [
+              "43. \u0007Additional Information as required by para 2 of the General Instructions for preparation of Consolidated Financial (Contd.) Statements to Schedule III to the Companies Act, 2013:",
+              "Share in Other Net Assets i.e. Total Share in Total Share in Profit & Loss Assets less Total Liabilities Comprehensive Income Comprehensive Income",
+              "% of % of",
+              "Particulars Consolidated % of Consolidated % of",
+              "(` in crore) Other Consolidated Consolidated (` in crore) Total (` in crore) (` in crore) Comprehensive Profit & Loss Net Assets Comprehensive Income Income",
+              "Vento Energy & Infrastructure Private Limited (1)% (124) 0 % 1 0 % - 0 % 1",
+              "Adani Renewable Energy Thirty Six Ltd 0 % 55 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Thirty Seven Ltd 0 % 55 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Ltd 0 % 55 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty One Ltd 1 % 119 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Two Ltd 1 % 101 0 % 0 1 % (0) 0 % 0",
+              "Adani Renewable Energy Forty Three Ltd 0 % 55 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Four Ltd 0 % 59 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Five Ltd (0)% (0) (0)% (1) 0 % - (0)% (1)",
+              "Adani Renewable Energy Forty Seven Ltd 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Eight Ltd 1 % 237 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Forty Nine Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Thirty Five Ltd 0 % 55 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty One Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Two Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Three Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Four Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Five Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Six Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Seven Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Eight Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Fifty Nine Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Sixty Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Sixty One Limited 0 % 0 (0)% (0) 0 % - (0)% (0)",
+              "Adani Renewable Energy Sixty Two Limited 0 % 0 (0)% (0) 0 % - (0)% (0)"
+            ]
+          ]
+        }
+      },
+      "pdfplumber_extract_tables": {
+        "default_strategy": {
+          "table_count": 1,
+          "all_table_dims": [
+            {
+              "rows": 9,
+              "cols": 2
+            }
+          ],
+          "primary_table": {
+            "row_count": 9,
+            "col_count": 2,
+            "first_12_rows": [
+              [
+                "emocnI latoT evisneherpmoC ni erahS",
+                ")erorc ni `("
+              ],
+              [
+                "",
+                "fo detadilosnoC latoT evisneherpmoC emocnI %"
+              ],
+              [
+                "emocnI rehtO evisneherpmoC ni erahS",
+                ")erorc ni `("
+              ],
+              [
+                "",
+                "fo detadilosnoC rehtO evisneherpmoC emocnI %"
+              ],
+              [
+                "ssoL & tfiorP ni erahS",
+                ")erorc ni `("
+              ],
+              [
+                "",
+                "fo detadilosnoC ssoL % & tfiorP"
+              ],
+              [
+                "seitilibaiL latoT .e.i latoT stessA ssel teN stessA",
+                ")erorc ni `("
+              ],
+              [
+                "",
+                "fo detadilosnoC stessA % teN"
+              ],
+              [
+                "sralucitraP",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "low_text_and_image_page_samples": [
+    {
+      "filename": "agel_FY18.pdf",
+      "page_number": 167,
+      "category": "scanned_or_image_only",
+      "alnum_chars": 0,
+      "stripped_chars": 0,
+      "image_count": 1,
+      "max_image_coverage": 1.0,
+      "cid_or_garbled": 0,
+      "snippet": ""
+    },
+    {
+      "filename": "agel_FY18.pdf",
+      "page_number": 1,
+      "category": "low_text_image_page",
+      "alnum_chars": 23,
+      "stripped_chars": 26,
+      "image_count": 12,
+      "max_image_coverage": 0.0477,
+      "cid_or_garbled": 0,
+      "snippet": "Adani Green Energy Limited"
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "page_number": 27,
+      "category": "scanned_or_image_only",
+      "alnum_chars": 0,
+      "stripped_chars": 0,
+      "image_count": 1,
+      "max_image_coverage": 1.0,
+      "cid_or_garbled": 0,
+      "snippet": ""
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "page_number": 39,
+      "category": "low_text_image_page",
+      "alnum_chars": 31,
+      "stripped_chars": 36,
+      "image_count": 1,
+      "max_image_coverage": 1.0,
+      "cid_or_garbled": 0,
+      "snippet": "Integrated Annual Report 2020-21 037"
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "page_number": 59,
+      "category": "low_text_image_page",
+      "alnum_chars": 31,
+      "stripped_chars": 36,
+      "image_count": 1,
+      "max_image_coverage": 1.0,
+      "cid_or_garbled": 0,
+      "snippet": "Integrated Annual Report 2020-21 057"
+    }
+  ],
+  "all_non_native_ocr_candidates_count": 59
+}

@@ -1,0 +1,37 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.tmp_test/
+
+# Local intermediate artifacts & logs
+data/logs/
+data/extracted/
+data/dev_index/
+data/embed_checkpoint.json
+data/embeddings.partial.f32
+data/*.pdf
+Assessment_Data/
+*.log
+*.tmp
+*.bak
+
+# Deployment tools
+.vercel/
+
+# OS
+.DS_Store

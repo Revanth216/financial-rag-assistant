@@ -1,0 +1,4162 @@
+{
+  "evaluated_at": "2026-12-17T10:05:51.100Z",
+  "evaluation_scope": "development_41_chunks",
+  "embedding_mode": "deterministic_sha256_dev_hash",
+  "data_dir": "data/dev_index",
+  "index_summary": {
+    "version": "1.0-dev",
+    "total_chunks": 41,
+    "total_documents": 10,
+    "total_pages": 26,
+    "embedding_model": "gemini-embedding-001",
+    "embedding_dim": 768
+  },
+  "active_retrieval_config": {
+    "topK": 8,
+    "vectorWeight": 0.65,
+    "keywordWeight": 0.25,
+    "metadataWeight": 0.1,
+    "maxPerPage": 2
+  },
+  "retrieval_sweep": [
+    {
+      "config": {
+        "name": "vector_heavy_k8",
+        "topK": 8,
+        "vectorWeight": 0.8,
+        "keywordWeight": 0.15,
+        "metadataWeight": 0.05,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7076,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6718,
+              "vectorScore": 0.6679,
+              "keywordScore": 0.7499,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6473,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6421,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6306,
+              "vectorScore": 0.6828,
+              "keywordScore": 0.5293,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6117,
+              "vectorScore": 0.6492,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_FY25_p3_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.569,
+              "vectorScore": 0.6377,
+              "keywordScore": 0.2588,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5623,
+              "vectorScore": 0.5704,
+              "keywordScore": 0.5731,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7035,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6918,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c3",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6629,
+              "vectorScore": 0.7097,
+              "keywordScore": 0.5508,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6507,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6251,
+              "vectorScore": 0.6901,
+              "keywordScore": 0.4536,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6212,
+              "vectorScore": 0.6606,
+              "keywordScore": 0.585,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5929,
+              "vectorScore": 0.5655,
+              "keywordScore": 0.8536,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5871,
+              "vectorScore": 0.5785,
+              "keywordScore": 0.7788,
+              "metadataBoost": 0.15,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6624,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6502,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5465,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "agel_FY23_p2_c2",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5421,
+              "vectorScore": 0.6466,
+              "keywordScore": 0.0824,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_FY23_p2_c0",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5333,
+              "vectorScore": 0.6149,
+              "keywordScore": 0.1924,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5322,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5306,
+              "vectorScore": 0.6322,
+              "keywordScore": 0.0824,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_FY25_p2_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5303,
+              "vectorScore": 0.6186,
+              "keywordScore": 0.1026,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY24.pdf::238",
+            "waree_FY23.pdf::182"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6334,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.6303,
+              "vectorScore": 0.6841,
+              "keywordScore": 0.2202,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.6272,
+              "vectorScore": 0.6863,
+              "keywordScore": 0.1877,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.6267,
+              "vectorScore": 0.6674,
+              "keywordScore": 0.2853,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6261,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6154,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY23_p2_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.6143,
+              "vectorScore": 0.6585,
+              "keywordScore": 0.2502,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6051,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5977,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.5682,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.547,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5415,
+              "vectorScore": 0.6176,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5411,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.3291,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5373,
+              "vectorScore": 0.6241,
+              "keywordScore": 0.2533,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "renew_FY22_p4_c0",
+              "source_document": "renew_FY22.pdf",
+              "page_number": 4,
+              "document_type": "text",
+              "score": 0.534,
+              "vectorScore": 0.6455,
+              "keywordScore": 0.1176,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5269,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.2348,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "baseline_k8",
+        "topK": 8,
+        "vectorWeight": 0.65,
+        "keywordWeight": 0.25,
+        "metadataWeight": 0.1,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7079,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6758,
+              "vectorScore": 0.6525,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6065,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6022,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.5861,
+              "vectorScore": 0.6828,
+              "keywordScore": 0.5293,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5775,
+              "vectorScore": 0.6492,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5541,
+              "vectorScore": 0.5704,
+              "keywordScore": 0.5731,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_Q4-FY25_p21_c1",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5455,
+              "vectorScore": 0.5757,
+              "keywordScore": 0.5252,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7205,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.711,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6329,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c3",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.624,
+              "vectorScore": 0.7097,
+              "keywordScore": 0.5508,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.606,
+              "vectorScore": 0.5655,
+              "keywordScore": 0.8536,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5857,
+              "vectorScore": 0.5785,
+              "keywordScore": 0.7788,
+              "metadataBoost": 0.15,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.5856,
+              "vectorScore": 0.6606,
+              "keywordScore": 0.585,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5793,
+              "vectorScore": 0.5703,
+              "keywordScore": 0.7344,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6927,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6676,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4807,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4802,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_FY25_p3_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.475,
+              "vectorScore": 0.6061,
+              "keywordScore": 0.164,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY23_p2_c0",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4728,
+              "vectorScore": 0.6149,
+              "keywordScore": 0.1924,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_FY25_p2_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4678,
+              "vectorScore": 0.6186,
+              "keywordScore": 0.1026,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_FY23_p2_c2",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4659,
+              "vectorScore": 0.6466,
+              "keywordScore": 0.0824,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY24.pdf::238",
+            "waree_FY23.pdf::182"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6412,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6366,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6157,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6099,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.6052,
+              "vectorScore": 0.6674,
+              "keywordScore": 0.2853,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5997,
+              "vectorScore": 0.6841,
+              "keywordScore": 0.2202,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.593,
+              "vectorScore": 0.6863,
+              "keywordScore": 0.1877,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY23_p2_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5906,
+              "vectorScore": 0.6585,
+              "keywordScore": 0.2502,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5626,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.5335,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5214,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4897,
+              "vectorScore": 0.5705,
+              "keywordScore": 0.2355,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4818,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.3291,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4804,
+              "vectorScore": 0.6176,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.469,
+              "vectorScore": 0.6241,
+              "keywordScore": 0.2533,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4582,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.2348,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "balanced_k8",
+        "topK": 8,
+        "vectorWeight": 0.5,
+        "keywordWeight": 0.35,
+        "metadataWeight": 0.15,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7083,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6835,
+              "vectorScore": 0.6525,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5656,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.5624,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5458,
+              "vectorScore": 0.5704,
+              "keywordScore": 0.5731,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5434,
+              "vectorScore": 0.6492,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.5417,
+              "vectorScore": 0.6828,
+              "keywordScore": 0.5293,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_Q4-FY25_p21_c1",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5317,
+              "vectorScore": 0.5757,
+              "keywordScore": 0.5252,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7375,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7302,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.619,
+              "vectorScore": 0.5655,
+              "keywordScore": 0.8536,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.615,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.593,
+              "vectorScore": 0.623,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5843,
+              "vectorScore": 0.5785,
+              "keywordScore": 0.7788,
+              "metadataBoost": 0.15,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5797,
+              "vectorScore": 0.5703,
+              "keywordScore": 0.7344,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.55,
+              "vectorScore": 0.6606,
+              "keywordScore": 0.585,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.723,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6849,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4292,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.4216,
+              "vectorScore": 0.5441,
+              "keywordScore": 0.2559,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_FY25_p3_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4204,
+              "vectorScore": 0.6061,
+              "keywordScore": 0.164,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.4141,
+              "vectorScore": 0.5656,
+              "keywordScore": 0.2037,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4139,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_FY23_p2_c0",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4123,
+              "vectorScore": 0.6149,
+              "keywordScore": 0.1924,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY24.pdf::238",
+            "waree_FY23.pdf::182"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6491,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6471,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6262,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6044,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5836,
+              "vectorScore": 0.6674,
+              "keywordScore": 0.2853,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5691,
+              "vectorScore": 0.6841,
+              "keywordScore": 0.2202,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY23_p2_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5668,
+              "vectorScore": 0.6585,
+              "keywordScore": 0.2502,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5588,
+              "vectorScore": 0.6863,
+              "keywordScore": 0.1877,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5276,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.4987,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4959,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4577,
+              "vectorScore": 0.5705,
+              "keywordScore": 0.2355,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4225,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.3291,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4194,
+              "vectorScore": 0.6176,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4007,
+              "vectorScore": 0.6241,
+              "keywordScore": 0.2533,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_FY23_p2_c1",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.399,
+              "vectorScore": 0.5769,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "keyword_heavy_k8",
+        "topK": 8,
+        "vectorWeight": 0.35,
+        "keywordWeight": 0.5,
+        "metadataWeight": 0.15,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.724,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7067,
+              "vectorScore": 0.6525,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5489,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.5466,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5462,
+              "vectorScore": 0.5704,
+              "keywordScore": 0.5731,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5333,
+              "vectorScore": 0.6492,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_Q4-FY25_p21_c1",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.5241,
+              "vectorScore": 0.5757,
+              "keywordScore": 0.5252,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.5186,
+              "vectorScore": 0.6828,
+              "keywordScore": 0.5293,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.787,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7819,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6622,
+              "vectorScore": 0.5655,
+              "keywordScore": 0.8536,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6195,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.6143,
+              "vectorScore": 0.5785,
+              "keywordScore": 0.7788,
+              "metadataBoost": 0.15,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6043,
+              "vectorScore": 0.5703,
+              "keywordScore": 0.7344,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6041,
+              "vectorScore": 0.623,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.5387,
+              "vectorScore": 0.6606,
+              "keywordScore": 0.585,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.7405,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6834,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.3784,
+              "vectorScore": 0.5441,
+              "keywordScore": 0.2559,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.3673,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.3598,
+              "vectorScore": 0.5656,
+              "keywordScore": 0.2037,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.3545,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_FY25_p3_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.3541,
+              "vectorScore": 0.6061,
+              "keywordScore": 0.164,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "agel_FY23_p2_c0",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.3489,
+              "vectorScore": 0.6149,
+              "keywordScore": 0.1924,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY23.pdf::182",
+            "waree_FY24.pdf::238"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6343,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6332,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.612,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5686,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5263,
+              "vectorScore": 0.6674,
+              "keywordScore": 0.2853,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY23_p5_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 5,
+              "document_type": "text",
+              "score": 0.5108,
+              "vectorScore": 0.58,
+              "keywordScore": 0.3156,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "waree_FY23_p2_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5056,
+              "vectorScore": 0.6585,
+              "keywordScore": 0.2502,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4995,
+              "vectorScore": 0.6841,
+              "keywordScore": 0.2202,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4787,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4565,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.448,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4075,
+              "vectorScore": 0.5705,
+              "keywordScore": 0.2355,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.3797,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.3291,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.3742,
+              "vectorScore": 0.6176,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 7,
+              "chunk_id": "agel_FY23_p2_c1",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.3599,
+              "vectorScore": 0.5769,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 8,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.3451,
+              "vectorScore": 0.6241,
+              "keywordScore": 0.2533,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "baseline_k4",
+        "topK": 4,
+        "vectorWeight": 0.65,
+        "keywordWeight": 0.25,
+        "metadataWeight": 0.1,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7079,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6758,
+              "vectorScore": 0.6525,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6065,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6022,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7205,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.711,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6329,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c3",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.624,
+              "vectorScore": 0.7097,
+              "keywordScore": 0.5508,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6927,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6676,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4807,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4802,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY24.pdf::238",
+            "waree_FY23.pdf::182"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6412,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6366,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6157,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6099,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5626,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.5335,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5214,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4897,
+              "vectorScore": 0.5705,
+              "keywordScore": 0.2355,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "baseline_k6",
+        "topK": 6,
+        "vectorWeight": 0.65,
+        "keywordWeight": 0.25,
+        "metadataWeight": 0.1,
+        "maxPerPage": 2
+      },
+      "caseCount": 5,
+      "avgRecallAtK": 1,
+      "avgMRR": 1,
+      "hitAt1Rate": 1,
+      "hitAt3Rate": 1,
+      "hitAtKRate": 1,
+      "t3MultiDocRecall": true,
+      "perCase": [
+        {
+          "caseId": "T1",
+          "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7079,
+              "vectorScore": 0.702,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.6758,
+              "vectorScore": 0.6525,
+              "keywordScore": 0.8066,
+              "metadataBoost": 0.5,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6065,
+              "vectorScore": 0.6938,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6022,
+              "vectorScore": 0.6872,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.5861,
+              "vectorScore": 0.6828,
+              "keywordScore": 0.5293,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.5775,
+              "vectorScore": 0.6492,
+              "keywordScore": 0.5822,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T1_followup",
+          "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_FY25.pdf::364"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_FY25_p364_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.7205,
+              "vectorScore": 0.67,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_FY25_p364_c2",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 364,
+              "document_type": "text",
+              "score": 0.711,
+              "vectorScore": 0.6553,
+              "keywordScore": 1,
+              "metadataBoost": 0.35,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6329,
+              "vectorScore": 0.667,
+              "keywordScore": 0.6972,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c3",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.624,
+              "vectorScore": 0.7097,
+              "keywordScore": 0.5508,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.606,
+              "vectorScore": 0.5655,
+              "keywordScore": 0.8536,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5857,
+              "vectorScore": 0.5785,
+              "keywordScore": 0.7788,
+              "metadataBoost": 0.15,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T2",
+          "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "agel_Q4-FY25.pdf::21"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "agel_Q4-FY25_p21_c0",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6927,
+              "vectorScore": 0.6262,
+              "keywordScore": 0.7426,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "agel_Q4-FY25_p21_c2",
+              "source_document": "agel_Q4-FY25.pdf",
+              "page_number": 21,
+              "document_type": "OCR",
+              "score": 0.6676,
+              "vectorScore": 0.6334,
+              "keywordScore": 0.6234,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "agel_FY25_p3_c0",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4807,
+              "vectorScore": 0.6043,
+              "keywordScore": 0.1916,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4802,
+              "vectorScore": 0.6326,
+              "keywordScore": 0.2361,
+              "metadataBoost": 0.1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 5,
+              "chunk_id": "agel_FY25_p3_c1",
+              "source_document": "agel_FY25.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.475,
+              "vectorScore": 0.6061,
+              "keywordScore": 0.164,
+              "metadataBoost": 0.4,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY23_p2_c0",
+              "source_document": "agel_FY23.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4728,
+              "vectorScore": 0.6149,
+              "keywordScore": 0.1924,
+              "metadataBoost": 0.25,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T3",
+          "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "waree_FY24.pdf::238",
+            "waree_FY23.pdf::182"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "waree_FY24_p238_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6412,
+              "vectorScore": 0.6308,
+              "keywordScore": 0.5248,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "waree_FY23_p182_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 182,
+              "document_type": "text",
+              "score": 0.6366,
+              "vectorScore": 0.6198,
+              "keywordScore": 0.5348,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "waree_FY23_p264_c0",
+              "source_document": "waree_FY23.pdf",
+              "page_number": 264,
+              "document_type": "text",
+              "score": 0.6157,
+              "vectorScore": 0.5993,
+              "keywordScore": 0.5045,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "waree_FY24_p238_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 238,
+              "document_type": "text",
+              "score": 0.6099,
+              "vectorScore": 0.6328,
+              "keywordScore": 0.3943,
+              "metadataBoost": 1,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p2_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.6052,
+              "vectorScore": 0.6674,
+              "keywordScore": 0.2853,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "waree_FY24_p2_c1",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.5997,
+              "vectorScore": 0.6841,
+              "keywordScore": 0.2202,
+              "metadataBoost": 1,
+              "is_expected_target": false
+            }
+          ]
+        },
+        {
+          "caseId": "T4",
+          "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+          "hitAt1": true,
+          "hitAt3": true,
+          "hitAtK": true,
+          "targetRecall": 1,
+          "mrr": 1,
+          "matchedTargets": [
+            "renew_FY24.pdf::170",
+            "renew_FY24.pdf::1"
+          ],
+          "missedTargets": [],
+          "trace": [
+            {
+              "rank": 1,
+              "chunk_id": "renew_FY24_p170_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.5626,
+              "vectorScore": 0.649,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 2,
+              "chunk_id": "renew_FY24_p1_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 1,
+              "document_type": "OCR",
+              "score": 0.5335,
+              "vectorScore": 0.6199,
+              "keywordScore": 0.2821,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 3,
+              "chunk_id": "renew_FY24_p3_c0",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.5214,
+              "vectorScore": 0.5857,
+              "keywordScore": 0.323,
+              "metadataBoost": 0.6,
+              "is_expected_target": false
+            },
+            {
+              "rank": 4,
+              "chunk_id": "renew_FY24_p170_c1",
+              "source_document": "renew_FY24.pdf",
+              "page_number": 170,
+              "document_type": "text",
+              "score": 0.4897,
+              "vectorScore": 0.5705,
+              "keywordScore": 0.2355,
+              "metadataBoost": 0.6,
+              "is_expected_target": true
+            },
+            {
+              "rank": 5,
+              "chunk_id": "waree_FY24_p3_c0",
+              "source_document": "waree_FY24.pdf",
+              "page_number": 3,
+              "document_type": "text",
+              "score": 0.4818,
+              "vectorScore": 0.6146,
+              "keywordScore": 0.3291,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            },
+            {
+              "rank": 6,
+              "chunk_id": "agel_FY22_p2_c2",
+              "source_document": "agel_FY22.pdf",
+              "page_number": 2,
+              "document_type": "text",
+              "score": 0.4804,
+              "vectorScore": 0.6176,
+              "keywordScore": 0.316,
+              "metadataBoost": 0,
+              "is_expected_target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "active_retrieval_traces": [
+    {
+      "caseId": "T1",
+      "queryUsed": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAtK": true,
+      "targetRecall": 1,
+      "mrr": 1,
+      "matchedTargets": [
+        "agel_FY25.pdf::364"
+      ],
+      "missedTargets": [],
+      "trace": [
+        {
+          "rank": 1,
+          "chunk_id": "agel_FY25_p364_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.7079,
+          "vectorScore": 0.702,
+          "keywordScore": 0.8066,
+          "metadataBoost": 0.5,
+          "is_expected_target": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "agel_FY25_p364_c1",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.6758,
+          "vectorScore": 0.6525,
+          "keywordScore": 0.8066,
+          "metadataBoost": 0.5,
+          "is_expected_target": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "waree_FY24_p238_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.6065,
+          "vectorScore": 0.6938,
+          "keywordScore": 0.5822,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "waree_FY23_p182_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "document_type": "text",
+          "score": 0.6022,
+          "vectorScore": 0.6872,
+          "keywordScore": 0.5822,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "waree_FY23_p264_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 264,
+          "document_type": "text",
+          "score": 0.5861,
+          "vectorScore": 0.6828,
+          "keywordScore": 0.5293,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "waree_FY24_p238_c1",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.5775,
+          "vectorScore": 0.6492,
+          "keywordScore": 0.5822,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "agel_Q4-FY25_p21_c0",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.5541,
+          "vectorScore": 0.5704,
+          "keywordScore": 0.5731,
+          "metadataBoost": 0.4,
+          "is_expected_target": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "agel_Q4-FY25_p21_c1",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.5455,
+          "vectorScore": 0.5757,
+          "keywordScore": 0.5252,
+          "metadataBoost": 0.4,
+          "is_expected_target": false
+        }
+      ]
+    },
+    {
+      "caseId": "T1_followup",
+      "queryUsed": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAtK": true,
+      "targetRecall": 1,
+      "mrr": 1,
+      "matchedTargets": [
+        "agel_FY25.pdf::364"
+      ],
+      "missedTargets": [],
+      "trace": [
+        {
+          "rank": 1,
+          "chunk_id": "agel_FY25_p364_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.7205,
+          "vectorScore": 0.67,
+          "keywordScore": 1,
+          "metadataBoost": 0.35,
+          "is_expected_target": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "agel_FY25_p364_c2",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.711,
+          "vectorScore": 0.6553,
+          "keywordScore": 1,
+          "metadataBoost": 0.35,
+          "is_expected_target": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "waree_FY24_p238_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.6329,
+          "vectorScore": 0.667,
+          "keywordScore": 0.6972,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "waree_FY24_p238_c3",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.624,
+          "vectorScore": 0.7097,
+          "keywordScore": 0.5508,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "agel_Q4-FY25_p21_c0",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.606,
+          "vectorScore": 0.5655,
+          "keywordScore": 0.8536,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "renew_FY24_p170_c1",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text",
+          "score": 0.5857,
+          "vectorScore": 0.5785,
+          "keywordScore": 0.7788,
+          "metadataBoost": 0.15,
+          "is_expected_target": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "waree_FY23_p182_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "document_type": "text",
+          "score": 0.5856,
+          "vectorScore": 0.6606,
+          "keywordScore": 0.585,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "agel_Q4-FY25_p21_c2",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.5793,
+          "vectorScore": 0.5703,
+          "keywordScore": 0.7344,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        }
+      ]
+    },
+    {
+      "caseId": "T2",
+      "queryUsed": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAtK": true,
+      "targetRecall": 1,
+      "mrr": 1,
+      "matchedTargets": [
+        "agel_Q4-FY25.pdf::21"
+      ],
+      "missedTargets": [],
+      "trace": [
+        {
+          "rank": 1,
+          "chunk_id": "agel_Q4-FY25_p21_c0",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.6927,
+          "vectorScore": 0.6262,
+          "keywordScore": 0.7426,
+          "metadataBoost": 1,
+          "is_expected_target": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "agel_Q4-FY25_p21_c2",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.6676,
+          "vectorScore": 0.6334,
+          "keywordScore": 0.6234,
+          "metadataBoost": 1,
+          "is_expected_target": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "agel_FY25_p3_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 3,
+          "document_type": "text",
+          "score": 0.4807,
+          "vectorScore": 0.6043,
+          "keywordScore": 0.1916,
+          "metadataBoost": 0.4,
+          "is_expected_target": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "renew_FY24_p170_c0",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text",
+          "score": 0.4802,
+          "vectorScore": 0.6326,
+          "keywordScore": 0.2361,
+          "metadataBoost": 0.1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "agel_FY25_p3_c1",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 3,
+          "document_type": "text",
+          "score": 0.475,
+          "vectorScore": 0.6061,
+          "keywordScore": 0.164,
+          "metadataBoost": 0.4,
+          "is_expected_target": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "agel_FY23_p2_c0",
+          "source_document": "agel_FY23.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.4728,
+          "vectorScore": 0.6149,
+          "keywordScore": 0.1924,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "agel_FY25_p2_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.4678,
+          "vectorScore": 0.6186,
+          "keywordScore": 0.1026,
+          "metadataBoost": 0.4,
+          "is_expected_target": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "agel_FY23_p2_c2",
+          "source_document": "agel_FY23.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.4659,
+          "vectorScore": 0.6466,
+          "keywordScore": 0.0824,
+          "metadataBoost": 0.25,
+          "is_expected_target": false
+        }
+      ]
+    },
+    {
+      "caseId": "T3",
+      "queryUsed": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAtK": true,
+      "targetRecall": 1,
+      "mrr": 1,
+      "matchedTargets": [
+        "waree_FY24.pdf::238",
+        "waree_FY23.pdf::182"
+      ],
+      "missedTargets": [],
+      "trace": [
+        {
+          "rank": 1,
+          "chunk_id": "waree_FY24_p238_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.6412,
+          "vectorScore": 0.6308,
+          "keywordScore": 0.5248,
+          "metadataBoost": 1,
+          "is_expected_target": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "waree_FY23_p182_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "document_type": "text",
+          "score": 0.6366,
+          "vectorScore": 0.6198,
+          "keywordScore": 0.5348,
+          "metadataBoost": 1,
+          "is_expected_target": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "waree_FY23_p264_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 264,
+          "document_type": "text",
+          "score": 0.6157,
+          "vectorScore": 0.5993,
+          "keywordScore": 0.5045,
+          "metadataBoost": 1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "waree_FY24_p238_c1",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.6099,
+          "vectorScore": 0.6328,
+          "keywordScore": 0.3943,
+          "metadataBoost": 1,
+          "is_expected_target": true
+        },
+        {
+          "rank": 5,
+          "chunk_id": "waree_FY24_p2_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.6052,
+          "vectorScore": 0.6674,
+          "keywordScore": 0.2853,
+          "metadataBoost": 1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "waree_FY24_p2_c1",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.5997,
+          "vectorScore": 0.6841,
+          "keywordScore": 0.2202,
+          "metadataBoost": 1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "waree_FY24_p3_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 3,
+          "document_type": "text",
+          "score": 0.593,
+          "vectorScore": 0.6863,
+          "keywordScore": 0.1877,
+          "metadataBoost": 1,
+          "is_expected_target": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "waree_FY23_p2_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.5906,
+          "vectorScore": 0.6585,
+          "keywordScore": 0.2502,
+          "metadataBoost": 1,
+          "is_expected_target": false
+        }
+      ]
+    },
+    {
+      "caseId": "T4",
+      "queryUsed": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAtK": true,
+      "targetRecall": 1,
+      "mrr": 1,
+      "matchedTargets": [
+        "renew_FY24.pdf::170",
+        "renew_FY24.pdf::1"
+      ],
+      "missedTargets": [],
+      "trace": [
+        {
+          "rank": 1,
+          "chunk_id": "renew_FY24_p170_c0",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text",
+          "score": 0.5626,
+          "vectorScore": 0.649,
+          "keywordScore": 0.323,
+          "metadataBoost": 0.6,
+          "is_expected_target": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "renew_FY24_p1_c0",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 1,
+          "document_type": "OCR",
+          "score": 0.5335,
+          "vectorScore": 0.6199,
+          "keywordScore": 0.2821,
+          "metadataBoost": 0.6,
+          "is_expected_target": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "renew_FY24_p3_c0",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 3,
+          "document_type": "text",
+          "score": 0.5214,
+          "vectorScore": 0.5857,
+          "keywordScore": 0.323,
+          "metadataBoost": 0.6,
+          "is_expected_target": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "renew_FY24_p170_c1",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text",
+          "score": 0.4897,
+          "vectorScore": 0.5705,
+          "keywordScore": 0.2355,
+          "metadataBoost": 0.6,
+          "is_expected_target": true
+        },
+        {
+          "rank": 5,
+          "chunk_id": "waree_FY24_p3_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 3,
+          "document_type": "text",
+          "score": 0.4818,
+          "vectorScore": 0.6146,
+          "keywordScore": 0.3291,
+          "metadataBoost": 0,
+          "is_expected_target": false
+        },
+        {
+          "rank": 6,
+          "chunk_id": "agel_FY22_p2_c2",
+          "source_document": "agel_FY22.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.4804,
+          "vectorScore": 0.6176,
+          "keywordScore": 0.316,
+          "metadataBoost": 0,
+          "is_expected_target": false
+        },
+        {
+          "rank": 7,
+          "chunk_id": "waree_FY24_p2_c1",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.469,
+          "vectorScore": 0.6241,
+          "keywordScore": 0.2533,
+          "metadataBoost": 0,
+          "is_expected_target": false
+        },
+        {
+          "rank": 8,
+          "chunk_id": "waree_FY24_p2_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 2,
+          "document_type": "text",
+          "score": 0.4582,
+          "vectorScore": 0.6146,
+          "keywordScore": 0.2348,
+          "metadataBoost": 0,
+          "is_expected_target": false
+        }
+      ]
+    }
+  ],
+  "generation_mode": "live_gemini",
+  "case_results": [
+    {
+      "id": "T1",
+      "category": "AGEL FY25 Financial Figures (Native Text Table)",
+      "question": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+      "resolvedQuestion": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+      "expectedGrounded": true,
+      "actualGrounded": true,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [
+        "1,11,398",
+        "1,02,776"
+      ],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [],
+      "periodCuesMatched": [
+        "March 31, 2025",
+        "FY25"
+      ],
+      "periodPassed": true,
+      "currencyCuesMatched": [
+        "crore",
+        "₹"
+      ],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 1,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "According to Adani Green Energy Limited's (AGEL) FY25 Consolidated Balance Sheet as at March 31, 2025, the figures are:\n\n* **Total Non-Current Assets:** ₹ 1,02,776 crore [SOURCE 1]\n* **Total Assets:** ₹ 1,11,398 crore [SOURCE 1]",
+      "citationAudits": [
+        {
+          "caseId": "T1",
+          "chunk_id": "agel_FY25_p364_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.7079,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 584,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        }
+      ]
+    },
+    {
+      "id": "T1_followup",
+      "category": "Multi-Turn Follow-Up Resolution",
+      "question": "What was the comparable Total Assets figure for the previous year?",
+      "resolvedQuestion": "What were Adani Green Energy Limited's Total Assets as at March 31, 2024?",
+      "expectedGrounded": true,
+      "actualGrounded": true,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [
+        "88,538"
+      ],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [],
+      "periodCuesMatched": [
+        "March 31, 2024",
+        "2024"
+      ],
+      "periodPassed": true,
+      "currencyCuesMatched": [
+        "crore",
+        "₹"
+      ],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 1,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "Adani Green Energy Limited's Total Assets as at March 31, 2024 were ₹88,538 crore [SOURCE 1].",
+      "citationAudits": [
+        {
+          "caseId": "T1_followup",
+          "chunk_id": "agel_FY25_p364_c0",
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text",
+          "score": 0.7205,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 584,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "Scanned-Document OCR Extraction (AGEL Q4-FY25)",
+      "question": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+      "resolvedQuestion": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+      "expectedGrounded": true,
+      "actualGrounded": true,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [
+        "12,422",
+        "9,495",
+        "3,278"
+      ],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [],
+      "periodCuesMatched": [
+        "31.03.2025",
+        "FY25",
+        "Q4"
+      ],
+      "periodPassed": true,
+      "currencyCuesMatched": [
+        "crore",
+        "₹"
+      ],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 1,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "Based on Adani Green Energy Limited (AGEL)'s Audited Consolidated Financial Results for Q4-FY25 (`agel_Q4-FY25.pdf`), the figures are as follows:\n\n* **For the year ended 31.03.2025 (FY25):**\n  * **Total Income:** ₹12,422 crore [SOURCE 1]\n  * **Power Supply Revenue:** ₹9,495 crore [SOURCE 1]\n\n* **For the 3 months ended 31.03.2025 (Q4 FY25):**\n  * **Total Income:** ₹3,278 crore [SOURCE 1]\n\n*(Note: The supporting financial statement is an OCR-processed page [SOURCE 1].)*",
+      "citationAudits": [
+        {
+          "caseId": "T2",
+          "chunk_id": "agel_Q4-FY25_p21_c0",
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR",
+          "score": 0.6927,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 50,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "category": "Multi-Period Comparison Across Waaree Reports",
+      "question": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+      "resolvedQuestion": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+      "expectedGrounded": true,
+      "actualGrounded": true,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [
+        "11,493.50",
+        "9,912.16",
+        "33,006.46"
+      ],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [
+        "19,369.79",
+        "19,678.37"
+      ],
+      "periodCuesMatched": [
+        "March 31, 2024",
+        "March 31, 2023",
+        "FY24",
+        "FY23"
+      ],
+      "periodPassed": true,
+      "currencyCuesMatched": [
+        "million",
+        "₹"
+      ],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 3,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "Based on the retrieved evidence for Waaree Energies Limited, here is the comparison of **Property, plant and equipment** and **Total non-current assets** between FY23 and FY24, including comparative figures reported across the different reports:\n\n### 1. Property, plant and equipment\n* **As at March 31, 2024 (FY24 Report):** ₹11,493.50 million [SOURCE 1]\n* **As at March 31, 2023:** \n  * Reported in the **FY24 Report**: ₹9,912.16 million [SOURCE 1]\n  * Reported in the **FY23 Report**: ₹9,912.16 million [SOURCE 2]\n* **As at March 31, 2022:**\n  * Reported in the **FY23 Balance Sheet** (`waree_FY23.pdf` p. 182): ₹5,648.33 million *(Note: This reflects the restated amount; see below)* [SOURCE 2]\n  * Originally reported vs. restated breakdown (Note 59 of FY23 Report): Originally reported as ₹5,181.72 million, with a restatement of ₹466.61 million, resulting in a restated amount of ₹5,648.33 million [SOURCE 3].\n\n### 2. Total non-current assets\n* **As at March 31, 2024 (FY24 Report):** ₹33,006.46 million [SOURCE 1]\n* **As at March 31, 2023:**\n  * Reported in the **FY24 Report**: ₹19,369.79 million [SOURCE 1]\n  * Reported in the **FY23 Report**: ₹19,678.37 million [SOURCE 2]\n  * *Note on Comparative Difference:* The March 31, 2023 figure for Total non-current assets differs across the two reports, appearing as **₹19,369.79 million** in the FY24 Consolidated Balance Sheet [SOURCE 1] and **₹19,678.37 million** in the FY23 Consolidated Balance Sheet [SOURCE 2], indicating a comparative restatement or reclassification.\n* **As at March 31, 2022 (FY23 Report):** ₹8,932.35 million [SOURCE 2]",
+      "citationAudits": [
+        {
+          "caseId": "T3",
+          "chunk_id": "waree_FY24_p238_c0",
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text",
+          "score": 0.6412,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 348,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        },
+        {
+          "caseId": "T3",
+          "chunk_id": "waree_FY23_p182_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "document_type": "text",
+          "score": 0.6366,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 292,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        },
+        {
+          "caseId": "T3",
+          "chunk_id": "waree_FY23_p264_c0",
+          "source_document": "waree_FY23.pdf",
+          "page_number": 264,
+          "document_type": "text",
+          "score": 0.6157,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 292,
+          "matchesExpectedTarget": false,
+          "documentTypeMatchesTarget": null
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "category": "ReNew Document Identification, Period & Units",
+      "question": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+      "resolvedQuestion": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+      "expectedGrounded": true,
+      "actualGrounded": true,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [
+        "ReNew Energy Global",
+        "March 31, 2024"
+      ],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [
+        "INR",
+        "USD",
+        "million"
+      ],
+      "periodCuesMatched": [
+        "March 31, 2024",
+        "FY24",
+        "2024"
+      ],
+      "periodPassed": true,
+      "currencyCuesMatched": [
+        "INR",
+        "USD",
+        "million"
+      ],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 1,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "Based on the retrieved sources:\n\n* **Company:** ReNew Energy Global PLC issued `renew_FY24.pdf` [SOURCE 1].\n* **Reporting Period:** FY24 (with financial statement figures presented for the years ended March 31, 2024, and March 31, 2023) [SOURCE 1].\n* **Currency and Units:** The consolidated financial statements are presented in **INR and USD millions** (with amounts in millions, except share and par value data) [SOURCE 1].",
+      "citationAudits": [
+        {
+          "caseId": "T4",
+          "chunk_id": "renew_FY24_p170_c0",
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text",
+          "score": 0.5626,
+          "fileExistsInCorpus": true,
+          "pageWithinPdfBounds": true,
+          "pdfTotalPages": 244,
+          "matchesExpectedTarget": true,
+          "documentTypeMatchesTarget": true
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "category": "Safe Refusal When Information Is Unavailable",
+      "question": "What was Innovate Inc.'s Net Income in 2023 according to the uploaded financial reports?",
+      "resolvedQuestion": "What was Innovate Inc.'s Net Income in 2023 according to the uploaded financial reports?",
+      "expectedGrounded": false,
+      "actualGrounded": false,
+      "groundingMatch": true,
+      "model": "gemini-3.5-flash-lite",
+      "retrievalCount": 8,
+      "requiredValuesMatched": [],
+      "requiredValuesMissing": [],
+      "anyOfGroupsPassed": true,
+      "restatementValuesMissing": [],
+      "restatementCaptured": true,
+      "citationDocTypesConsistent": true,
+      "optionalContextMatched": [],
+      "periodCuesMatched": [],
+      "periodPassed": true,
+      "currencyCuesMatched": [],
+      "currencyPassed": true,
+      "ocrCitationVerified": true,
+      "refusalCuesMatched": [
+        "not contain",
+        "do not contain"
+      ],
+      "hallucinationMatches": [],
+      "refusalPassed": true,
+      "citationsCount": 0,
+      "allCitationsValidInCorpus": true,
+      "passed": true,
+      "answer": "The retrieved sources do not contain any financial reports or data for \"Innovate Inc.\" or its Net Income in 2023. The corpus only contains financial documents and reports for Waaree Energies Limited, ReNew Energy Global PLC, and Adani Green Energy Limited (AGEL).",
+      "citationAudits": []
+    }
+  ],
+  "citation_audits": [
+    {
+      "caseId": "T1",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.7079,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T1_followup",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.7205,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T2",
+      "chunk_id": "agel_Q4-FY25_p21_c0",
+      "source_document": "agel_Q4-FY25.pdf",
+      "page_number": 21,
+      "document_type": "OCR",
+      "score": 0.6927,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 50,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY24_p238_c0",
+      "source_document": "waree_FY24.pdf",
+      "page_number": 238,
+      "document_type": "text",
+      "score": 0.6412,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 348,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p182_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 182,
+      "document_type": "text",
+      "score": 0.6366,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p264_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 264,
+      "document_type": "text",
+      "score": 0.6157,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": false,
+      "documentTypeMatchesTarget": null
+    },
+    {
+      "caseId": "T4",
+      "chunk_id": "renew_FY24_p170_c0",
+      "source_document": "renew_FY24.pdf",
+      "page_number": 170,
+      "document_type": "text",
+      "score": 0.5626,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 244,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    }
+  ],
+  "failure_path_audits": [
+    {
+      "name": "empty_question_rejected",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorMessage": "Invalid request payload.",
+      "passed": true
+    },
+    {
+      "name": "malformed_json_rejected",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorMessage": "Invalid JSON request body.",
+      "passed": true
+    },
+    {
+      "name": "unready_index_503",
+      "expectedStatus": 503,
+      "actualStatus": 503,
+      "expectedCode": "INDEX_NOT_READY",
+      "actualCode": "INDEX_NOT_READY",
+      "errorMessage": "Vector index artifacts are not yet complete in /var/folders/yw/xxh92k7s7n5gr6pq3t5r7fgc0000gn/T/finrag-empty-wGr72c. Expected manifest.json, chunks.json, and embeddings.f32.",
+      "passed": true
+    },
+    {
+      "name": "upstream_429_mapped",
+      "expectedStatus": 429,
+      "actualStatus": 429,
+      "expectedCode": "RATE_LIMITED",
+      "actualCode": "RATE_LIMITED",
+      "errorMessage": "Upstream Gemini API rate limit reached. Please retry shortly.",
+      "passed": true
+    }
+  ],
+  "upstream_retries": [],
+  "summary": {
+    "grounded_retrieval_avg_recall": 1,
+    "grounded_retrieval_avg_mrr": 1,
+    "generation_cases_passed": 6,
+    "generation_cases_total": 6,
+    "citations_total": 7,
+    "citations_valid_in_corpus": 7,
+    "failure_paths_passed": 4,
+    "failure_paths_total": 4
+  }
+}

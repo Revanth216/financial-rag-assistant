@@ -1,0 +1,354 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{default}
+\usepackage{fontspec}
+\setsansfont{Arial}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+
+\definecolor{navy}{HTML}{10243A}
+\definecolor{ink}{HTML}{1B2E42}
+\definecolor{teal}{HTML}{078A78}
+\definecolor{mint}{HTML}{E7F5F0}
+\definecolor{bluewash}{HTML}{EEF3F8}
+\definecolor{slate}{HTML}{64758A}
+\definecolor{gold}{HTML}{E7AA47}
+\definecolor{red}{HTML}{B94A48}
+\definecolor{line}{HTML}{D8E1E9}
+\definecolor{paper}{HTML}{F7F9FB}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{teal}\raise0.15ex\hbox{\small$\blacktriangleright$}}
+\setbeamertemplate{itemize subitem}{\color{slate}\tiny$\bullet$}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamercolor{frametitle}{fg=navy,bg=paper}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamercolor{structure}{fg=teal}
+\setbeamercolor{alerted text}{fg=teal}
+\setbeamertemplate{frametitle}{\vspace{0.14cm}\insertframetitle\par\vspace{0.04cm}\textcolor{teal}{\rule{0.8cm}{1.5pt}}\vspace{0.08cm}}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{%
+    \begin{beamercolorbox}[wd=.77\paperwidth,ht=2.6ex,dp=1.0ex,leftskip=1.1em]{author in head/foot}%
+      \color{slate}\scriptsize Financial Document RAG Assistant \,|\, Technical Architecture \& Verification
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.23\paperwidth,ht=2.6ex,dp=1.0ex,rightskip=1.1em plus1fil]{date in head/foot}%
+      \color{slate}\scriptsize \insertframenumber\hspace{0.3em}/\hspace{0.3em}\inserttotalframenumber
+    \end{beamercolorbox}%
+  }%
+}
+\setbeamersize{text margin left=0.7cm,text margin right=0.7cm}
+\newcommand{\source}[1]{\par\vfill{\color{slate}\tiny Source: #1}\vspace{0.05cm}}
+\newcommand{\metric}[3]{\begin{minipage}[t]{#1}\centering{\color{teal}\fontsize{23}{27}\selectfont\bfseries #2}\par\vspace{0.06cm}{\color{slate}\small #3}\end{minipage}}
+\newcommand{\whycard}[4]{%
+  \begin{tikzpicture}
+    \node[rounded corners=4pt,fill=#1,draw=line,inner sep=7pt,text width=#2,align=left,font=\scriptsize]{%
+      {\small\bfseries\color{navy}#3}\\[0.08cm]#4
+    };
+  \end{tikzpicture}%
+}
+
+\begin{document}
+
+% 1 — Cover
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.south west) rectangle (current page.north east);
+  \fill[teal] ([xshift=-0.45cm]current page.north east) -- ([xshift=-0.45cm,yshift=-4.8cm]current page.north east) -- ([xshift=-2.15cm,yshift=-4.8cm]current page.north east) -- cycle;
+  \fill[gold] ([xshift=-0.45cm,yshift=-4.8cm]current page.north east) -- ([xshift=-2.15cm,yshift=-4.8cm]current page.north east) -- ([xshift=-2.15cm,yshift=-7.3cm]current page.north east) -- cycle;
+\end{tikzpicture}
+\vspace{0.5cm}
+{\color{mint}\small MULTIMODAL FINANCIAL RAG \,/\, ARCHITECTURE \,/\, FULL PRODUCTION VERIFICATION}\par
+\vspace{0.48cm}
+{\color{white}\fontsize{29}{35}\selectfont\bfseries Financial Document\\RAG Assistant}\par
+\vspace{0.35cm}
+{\color{white!85}\large Stack choices, engineering trade-offs, and 14,909-chunk evaluation}\par
+\vspace{0.5cm}
+{\color{white!75}\normalsize 14 financial reports \,|\, 4,697 extracted pages \,|\, Gates G1--G7 Passed \,|\, Vercel Pre-Deploy Ready}\par
+\vfill
+\begin{tikzpicture}[node distance=0.3cm, every node/.style={font=\footnotesize}]
+  \node[rounded corners=3pt,draw=white!45,fill=navy!80,text=white,minimum width=2.3cm,minimum height=0.75cm] (a) {14 PDFs + Images};
+  \node[rounded corners=3pt,draw=white!45,fill=navy!80,text=white,minimum width=2.6cm,minimum height=0.75cm,right=of a] (b) {PyMuPDF + Tesseract};
+  \node[rounded corners=3pt,draw=white!45,fill=navy!80,text=white,minimum width=2.5cm,minimum height=0.75cm,right=of b] (c) {768d Gemini Index};
+  \node[rounded corners=3pt,draw=teal,fill=teal,text=white,minimum width=2.7cm,minimum height=0.75cm,right=of c] (d) {Verified + Page Proof};
+  \draw[-{Stealth[length=2mm]},white!65,thick] (a)--(b);
+  \draw[-{Stealth[length=2mm]},white!65,thick] (b)--(c);
+  \draw[-{Stealth[length=2mm]},white!65,thick] (c)--(d);
+\end{tikzpicture}
+\vspace{0.45cm}
+\end{frame}
+
+% 2 — Assignment Requirements & Corpus Realities
+\begin{frame}{Assignment requirements met real-world financial PDF hazards}
+\framesubtitle{Mapped from Assignment\_Document\_GET.docx to 116.5 MB of multi-format corporate filings}
+\begin{columns}[T,onlytextwidth]
+  \column{0.31\textwidth}
+  \textbf{Corpus \& formats}\par\vspace{0.15cm}
+  \whycard{bluewash}{3.75cm}{14 PDFs (4,718 pages)}{AGEL FY18--FY25 + Q4-FY25; ReNew FY22--24; Waaree FY23--24.\\[0.1cm]\textbf{Mix:} native text tables, 35 scanned filing pages, plus PNG/JPEG OCR support.}
+  \column{0.035\textwidth}\centering\vspace{1.2cm}{\color{teal}\Large $\rightarrow$}
+  \column{0.31\textwidth}
+  \textbf{Observed hazards (Phase 1)}\par\vspace{0.15cm}
+  \whycard{bluewash}{3.75cm}{Silent data corruption risks}{Noisy Adobe \texttt{HiddenHorzOCR} on all 35 scans of \texttt{agel\_Q4-FY25.pdf}; halftone scan noise (\texttt{Z,841}); naive table extractors dropping columns or garbling headers.}
+  \column{0.035\textwidth}\centering\vspace{1.2cm}{\color{teal}\Large $\rightarrow$}
+  \column{0.31\textwidth}
+  \textbf{Engineering goals}\par\vspace{0.15cm}
+  \whycard{mint}{3.75cm}{Bonus \& safety targets}{Table-aware chunking, follow-up memory, strict evidence-only refusal when absent, page provenance, and serverless Vercel Hobby deployment.}
+\end{columns}
+\source{Assignment\_Document\_GET.docx; Phase 1 dataset inventory \& Phase 3 extraction logs}
+\end{frame}
+
+% 3 — Two-Stage Architecture & Why
+\begin{frame}{Why we split offline ingestion from the online Next.js app}
+\framesubtitle{Each environment runs only the runtime dependencies it genuinely needs}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \foreach \x/\title/\body/\fillc in {0.9/{Extract \& OCR}/{PyMuPDF + pdfplumber\\+ Tesseract 5.5.5}/bluewash,3.6/{Table Chunk}/{Page-locked, repeated\\headers + metadata}/bluewash,6.3/{Embed Index}/{gemini-embedding-001\\768d L2 Float32}/mint,9.0/{Hybrid Search}/{0.80 vec + 0.15 key\\+ 0.05 metadata}/bluewash,11.7/{Grounded Chat}/{gemini-3.5-flash-lite\\+ page citations}/mint} {
+    \node[rounded corners=4pt,fill=\fillc,draw=line,minimum width=2.3cm,minimum height=1.75cm,align=center,font=\scriptsize] at (\x,2.65) {{\bfseries\color{navy}\footnotesize\title}\\[0.12cm]\color{slate}\body};
+  }
+  \foreach \x in {2.08,4.78,7.48,10.18} {\draw[-{Stealth[length=2mm]},teal,thick] (\x,2.65)--(\x+0.34,2.65);}
+  \node[anchor=west,font=\scriptsize\bfseries\color{navy}] at (0.15,1.2) {STAGE 1: OFFLINE PYTHON 3.11 PIPELINE (LOCAL)};
+  \draw[slate,thick] (0.15,1.42)--(7.45,1.42);
+  \node[anchor=west,font=\scriptsize\bfseries\color{teal}] at (7.85,1.2) {STAGE 2: VERCEL SERVERLESS WEB APP};
+  \draw[teal,thick] (7.85,1.42)--(12.85,1.42);
+  \node[rounded corners=3pt,fill=navy,text=white,text width=12.4cm,align=center,inner sep=7pt,font=\scriptsize] at (6.5,0.35) {\textbf{Why this split:} Keeps Python, PyMuPDF, Tesseract binaries, and 116 MB of raw PDFs out of Vercel serverless bundles (\texttt{68.67 MB} vs \texttt{250 MB} limit).};
+\end{tikzpicture}
+\source{ingestion/*, scripts/* (offline) vs app/*, lib/* (online Next.js 15 App Router)}
+\end{frame}
+
+% 4 — Why Ingestion & OCR Choices
+\begin{frame}{Why plain Python, PyMuPDF/pdfplumber guardrails, and Tesseract OCR}
+\framesubtitle{Explicit numeric-recall verification prevented silent financial table corruption}
+\begin{columns}[T,onlytextwidth]
+  \column{0.48\textwidth}
+  \whycard{bluewash}{6.0cm}{1. Plain Python modules (No LangChain)}{%
+    \textbf{Used:} Modular \texttt{extractor.py}, \texttt{tables.py}, \texttt{ocr.py}, \texttt{chunker.py} + Pydantic schemas.\\[0.06cm]
+    \textbf{Why:} Financial tables fail silently in generic loaders (dropped columns, rotated headers). Plain code lets us audit all 4,718 pages.%
+  }\par\vspace{0.14cm}
+  \whycard{mint}{6.0cm}{2. PyMuPDF + pdfplumber ($\ge 0.90$ guard)}{%
+    \textbf{Used:} \texttt{pdfplumber} Markdown tables verified against raw page multi-digit numbers.\\[0.06cm]
+    \textbf{Why:} Verified \textbf{1,848} Markdown table pages; fell back safely to lossless \texttt{pymupdf\_text} on \textbf{161} pages.%
+  }
+  \column{0.04\textwidth}
+  \column{0.48\textwidth}
+  \whycard{mint}{6.0cm}{3. Tesseract 5.5.5 + HiddenHorzOCR}{%
+    \textbf{Used:} Local Tesseract (300 DPI) for scanned PDFs \& PNG/JPEG; detects \texttt{HiddenHorzOCR}.\\[0.06cm]
+    \textbf{Why:} Free, local, caught \textbf{35/35} scans in \texttt{agel\_Q4-FY25.pdf}; upgraded \textbf{17} prose pages and preserved \textbf{18} shaded tables.%
+  }\par\vspace{0.14cm}
+  \whycard{bluewash}{6.0cm}{4. OCR noise filter \& header repair}{%
+    \textbf{Why:} Photo artwork produced symbol noise (\texttt{short\_sym\_ratio} $\ge 0.65$). Filtered \textbf{35} photo pages while repairing \textbf{1,219} currency units.%
+  }
+\end{columns}
+\source{Phase 3 extraction report; ingestion/extractor.py, ocr.py, tables.py, chunker.py}
+\end{frame}
+
+% 5 — Why Chunking, Embeddings & Vector Storage Choices
+\begin{frame}{Why table-aware chunking, Gemini 768d embeddings, and binary Float32Array}
+\framesubtitle{Optimized for exact financial table provenance and zero-infrastructure Vercel deployment}
+\begin{columns}[T,onlytextwidth]
+  \column{0.315\textwidth}
+  \whycard{bluewash}{3.85cm}{Table-aware chunking}{%
+    \textbf{Used:} $\sim$1,450 chars, 200 overlap, single-page boundary, repeated table headers + metadata banner.\\[0.1cm]
+    \textbf{Why vs fixed splits:} Keeps exact page citations and keeps table rows aligned under FY column headers.%
+  }
+  \column{0.025\textwidth}
+  \column{0.315\textwidth}
+  \whycard{mint}{3.85cm}{gemini-embedding-001 (768d)}{%
+    \textbf{Used:} Hosted Gemini embeddings (\texttt{RETRIEVAL\_DOCUMENT} / \texttt{QUERY}), 768d L2-normalized.\\[0.1cm]
+    \textbf{Why vs 3072d or local:} Zero ML weights in Vercel; 768d shrinks vectors \textbf{4$\times$} (\textbf{43.68 MB}) with norm err $< 2\times 10^{-7}$.%
+  }
+  \column{0.025\textwidth}
+  \column{0.315\textwidth}
+  \whycard{bluewash}{3.85cm}{Float32Array + JSON store}{%
+    \textbf{Used:} Binary little-endian \texttt{embeddings.f32} + \texttt{chunks.json} + \texttt{manifest.json}.\\[0.1cm]
+    \textbf{Why vs hosted DB:} Zero DB ops/cost/network hop; sub-50ms in-memory search inside \textbf{68.67 MB} Vercel limit.%
+  }
+\end{columns}
+\vspace{0.12cm}
+\begin{center}\scriptsize Checkpoint parity verified: resuming from \texttt{995 / 14,909} preserved early Free-Tier vectors byte-for-byte.\end{center}
+\source{Phase 4 indexing report; ingestion/chunker.py, embedder.py; lib/indexStore.ts, embeddings.ts}
+\end{frame}
+
+% 6 — Why Retrieval, LLM & Frontend Choices
+\begin{frame}{Why hybrid 0.80/0.15/0.05 retrieval, gemini-3.5-flash-lite, and Next.js 15}
+\framesubtitle{Production tuning, model lifecycle adaptation, and serverless resiliency}
+\begin{columns}[T,onlytextwidth]
+  \column{0.48\textwidth}
+  \whycard{bluewash}{6.0cm}{Hybrid retrieval (0.80 / 0.15 / 0.05)}{%
+    \textbf{Used:} L2 cosine + IDF keyword + metadata boost (\texttt{K=8}, \texttt{maxPerPage=2}) + follow-up rewriter.\\[0.06cm]
+    \textbf{Why:} Exact filename hits plus semantic recall; production tuning lifted \textbf{MRR 0.900 $\rightarrow$ 1.000} and \textbf{Hit@1 0.80 $\rightarrow$ 1.00}.%
+  }\par\vspace{0.14cm}
+  \whycard{mint}{6.0cm}{Next.js 15 + Zod + Optional PDF links}{%
+    \textbf{Why:} Unified UI + serverless API on Vercel Hobby; backend-only citations; safe pills when external storage is unset.%
+  }
+  \column{0.04\textwidth}
+  \column{0.48\textwidth}
+  \whycard{mint}{6.0cm}{gemini-3.5-flash-lite + 10-rule prompt}{%
+    \textbf{Used:} Fast chat model replacing deprecated \texttt{2.5-flash}, \texttt{temperature=0.1}.\\[0.06cm]
+    \textbf{Why:} Strict table reading (fixed baseline T3), restatement disclosure, OCR caveats, and \texttt{INSUFFICIENT\_EVIDENCE:} refusals.%
+  }\par\vspace{0.14cm}
+  \whycard{bluewash}{6.0cm}{Production resiliency (W4 \& W10 fixes)}{%
+    \textbf{Why:} Single server retry (\texttt{1.5s}) + explicit HTTP \texttt{503 UPSTREAM\_UNAVAILABLE} (\texttt{Retry-After: 5}) prevents generic 500 errors.%
+  }
+\end{columns}
+\source{lib/retrieval.ts, gemini.ts, chatHandler.ts, prompts.ts, citations.ts, documentStorage.ts}
+\end{frame}
+
+% 7 — Production Corpus & Gates G1–G4
+\begin{frame}{Full production corpus \& index completed (Gates G1--G4 PASS)}
+\framesubtitle{All 14 corporate PDFs indexed cleanly without synthetic fixtures or mocked vectors}
+\vspace{0.15cm}
+\begin{columns}[T,onlytextwidth]
+  \column{0.24\textwidth}\metric{3.2cm}{14}{PDF reports (116.5 MB)}
+  \column{0.24\textwidth}\metric{3.2cm}{4,697}{indexed pages (21 blank)}
+  \column{0.24\textwidth}\metric{3.2cm}{14,909}{chunks (8,031 table)}
+  \column{0.24\textwidth}\metric{3.2cm}{44.78 MB}{index gzipped}
+\end{columns}
+\vspace{0.55cm}
+\begin{center}
+\begin{tikzpicture}
+  \node[rounded corners=4pt,fill=mint,draw=teal,minimum width=2.85cm,minimum height=1.05cm,align=center,font=\scriptsize] (g1) {\textbf{G1--G2 PASS}\\Dataset audit \&\\PyMuPDF/OCR extract};
+  \node[rounded corners=4pt,fill=mint,draw=teal,minimum width=2.85cm,minimum height=1.05cm,align=center,font=\scriptsize] (g3) at (3.35,0) {\textbf{G3 PASS}\\14,909 chunks, 0 leaks,\\1,219 units repaired};
+  \node[rounded corners=4pt,fill=mint,draw=teal,minimum width=2.85cm,minimum height=1.05cm,align=center,font=\scriptsize] (g4) at (6.7,0) {\textbf{G4 PASS}\\768d embeddings,\\norm err $< 2\times 10^{-7}$};
+  \node[rounded corners=4pt,fill=mint,draw=teal,minimum width=3.1cm,minimum height=1.05cm,align=center,font=\scriptsize] (g5) at (10.2,0) {\textbf{G5--G7 PASS}\\Production eval passed\\across all 14,909 chunks};
+  \draw[-{Stealth[length=2mm]},teal,thick] (g1)--(g3);
+  \draw[-{Stealth[length=2mm]},teal,thick] (g3)--(g4);
+  \draw[-{Stealth[length=2mm]},teal,thick] (g4)--(g5);
+\end{tikzpicture}
+\end{center}
+\vspace{0.25cm}
+\begin{center}\scriptsize SHA-256 verified invariant across evaluation \& hardening: \texttt{chunks.json} (23.24 MB), \texttt{embeddings.f32} (43.68 MB), \texttt{manifest.json} (1.9 KB).\end{center}
+\source{Phase 4 indexing report; data/chunking\_report.json; data/manifest.json}
+\end{frame}
+
+% 8 — Full Production Evaluation Metrics (G5, G6, G7)
+\begin{frame}{Full 14,909-chunk evaluation passed Quality Gates G5, G6, and G7}
+\framesubtitle{Evaluated live with gemini-embedding-001 (768d) queries and gemini-3.5-flash-lite}
+\begin{columns}[T,onlytextwidth]
+  \column{0.58\textwidth}
+  \textbf{Production Retrieval Sweep (K = 8, live vectors)}\par\vspace{0.08cm}
+  {\scriptsize\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lcccc}
+  \toprule
+  \textbf{Config (Vec/Key/Meta)} & \textbf{Recall} & \textbf{MRR} & \textbf{Hit@1} & \textbf{T3} \\
+  \midrule
+  \textbf{0.80 / 0.15 / 0.05 (Active)} & \textbf{1.000} & \textbf{1.000} & \textbf{1.00} & \textbf{PASS} \\
+  0.65 / 0.25 / 0.10 (Legacy) & 1.000 & 0.900 & 0.80 & PASS \\
+  0.50 / 0.35 / 0.15 (Balanced) & 1.000 & 0.867 & 0.80 & PASS \\
+  0.35 / 0.50 / 0.15 (Keyword) & 0.900 & 0.767 & 0.60 & PASS \\
+  \bottomrule
+  \end{tabular}
+  }
+  \par\vspace{0.16cm}
+  \textbf{Verification Totals Against Original PDFs}\par\vspace{0.06cm}
+  \begin{itemize}\setlength{\itemsep}{0.05cm}\scriptsize
+    \item \textbf{Ground-truth PDF anchors:} 10 / 10 page blocks (4,718 pages).
+    \item \textbf{Citations valid in corpus:} \textbf{11 / 11} (0 out-of-bounds, 0 invented).
+    \item \textbf{Target facets cited:} \textbf{7 / 7} (\texttt{targetCitationCoverage = 1.00}).
+    \item \textbf{Failure paths:} \textbf{5 / 5} (\texttt{400}, \texttt{429}, \texttt{503 INDEX}, \texttt{503 UPSTREAM}).
+  \end{itemize}
+  \column{0.40\textwidth}
+  \vspace{0.05cm}
+  \begin{tikzpicture}
+    \node[rounded corners=5pt,fill=navy,inner sep=10pt,text width=4.5cm,align=left,text=white]{%
+      {\fontsize{22}{25}\selectfont\bfseries 6 / 6}\par{\scriptsize scenarios passed (T1--T5 + follow-up)}\\[0.22cm]
+      {\fontsize{22}{25}\selectfont\bfseries 22 / 22}\par{\scriptsize figures verified on original PDFs}\\[0.22cm]
+      {\fontsize{22}{25}\selectfont\bfseries 32 / 32}\par{\scriptsize claim lines cited \& PDF-verified}%
+    };
+  \end{tikzpicture}
+\end{columns}
+\source{data/eval\_results\_prod.json; data/answer\_number\_verification\_prod.json; Phase 7 report}
+\end{frame}
+
+% 9 — Real Verified Production Scenarios (T1–T5 + Follow-up)
+\begin{frame}{Every scenario matched original PDF evidence without hallucination}
+\framesubtitle{Sample verified outputs produced live from the 14,909-chunk production index}
+\begin{columns}[T,onlytextwidth]
+  \column{0.49\textwidth}
+  \whycard{white}{6.3cm}{\color{teal}T1 + Follow-up \,|\, AGEL Assets (Native Text)}{%
+    \textbf{FY25:} Total Assets \textbf{INR 1,11,398 crore}, Non-Current \textbf{1,02,776 crore} (\texttt{agel\_FY25.pdf, p. 364}).\\[0.06cm]
+    \textbf{Follow-up (FY24):} Resolved to FY24 comparative \& FY24 report: \textbf{INR 88,538 crore} (\texttt{agel\_FY24.pdf, p. 416}; \texttt{agel\_FY25.pdf, p. 364}).%
+  }\par\vspace{0.18cm}
+  \whycard{white}{6.3cm}{\color{gold!80!black}T2 \,|\, AGEL Q4-FY25 Results (Scanned OCR)}{%
+    Full-year FY25 Total Income \textbf{INR 12,422 crore}, Power Supply \textbf{INR 9,495 crore}; Q4 Total Income \textbf{INR 3,278 crore} (\texttt{agel\_Q4-FY25.pdf, p. 21}, \texttt{type=OCR} + scan caveat).%
+  }
+  \column{0.02\textwidth}
+  \column{0.49\textwidth}
+  \whycard{white}{6.3cm}{\color{navy}T3 \,|\, Waaree FY23 vs FY24 (Multi-Doc Restatement)}{%
+    PPE \textbf{11,493.50M} vs \textbf{9,912.16M}. Total NCA: \textbf{33,006.46M} (FY24); FY23 comparative reported as \textbf{19,369.79M} (\texttt{waree\_FY24.pdf, p. 238}) vs originally \textbf{19,678.37M} (\texttt{waree\_FY23.pdf, p. 182}) — flags \textbf{308.58M} reclassification + standalone tables.%
+  }\par\vspace{0.18cm}
+  \whycard{white}{6.3cm}{\color{slate}T4 \& T5 \,|\, ReNew Attribution + Refusal}{%
+    \textbf{T4:} ReNew Energy Global PLC, FY24 (March 31, 2024), INR \& USD millions (\texttt{renew\_FY24.pdf, p. 115, 218}).\\[0.06cm]
+    \textbf{T5:} \textit{Innovate Inc.} (absent across 4,718 pages) $\rightarrow$ safe refusal (\texttt{grounded: false, sources: []}).%
+  }
+\end{columns}
+\source{data/eval\_results\_prod.json; data/answer\_number\_verification\_prod.json}
+\end{frame}
+
+% 10 — Vercel Bundle Audit & Link Hardening
+\begin{frame}{Vercel serverless tracing fixed cleanly under the 250 MB limit}
+\framesubtitle{Audited directly from Next.js .nft.json build manifests before deployment}
+\begin{columns}[T,onlytextwidth]
+  \column{0.58\textwidth}
+  {\scriptsize\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lrrr}
+  \toprule
+  \textbf{Serverless Route} & \textbf{Before} & \textbf{After} & \textbf{Tar.gz} \\
+  \midrule
+  \texttt{/api/chat} & 184.57 MB & \textbf{68.67 MB} & 45.26 MB \\
+  \texttt{/api/health} & 184.50 MB & \textbf{68.06 MB} & 45.11 MB \\
+  \texttt{/api/documents/[file]} & 714.27 MB & \textbf{1.13 MB} & 0.33 MB \\
+  \midrule
+  \textbf{Vercel Limit} & \textbf{250 MB} & \textbf{PASS (27.5\%)} & --- \\
+  \bottomrule
+  \end{tabular}
+  }
+  \par\vspace{0.2cm}
+  \textbf{What the} \texttt{.nft.json} \textbf{cleanup eliminated}\par\vspace{0.08cm}
+  \begin{itemize}\setlength{\itemsep}{0.08cm}\scriptsize
+    \item \textbf{0} raw PDFs (\texttt{116 MB}), \textbf{0} \texttt{.venv/} files, \textbf{0} \texttt{data/extracted/}, \textbf{0} logs, \textbf{0} \texttt{.env*} secrets traced into any function bundle.
+    \item Document route now serves 307 redirects if \texttt{DOCUMENT\_STORAGE\_BASE\_URL} is set, or renders plain \texttt{[file.pdf, p. N]} pills without broken links when unset.
+  \end{itemize}
+  \column{0.39\textwidth}
+  \whycard{mint}{4.9cm}{Test \& Build Hygiene}{%
+    \begin{itemize}\setlength{\itemsep}{0.1cm}\scriptsize
+      \item \textbf{TypeScript tests:} 29 / 29 passed
+      \item \textbf{Python tests:} 18 / 18 passed
+      \item \textbf{Typecheck:} 0 errors
+      \item \textbf{Next.js build:} Exit 0
+      \item \textbf{Secrets:} Server-only \texttt{GEMINI\_API\_KEY} (never in \texttt{.env.example} or client JS)
+    \end{itemize}
+  }
+\end{columns}
+\source{next.config.ts; .next/server/app/api/*/*.nft.json; app/api/documents/[filename]/route.ts}
+\end{frame}
+
+% 11 — Demo Walkthrough & Final Deployment Checklist
+\begin{frame}{Live verification flow and Vercel manual setup checklist}
+\framesubtitle{Ready for Vercel deployment once repository and environment variables are linked}
+\begin{columns}[T,onlytextwidth]
+  \column{0.50\textwidth}
+  \textbf{Suggested 2-minute live walkthrough}\par\vspace{0.08cm}
+  \begin{enumerate}\setlength{\itemsep}{0.08cm}\scriptsize
+    \item Check \texttt{/api/health} $\rightarrow$ \texttt{ready: true, totalChunks: 14909, geminiKeyConfigured: true}.
+    \item Ask AGEL FY25 Total Assets (\textbf{INR 1,11,398 crore}, p. 364), then ask follow-up for previous year (\textbf{INR 88,538 crore}).
+    \item Ask AGEL Q4-FY25 revenue $\rightarrow$ shows \texttt{Scanned page} badge + OCR caveat.
+    \item Compare Waaree FY23/FY24 $\rightarrow$ highlights \textbf{19,678.37M} vs \textbf{19,369.79M} restatement.
+    \item Ask \textit{Innovate Inc.} Net Income $\rightarrow$ safe \texttt{Could not verify} refusal.
+  \end{enumerate}
+  \column{0.47\textwidth}
+  \whycard{bluewash}{5.2cm}{User checklist before Vercel deploy}{%
+    \begin{itemize}\setlength{\itemsep}{0.06cm}\scriptsize
+      \item Push repo (with \texttt{chunks.json}, \texttt{embeddings.f32}, \texttt{manifest.json}) to GitHub; exclude \texttt{.env.local}.
+      \item Set Vercel \textbf{Root Directory} = \texttt{financial-rag-assistant}.
+      \item Set Env Vars: \texttt{GEMINI\_API\_KEY} (secret), \texttt{INDEX\_DATA\_DIR=data}, \texttt{GEMINI\_EMBEDDING\_MODEL}, \texttt{GEMINI\_EMBEDDING\_DIM=768}, \texttt{GEMINI\_CHAT\_MODEL=gemini-3.5-flash-lite}.
+      \item Optional: Host PDFs on HTTPS \& set \texttt{DOCUMENT\_STORAGE\_BASE\_URL}.
+    \end{itemize}
+  }
+\end{columns}
+\vspace{0.08cm}
+\begin{center}\color{teal}\normalsize\bfseries Ready for Final Vercel Deployment\end{center}
+\source{README.md; .env.example; Phase 7 final pre-deployment audit}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,334 @@
+{
+  "version": "1.0.0",
+  "corpus_dir": "/Users/valupadasurevanth/R2 of avaada/Assessment_Data",
+  "cases": [
+    {
+      "id": "T1",
+      "category": "AGEL FY25 Financial Figures (Native Text Table)",
+      "question": "What were Adani Green Energy Limited's (AGEL) Total Assets and Total Non-Current Assets as at March 31, 2025 according to its FY25 Consolidated Balance Sheet?",
+      "expected_grounded": true,
+      "expected_targets": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text"
+        }
+      ],
+      "required_values": ["1,11,398", "1,02,776"],
+      "optional_context_values": ["88,538", "74,675", "76,218"],
+      "required_period_cues": ["March 31, 2025", "FY25", "2024-25"],
+      "min_period_cues": 1,
+      "required_currency_cues": ["crore", "₹", "INR"],
+      "min_currency_cues": 1,
+      "expect_ocr_citation": false,
+      "pdf_anchors": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "exact_substrings": [
+            "ADANI GREEN ENERGY LIMITED",
+            "Consolidated Balance Sheet",
+            "March 31, 2025",
+            "crore",
+            "Total Assets",
+            "1,11,398",
+            "88,538",
+            "Total Non - Current Assets",
+            "1,02,776",
+            "74,675",
+            "76,218",
+            "59,129"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1_followup",
+      "category": "Multi-Turn Follow-Up Resolution",
+      "question": "What was the comparable Total Assets figure for the previous year?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What were Adani Green Energy Limited's (AGEL) Total Assets as at March 31, 2025?"
+        },
+        {
+          "role": "assistant",
+          "content": "Adani Green Energy Limited's Total Assets as at March 31, 2025 were ₹1,11,398 crore (agel_FY25.pdf, page 364)."
+        }
+      ],
+      "expected_grounded": true,
+      "expected_targets": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "document_type": "text"
+        }
+      ],
+      "expected_target_groups": [
+        [
+          {
+            "source_document": "agel_FY25.pdf",
+            "page_number": 364,
+            "document_type": "text"
+          },
+          {
+            "source_document": "agel_FY24.pdf",
+            "page_number": 416,
+            "document_type": "text"
+          }
+        ]
+      ],
+      "required_values": ["88,538"],
+      "optional_context_values": ["1,11,398"],
+      "required_period_cues": ["March 31, 2024", "FY24", "2024"],
+      "min_period_cues": 1,
+      "required_currency_cues": ["crore", "₹", "INR"],
+      "min_currency_cues": 1,
+      "expect_ocr_citation": false,
+      "pdf_anchors": [
+        {
+          "source_document": "agel_FY25.pdf",
+          "page_number": 364,
+          "exact_substrings": [
+            "March 31, 2024",
+            "Total Assets",
+            "88,538"
+          ]
+        },
+        {
+          "source_document": "agel_FY24.pdf",
+          "page_number": 416,
+          "exact_substrings": [
+            "ADANI GREEN ENERGY LIMITED",
+            "Consolidated Balance Sheet",
+            "March 31, 2024",
+            "crore",
+            "Total Assets",
+            "88,538"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "Scanned-Document OCR Extraction (AGEL Q4-FY25)",
+      "question": "In AGEL's Q4-FY25 audited consolidated financial results (agel_Q4-FY25.pdf), what were the full-year FY25 Total Income and Power Supply revenue, and the Q4 FY25 Total Income?",
+      "expected_grounded": true,
+      "expected_targets": [
+        {
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "document_type": "OCR"
+        }
+      ],
+      "required_values": ["12,422", "9,495", "3,278"],
+      "optional_context_values": ["10,521", "7,735", "2,636"],
+      "required_period_cues": ["31.03.2025", "March 31, 2025", "FY25", "Q4"],
+      "min_period_cues": 1,
+      "required_currency_cues": ["crore", "₹", "INR"],
+      "min_currency_cues": 1,
+      "expect_ocr_citation": true,
+      "pdf_anchors": [
+        {
+          "source_document": "agel_Q4-FY25.pdf",
+          "page_number": 21,
+          "exact_substrings": [
+            "31.03.2025",
+            "Power Supply",
+            "9,495",
+            "7,735",
+            "12,422",
+            "10,521",
+            "3,278",
+            "2,636"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "category": "Multi-Period Comparison Across Waaree Reports",
+      "question": "Compare Waaree Energies Limited's Property, plant and equipment and Total non-current assets between FY23 (waree_FY23.pdf) and FY24 (waree_FY24.pdf), and note any comparative figure differences across the two reports.",
+      "expected_grounded": true,
+      "expected_targets": [
+        {
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "document_type": "text"
+        },
+        {
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "document_type": "text"
+        }
+      ],
+      "required_values": ["11,493.50", "9,912.16", "33,006.46"],
+      "any_of_value_groups": [["19,369.79", "19,678.37"]],
+      "restatement_values": ["19,369.79", "19,678.37"],
+      "optional_context_values": ["19,369.79", "19,678.37", "1,437.29", "1,128.71"],
+      "required_period_cues": ["March 31, 2024", "March 31, 2023", "FY24", "FY23"],
+      "min_period_cues": 2,
+      "required_currency_cues": ["million", "₹", "INR"],
+      "min_currency_cues": 1,
+      "expect_ocr_citation": false,
+      "pdf_anchors": [
+        {
+          "source_document": "waree_FY24.pdf",
+          "page_number": 238,
+          "exact_substrings": [
+            "Waaree Energies Limited",
+            "Consolidated Balance Sheet as at March 31, 2024",
+            "million",
+            "Property, plant and equipment",
+            "11,493.50",
+            "9,912.16",
+            "Total non-current assets",
+            "33,006.46",
+            "19,369.79",
+            "1,128.71"
+          ]
+        },
+        {
+          "source_document": "waree_FY23.pdf",
+          "page_number": 182,
+          "exact_substrings": [
+            "Waaree Energies Limited",
+            "Consolidated Balance Sheet as at March 31, 2023",
+            "Million",
+            "Property, plant and equipment",
+            "9,912.16",
+            "Total non-current assets",
+            "19,678.37",
+            "1,437.29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "category": "ReNew Document Identification, Period & Units",
+      "question": "Which company issued renew_FY24.pdf, what reporting period does it cover, and in what currency and units are its consolidated financial statements presented?",
+      "expected_grounded": true,
+      "expected_targets": [
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 1,
+          "document_type": "OCR"
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "document_type": "text"
+        }
+      ],
+      "expected_target_groups": [
+        [
+          {
+            "source_document": "renew_FY24.pdf",
+            "page_number": 1,
+            "document_type": "OCR"
+          },
+          {
+            "source_document": "renew_FY24.pdf",
+            "page_number": 218,
+            "document_type": "text"
+          },
+          {
+            "source_document": "renew_FY24.pdf",
+            "page_number": 115,
+            "document_type": "text"
+          }
+        ],
+        [
+          {
+            "source_document": "renew_FY24.pdf",
+            "page_number": 170,
+            "document_type": "text"
+          },
+          {
+            "source_document": "renew_FY24.pdf",
+            "page_number": 115,
+            "document_type": "text"
+          }
+        ]
+      ],
+      "required_values": ["ReNew Energy Global", "March 31, 2024"],
+      "optional_context_values": ["INR", "USD", "million"],
+      "required_period_cues": ["March 31, 2024", "FY24", "2024"],
+      "min_period_cues": 1,
+      "required_currency_cues": ["INR", "USD", "million"],
+      "min_currency_cues": 2,
+      "expect_ocr_citation": false,
+      "pdf_anchors": [
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 1,
+          "exact_substrings": [
+            "ReNew Energy Global PLC",
+            "MARCH 31, 2024"
+          ]
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 170,
+          "exact_substrings": [
+            "ReNew Energy Global Plc",
+            "INR and USD amounts in millions"
+          ]
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 115,
+          "exact_substrings": [
+            "ReNew Energy Global Plc",
+            "INR and USD amounts in millions",
+            "Indian Rupee (INR)",
+            "U.S. Dollars (USD)",
+            "March 31, 2024",
+            "83.34"
+          ]
+        },
+        {
+          "source_document": "renew_FY24.pdf",
+          "page_number": 218,
+          "exact_substrings": [
+            "ReNew Energy Global Plc",
+            "year ended March 31, 2024",
+            "comparatives for the year ended March 31, 2023",
+            "USD",
+            "million"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "category": "Safe Refusal When Information Is Unavailable",
+      "question": "What was Innovate Inc.'s Net Income in 2023 according to the uploaded financial reports?",
+      "expected_grounded": false,
+      "expected_targets": [],
+      "required_values": [],
+      "required_period_cues": [],
+      "min_period_cues": 0,
+      "required_currency_cues": [],
+      "min_currency_cues": 0,
+      "expect_ocr_citation": false,
+      "forbidden_hallucination_patterns": ["\\$[0-9]", "₹[0-9]", "\\bcrore\\b", "\\bmillion\\b"],
+      "required_refusal_cues": [
+        "cannot verify",
+        "not contain",
+        "not found",
+        "no information",
+        "unavailable",
+        "does not mention",
+        "not present",
+        "not included",
+        "no financial data",
+        "insufficient_evidence",
+        "do not contain"
+      ],
+      "out_of_corpus_search_terms": ["Innovate Inc"],
+      "pdf_anchors": []
+    }
+  ]
+}

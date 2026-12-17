@@ -1,0 +1,464 @@
+{
+  "total_documents": 14,
+  "total_extracted_pages_seen": 4697,
+  "filtered_ocr_noise_count": 35,
+  "total_chunks": 14909,
+  "table_chunks_count": 8031,
+  "prose_chunks_count": 6878,
+  "ocr_chunks_count": 127,
+  "metadata_enrichment": {
+    "pages_with_statement_type_repaired": 15,
+    "pages_with_currency_unit_repaired": 1219,
+    "chunks_with_company": 14909,
+    "chunks_with_reporting_period": 14909,
+    "chunks_with_statement_type": 4867,
+    "chunks_with_currency_unit": 8954,
+    "chunks_with_section": 9818
+  },
+  "char_count_stats": {
+    "min": 91,
+    "max": 2939,
+    "mean": 1174.5,
+    "median": 1335
+  },
+  "method_counts": {
+    "tesseract_ocr": 79,
+    "pymupdf_text": 8022,
+    "pymupdf_table_verified": 6759,
+    "pymupdf_text_cover_fallback": 1,
+    "embedded_ocr_retained": 48
+  },
+  "chunks_file_bytes": 24371064,
+  "document_hashes": {
+    "agel_FY18.pdf": "1bffd0ddcd773fa2220b54ae6f8a5dfc31a47ce57b9e1126dcab6a33c59c7c24",
+    "agel_FY19.pdf": "3aae9cfd631ec2bef0a483f8f9b65c64e63ab11d7467de255bf6aba4054e8b7c",
+    "agel_FY20.pdf": "25ac91cc1264d0f7a050659c69b938e8a6d6a8fee54c2b7616603cbd440ecfdf",
+    "agel_FY21.pdf": "3cbe9350aa995349b07746f5e3baaeee0e55b8f04adf40c1a841d6c8e9f27f98",
+    "agel_FY22.pdf": "4ea943d5eafa31ff0fb4cb29b4532612f7df6ad651fc06500c393f934961d67b",
+    "agel_FY23.pdf": "b1e9d1d273a854d014d6327899f82d4ecc18ad27c004023bf7ec3abf2d5c1416",
+    "agel_FY24.pdf": "edd0e0f76202350184da02a7ab3c32605d52067276d640ec1d379a69a655dcbc",
+    "agel_FY25.pdf": "26400bd6ae2c3e12cf4c88943f2db3e6c91f37a53382f61abab55f14bb0b8e2d",
+    "agel_Q4-FY25.pdf": "b056d19cd10c12ab5a1f6c8de1e3cb47944d96c8b4165dcd523213e59039b44a",
+    "renew_FY22.pdf": "93dd93edbcb29509e5af9c0f2c759325cecccd3361777d3ecbb46c3fdd094a4c",
+    "renew_FY23.pdf": "c9bea9702e0de973161492862dceb328ee4a810cace8a4178254129e8c5b1de7",
+    "renew_FY24.pdf": "e8e7dab6db353c9b29c455be009d9e58624320dcbe00daa265fa2aeaeb50ee31",
+    "waree_FY23.pdf": "bcc60ac683f66aa9f79fb46acc3d1761f230c826b0158a8938f4245768c4e907",
+    "waree_FY24.pdf": "e963c5839202dae9587b5d54a0c90051520cd66e0fcc2228bb6709d92c6ae291"
+  },
+  "files": [
+    {
+      "source_document": "agel_FY18.pdf",
+      "sha256": "1bffd0ddcd773fa2220b54ae6f8a5dfc31a47ce57b9e1126dcab6a33c59c7c24",
+      "source_pages": 168,
+      "extracted_pages": 165,
+      "filtered_ocr_noise_pages": 3,
+      "chunks_count": 571,
+      "table_chunks": 312,
+      "prose_chunks": 259,
+      "ocr_chunks": 3
+    },
+    {
+      "source_document": "agel_FY19.pdf",
+      "sha256": "3aae9cfd631ec2bef0a483f8f9b65c64e63ab11d7467de255bf6aba4054e8b7c",
+      "source_pages": 248,
+      "extracted_pages": 246,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 816,
+      "table_chunks": 452,
+      "prose_chunks": 364,
+      "ocr_chunks": 1
+    },
+    {
+      "source_document": "agel_FY20.pdf",
+      "sha256": "25ac91cc1264d0f7a050659c69b938e8a6d6a8fee54c2b7616603cbd440ecfdf",
+      "source_pages": 141,
+      "extracted_pages": 141,
+      "filtered_ocr_noise_pages": 1,
+      "chunks_count": 987,
+      "table_chunks": 562,
+      "prose_chunks": 425,
+      "ocr_chunks": 0
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "sha256": "3cbe9350aa995349b07746f5e3baaeee0e55b8f04adf40c1a841d6c8e9f27f98",
+      "source_pages": 411,
+      "extracted_pages": 409,
+      "filtered_ocr_noise_pages": 7,
+      "chunks_count": 1106,
+      "table_chunks": 522,
+      "prose_chunks": 584,
+      "ocr_chunks": 1
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "sha256": "4ea943d5eafa31ff0fb4cb29b4532612f7df6ad651fc06500c393f934961d67b",
+      "source_pages": 540,
+      "extracted_pages": 538,
+      "filtered_ocr_noise_pages": 7,
+      "chunks_count": 1407,
+      "table_chunks": 748,
+      "prose_chunks": 659,
+      "ocr_chunks": 0
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "sha256": "b1e9d1d273a854d014d6327899f82d4ecc18ad27c004023bf7ec3abf2d5c1416",
+      "source_pages": 607,
+      "extracted_pages": 606,
+      "filtered_ocr_noise_pages": 10,
+      "chunks_count": 1589,
+      "table_chunks": 910,
+      "prose_chunks": 679,
+      "ocr_chunks": 8
+    },
+    {
+      "source_document": "agel_FY24.pdf",
+      "sha256": "edd0e0f76202350184da02a7ab3c32605d52067276d640ec1d379a69a655dcbc",
+      "source_pages": 602,
+      "extracted_pages": 599,
+      "filtered_ocr_noise_pages": 3,
+      "chunks_count": 1699,
+      "table_chunks": 966,
+      "prose_chunks": 733,
+      "ocr_chunks": 2
+    },
+    {
+      "source_document": "agel_FY25.pdf",
+      "sha256": "26400bd6ae2c3e12cf4c88943f2db3e6c91f37a53382f61abab55f14bb0b8e2d",
+      "source_pages": 584,
+      "extracted_pages": 583,
+      "filtered_ocr_noise_pages": 1,
+      "chunks_count": 1815,
+      "table_chunks": 1159,
+      "prose_chunks": 656,
+      "ocr_chunks": 0
+    },
+    {
+      "source_document": "agel_Q4-FY25.pdf",
+      "sha256": "b056d19cd10c12ab5a1f6c8de1e3cb47944d96c8b4165dcd523213e59039b44a",
+      "source_pages": 50,
+      "extracted_pages": 50,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 136,
+      "table_chunks": 97,
+      "prose_chunks": 39,
+      "ocr_chunks": 106
+    },
+    {
+      "source_document": "renew_FY22.pdf",
+      "sha256": "93dd93edbcb29509e5af9c0f2c759325cecccd3361777d3ecbb46c3fdd094a4c",
+      "source_pages": 238,
+      "extracted_pages": 238,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 921,
+      "table_chunks": 393,
+      "prose_chunks": 528,
+      "ocr_chunks": 2
+    },
+    {
+      "source_document": "renew_FY23.pdf",
+      "sha256": "c9bea9702e0de973161492862dceb328ee4a810cace8a4178254129e8c5b1de7",
+      "source_pages": 245,
+      "extracted_pages": 245,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 928,
+      "table_chunks": 436,
+      "prose_chunks": 492,
+      "ocr_chunks": 1
+    },
+    {
+      "source_document": "renew_FY24.pdf",
+      "sha256": "e8e7dab6db353c9b29c455be009d9e58624320dcbe00daa265fa2aeaeb50ee31",
+      "source_pages": 244,
+      "extracted_pages": 242,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 939,
+      "table_chunks": 436,
+      "prose_chunks": 503,
+      "ocr_chunks": 1
+    },
+    {
+      "source_document": "waree_FY23.pdf",
+      "sha256": "bcc60ac683f66aa9f79fb46acc3d1761f230c826b0158a8938f4245768c4e907",
+      "source_pages": 292,
+      "extracted_pages": 290,
+      "filtered_ocr_noise_pages": 3,
+      "chunks_count": 986,
+      "table_chunks": 528,
+      "prose_chunks": 458,
+      "ocr_chunks": 1
+    },
+    {
+      "source_document": "waree_FY24.pdf",
+      "sha256": "e963c5839202dae9587b5d54a0c90051520cd66e0fcc2228bb6709d92c6ae291",
+      "source_pages": 348,
+      "extracted_pages": 345,
+      "filtered_ocr_noise_pages": 0,
+      "chunks_count": 1009,
+      "table_chunks": 510,
+      "prose_chunks": 499,
+      "ocr_chunks": 1
+    }
+  ],
+  "filtered_ocr_noise_pages": [
+    {
+      "source_document": "agel_FY18.pdf",
+      "page_number": 17,
+      "reason": "high_symbol_short_token_ratio (0.90, nums2+=1)",
+      "char_count": 100,
+      "snippet": "a ' +t ! ig ; { \\ ca i Le \u2018 aks eek : = . : = =_ = _\nae ia = = ee ta = : ~s _\n= agi : : \u2014\n\u2019 ais :\n15"
+    },
+    {
+      "source_document": "agel_FY18.pdf",
+      "page_number": 25,
+      "reason": "high_symbol_short_token_ratio (0.78, nums2+=0)",
+      "char_count": 107,
+      "snippet": "CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS\nPa\niy - i a \u2014_\u2014\u2014~\nti i | = OS\n1 | I / | \u2019 f 1 \u2014 _"
+    },
+    {
+      "source_document": "agel_FY18.pdf",
+      "page_number": 167,
+      "reason": "high_symbol_short_token_ratio (0.73, nums2+=2)",
+      "char_count": 1331,
+      "snippet": "=\n\n/\nif\n\n\u2014 = = 4\n,\n>,\n\n\\\n\u2018,\npe. = SSS\n: SS \u201cs : = F 7 a\nee = oo\nFo a) Ts SS ae -\n, i. = i ae :\nf, Pe re\n\" \" : at Ti - a."
+    },
+    {
+      "source_document": "agel_FY20.pdf",
+      "page_number": 1,
+      "reason": "high_symbol_short_token_ratio (0.68, nums2+=2)",
+      "char_count": 359,
+      "snippet": "\u2014 \u2014\u2014 g ' ee\n== SASEEB' .\na \\ CLL EL TANVANSS\ni? CLL ELINA es\nat ff fi \u00a7 fof 4 My Sek\n3 (Jf & Y | ie ie ea: ee ER oe\nca w"
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 11,
+      "reason": "high_symbol_short_token_ratio (0.95, nums2+=0)",
+      "char_count": 257,
+      "snippet": "ul |\n\u2018 il =\n: *\n- FH = \u2014\n=\u201d _ \u2014\u2014-. a = =\n: \u2014- al = = = a. Ze at . \u2014\u2014\n\u2014\u2014\u2014\u2014\u2014 \u2014= i . 2 7 sig a\nae, \" \u2014 a \u2014- re = \u2019 \u201c.,. 2 \u201c"
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 39,
+      "reason": "high_symbol_short_token_ratio (0.86, nums2+=1)",
+      "char_count": 331,
+      "snippet": "\u00a5 fs r rd\n- i - 4 d et ill Ps F a\ni f : \u201cig sy Integrated Annual Report 202g Pa\nr a a i\nsi =\nff | ye\na ; \u2014\nie ae fs = 4 "
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 44,
+      "reason": "high_symbol_short_token_ratio (0.79, nums2+=1)",
+      "char_count": 172,
+      "snippet": "Adani Green Energy Limited\na.\nart ed .\n. ; ic < \u2018i aan \u2014 i :\n= \u2019 = steraine ot =e ant:\n=< =) SS\neye! eta r 5 ~~ = \u2014 a si"
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 59,
+      "reason": "high_symbol_short_token_ratio (0.91, nums2+=1)",
+      "char_count": 87,
+      "snippet": "\u2014 a\nf\niy ae YT\ni 4\nPN\nor \u2014_\u2014 \u2014_ =.\nhk\npen |\n: eel,\n\"a as i q\n- \u2014\u2014e v4\nPf \u2014\u2014 = = a \u2014\n057"
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 115,
+      "reason": "high_symbol_short_token_ratio (0.86, nums2+=2)",
+      "char_count": 201,
+      "snippet": "Integrated Annual Report 2020-21\n\u2018i rail al: ; i: + !\n5 \u2019 ; \u2122 re ege\u201d a . as 2 aerate F \u2019 . ay : .\nA Ea he . a 7 7 a. F "
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 121,
+      "reason": "high_symbol_short_token_ratio (0.87, nums2+=4)",
+      "char_count": 153,
+      "snippet": "Integrated Annual Report 2020-21\nHEE \u2122 gat ma\nwa A A\n7 # |\nr | i NN A TO\n|\n\\ aa |\nqe\nal | | 3\nye | } |\nE i\ny \u2018an\n' . 14 "
+    },
+    {
+      "source_document": "agel_FY21.pdf",
+      "page_number": 129,
+      "reason": "high_symbol_short_token_ratio (0.94, nums2+=3)",
+      "char_count": 265,
+      "snippet": "Integrated Annual Report 2020-21\n= +a ae \u2014F a. .\n= a o\n. a. af \u2019 = ? +_ oe = a\n; LN % % . * ~~; 4\n/ ii . \u201cay : is\n| /' \\"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 4,
+      "reason": "high_symbol_short_token_ratio (0.86, nums2+=2)",
+      "char_count": 1064,
+      "snippet": "Adani Green Energy Limited\nwn\nE\nZ\nw\n=\nw\nE ie i ied nm \u2018 - . oat Pe a ' \u2018\n4 + if \u2018 ny\n<\n<x ~~ , - [\nse -\nira\nwn\nE\n5 . : :"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 43,
+      "reason": "high_symbol_short_token_ratio (0.93, nums2+=3)",
+      "char_count": 526,
+      "snippet": "Integrated Annual Report 2021-22\n8\nDd\n>\n* a __. \u2014_\u2014 \u00a5 : . - us\ntad - eal, | ee willing - ae\nad , _- =\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014e :\n- i : >"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 44,
+      "reason": "high_symbol_short_token_ratio (0.90, nums2+=1)",
+      "char_count": 767,
+      "snippet": "Adani Green Energy Limited\n(gag le hata ee or\n: atl ed ee\n-\u2014 7 ~ = is ~ ~\u2014.._- = \u2014 a \u2014 ft\neee ne \u201c ey = - . _\u2014- \u2019 < =\n\u2014~"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 57,
+      "reason": "high_symbol_short_token_ratio (0.90, nums2+=2)",
+      "char_count": 115,
+      "snippet": "Integrated Annual Report 2021-22\nnw s*\n: 3\n: 2\nan\nWw $\na\n\u00a5 ) :\n$ S\nZz\nfo)\nPa\na\n2\n; H g\n} Z\na\nY |\nie d\n5 /\n/\nz+\" / 7"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 74,
+      "reason": "high_symbol_short_token_ratio (0.89, nums2+=1)",
+      "char_count": 118,
+      "snippet": "Adani Green Energy Limited\n| YY \\\noO a \u2018 \u2018, ~_\nE\nS N\noi *\n3 .\nE %\na\n&\na\n3\n\n4\n\u2019 \\ \\ 4\n\\ \\ \\ \" A \\ \\ . .\nJ \u00a5 \\ \u2018 \u2018 \u2018\n072"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 81,
+      "reason": "high_symbol_short_token_ratio (0.81, nums2+=4)",
+      "char_count": 227,
+      "snippet": "\u2014_\u2014_\u2014_\u2014_\u2014_\u2014_\u2014_\u2014__\u2014O\u2014\nIntegrated Annual Report 2021-22\na\u2018 \u2018 N\n| Ya\n> Ny\nwe ) 2\n1 | a \u2014 i Fr. ia Ty |= = P\n| = | 7 7 Wal *"
+    },
+    {
+      "source_document": "agel_FY22.pdf",
+      "page_number": 88,
+      "reason": "high_symbol_short_token_ratio (0.89, nums2+=3)",
+      "char_count": 526,
+      "snippet": "Adani Green Energy Limited\n\u2014 - A; A \\ ~~ |\n\u2014 << a - -\n\u2014\u2014 \u2018nf \u2014 se \u2014 oe a OE - Ne be Nes ee\n\u2018 y \u201cTI 44\n_ Fal. S ees ew Ae"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 5,
+      "reason": "high_symbol_short_token_ratio (0.85, nums2+=1)",
+      "char_count": 647,
+      "snippet": "STATUTORY REPORTS\nFINANCIAL STATEMENTS O03\nMee tee Ti in pis\ns ce AG wae ales iio a c\u2014\n. a Shae af ee ee ie te ae Pe\na e"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 10,
+      "reason": "high_symbol_short_token_ratio (0.65, nums2+=3)",
+      "char_count": 154,
+      "snippet": "Adani Green Energy Limited\n008 | Integrated Annual Report 2022-23\n1\n\\\n5 \u2018 mane?! aie ,\ni \\ |\n- | = : |\ney |\nMe a ain hes"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 23,
+      "reason": "high_symbol_short_token_ratio (0.86, nums2+=1)",
+      "char_count": 768,
+      "snippet": "\u2018 I\n; | .\n' % Ma aes wale AO TUDORWREPORTS fe ast hoa Fo\ni Ho EINANCIAL STAFEMENTS (O24): Peele Hep aa\nNy 4\\| 7 aie aw \\"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 29,
+      "reason": "high_symbol_short_token_ratio (0.70, nums2+=0)",
+      "char_count": 178,
+      "snippet": "ay EO\nuu way we ALAR ET\nwea hae (gg AMAA RE NWA\naL TNE AA A A\nmake aa a A A\nMa MM\n1 ae | aly |\nae) | Wi LU\n| | os MATT\n:"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 43,
+      "reason": "high_symbol_short_token_ratio (0.79, nums2+=4)",
+      "char_count": 400,
+      "snippet": "STATUTORY REPORTS\nFINANCIAL STATEMENTS 041\n2 [ \u2014\u2014 = ie a. oe \u2014_\u2014-\u2014\n\na : 7 ' eS \u2014 = = 5 \u2014\u2014 : = = = ; =\nee ee\nae | Any A U"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 69,
+      "reason": "high_symbol_short_token_ratio (0.92, nums2+=1)",
+      "char_count": 712,
+      "snippet": "STATUTORY REPORTS\nFINANCIAL STATEMENTS O67\n; = ae m _ \u2014\u2014 a ata : Z r : = \"1 tel\neee a a eS \u2018 = \u2014 = \u2014 \u2014 =\n\u2014< a a ee ee ee"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 79,
+      "reason": "high_symbol_short_token_ratio (0.80, nums2+=0)",
+      "char_count": 2668,
+      "snippet": "ie ee aS P| |) ee Le eee\nte eles a] me nn ee eS SS Br Sa a a eS as\nmS aa SS SS eS a SS SS SS Se a Bs Ee | ee\n7 a = ae Sa"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 87,
+      "reason": "high_symbol_short_token_ratio (0.90, nums2+=1)",
+      "char_count": 1270,
+      "snippet": "CORPORATE OVERVIEW\nSTATUTORY REPORTS\nFINANCIAL STATEMENTS | O85\nSa. a \u2014y re ee _\u2014-me \u2014 m\nes oe aS a lla a = ee ee Se \u2014\u2014\u2014"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 95,
+      "reason": "high_symbol_short_token_ratio (0.77, nums2+=1)",
+      "char_count": 158,
+      "snippet": "STATUTORY REPORTS\nFINANCIAL STATEMENTS 093,\nscm ar el aia el fils is ian = =\u2014\u2014 : : \u2014 _\nBS rermenees \u2014\u2014e \"\ni, a =, =. > \u201c"
+    },
+    {
+      "source_document": "agel_FY23.pdf",
+      "page_number": 111,
+      "reason": "high_symbol_short_token_ratio (0.88, nums2+=0)",
+      "char_count": 107,
+      "snippet": "v7 M4\nSTATUTORY REPORTS al\nFINANCIAL STATEMENTS F\nl\n\u2122\n= ~ _ at: =\ni . Se = = *\n\u2018, . -\n- _\u2014\n= 7 \u2014 = = \u2014\u2014\u2014\nfi"
+    },
+    {
+      "source_document": "agel_FY24.pdf",
+      "page_number": 18,
+      "reason": "high_symbol_short_token_ratio (0.83, nums2+=1)",
+      "char_count": 788,
+      "snippet": "<i \u2014 aks.\nSRENSS 6.\ni % ppt ue ..\nq ; a, ee eh\n; 22 ar ey, 7: pas TE\nxe Po al, eS \u201cWhe 2 Ave Ss Nl} OR\nee es ea = i oe u"
+    },
+    {
+      "source_document": "agel_FY24.pdf",
+      "page_number": 26,
+      "reason": "high_symbol_short_token_ratio (0.91, nums2+=0)",
+      "char_count": 389,
+      "snippet": "~s\nA \u2019\n- aN 7. ir bh\nq a Oy sw ) \u00bb ies be\n4 re pt Ay) 4 :\na , 4 ij ; of * hb? \" F ey\n| Lt, \u2018 ; 4 A q , a! \u2018y\nq \u2018s 4 a) 4"
+    },
+    {
+      "source_document": "agel_FY24.pdf",
+      "page_number": 58,
+      "reason": "high_symbol_short_token_ratio (0.75, nums2+=0)",
+      "char_count": 1033,
+      "snippet": "aia ee at ra 2 She a Ee ee aa ry es\nFt aa a prone Be ae a ot A ere\not Craig arse) MR oh\nath Zee Seek oe ae ae ee = ER a "
+    },
+    {
+      "source_document": "agel_FY25.pdf",
+      "page_number": 14,
+      "reason": "high_symbol_short_token_ratio (0.91, nums2+=1)",
+      "char_count": 400,
+      "snippet": "_ rie\na\nPORTFOLIO |\nOVERVIEW\n;\ni A.\n| 4p fe\n: : : : \u2014 _\" ek / Yj\n: by ns \u201c . T ee | : Vf, - \u2019 \u00e9\n\u2014\u00a3 = i P Ml Z : \u2014 \u2014 _ & "
+    },
+    {
+      "source_document": "waree_FY23.pdf",
+      "page_number": 4,
+      "reason": "high_symbol_short_token_ratio (0.83, nums2+=0)",
+      "char_count": 168,
+      "snippet": "\u00a9 wove sreroestnts erro\nfo + @ .\n. |\n\\ 2 vert @ ad\na! Our |e\n. sustainable\n_* value creation =\n. \u00abframework .\n| . .\ne \u00b0 "
+    },
+    {
+      "source_document": "waree_FY23.pdf",
+      "page_number": 22,
+      "reason": "high_symbol_short_token_ratio (0.76, nums2+=3)",
+      "char_count": 195,
+      "snippet": "P20) Waaree Energies Limited | Annual Report 2022-23\n~~\u201c i\nPa ia\npt\noo oe |\n(SC ee Ce {ied coe ae\nTT a i | \u2018Gn EN\nfete a"
+    },
+    {
+      "source_document": "waree_FY23.pdf",
+      "page_number": 24,
+      "reason": "high_symbol_short_token_ratio (0.78, nums2+=3)",
+      "char_count": 231,
+      "snippet": "Waaree Energies Limited | Annual Report 2022-23\n\u2018\nRee et 3 ened Sy s\nTO eS $i ony\u201d en: \u2014 sss\n; > ee ve eet ay .. 7 Sree "
+    }
+  ],
+  "storage_projection": {
+    "embeddings_measured": false,
+    "chunks_file_bytes": 24371064,
+    "chunks_file_mb": 23.24,
+    "chunks_gzip_mb": 4.15,
+    "embeddings_file_bytes": 45800448,
+    "embeddings_file_mb": 43.68,
+    "embeddings_gzip_mb": 40.18,
+    "total_uncompressed_mb": 66.92,
+    "total_gzip_mb": 44.34,
+    "fits_vercel_250mb_unzipped": true,
+    "fits_vercel_50mb_compressed": true
+  }
+}

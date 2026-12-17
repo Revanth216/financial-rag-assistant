@@ -1,0 +1,84 @@
+{
+  "evaluation_scope": "development_41_chunks",
+  "evaluated_at": "2026-12-17T10:54:37.557Z",
+  "citations": [
+    {
+      "caseId": "T1",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.7079,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T1_followup",
+      "chunk_id": "agel_FY25_p364_c0",
+      "source_document": "agel_FY25.pdf",
+      "page_number": 364,
+      "document_type": "text",
+      "score": 0.7205,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 584,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T2",
+      "chunk_id": "agel_Q4-FY25_p21_c0",
+      "source_document": "agel_Q4-FY25.pdf",
+      "page_number": 21,
+      "document_type": "OCR",
+      "score": 0.6927,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 50,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY23_p182_c0",
+      "source_document": "waree_FY23.pdf",
+      "page_number": 182,
+      "document_type": "text",
+      "score": 0.6366,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 292,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T3",
+      "chunk_id": "waree_FY24_p238_c0",
+      "source_document": "waree_FY24.pdf",
+      "page_number": 238,
+      "document_type": "text",
+      "score": 0.6412,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 348,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    },
+    {
+      "caseId": "T4",
+      "chunk_id": "renew_FY24_p170_c0",
+      "source_document": "renew_FY24.pdf",
+      "page_number": 170,
+      "document_type": "text",
+      "score": 0.5626,
+      "fileExistsInCorpus": true,
+      "pageWithinPdfBounds": true,
+      "pdfTotalPages": 244,
+      "matchesExpectedTarget": true,
+      "documentTypeMatchesTarget": true
+    }
+  ]
+}

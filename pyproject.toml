@@ -1,0 +1,9 @@
+[project]
+name = "financial-rag-assistant"
+version = "0.1.0"
+description = "Offline financial document ingestion and online Next.js RAG chatbot"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,1048 @@
+{
+  "input_directory": "/Users/valupadasurevanth/R2 of avaada/Assessment_Data",
+  "extracted_directory": "/Users/valupadasurevanth/R2 of avaada/financial-rag-assistant/data/extracted",
+  "elapsed_seconds": 43.8,
+  "summary": {
+    "files_processed": 14,
+    "unsupported_files_count": 0,
+    "total_source_pages": 4718,
+    "total_extracted_pages": 4697,
+    "total_skipped_blank_pages": 21,
+    "total_ocr_pages": 91,
+    "total_verified_table_pages": 1848,
+    "total_table_fallbacks": 161,
+    "total_extracted_chars": 14457367,
+    "method_counts": {
+      "tesseract_ocr": 73,
+      "pymupdf_text": 2757,
+      "pymupdf_table_verified": 1848,
+      "pymupdf_text_cover_fallback": 1,
+      "embedded_ocr_retained": 18
+    },
+    "error_count": 0
+  },
+  "files": [
+    {
+      "filename": "agel_FY18.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "1bffd0ddcd773fa2220b54ae6f8a5dfc31a47ce57b9e1126dcab6a33c59c7c24",
+      "total_pages": 168,
+      "extracted_pages": 165,
+      "skipped_blank_pages": 3,
+      "ocr_pages_count": 6,
+      "verified_table_pages_count": 73,
+      "table_fallback_count": 2,
+      "total_chars": 516001,
+      "method_counts": {
+        "tesseract_ocr": 6,
+        "pymupdf_text": 86,
+        "pymupdf_table_verified": 73
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY19.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "3aae9cfd631ec2bef0a483f8f9b65c64e63ab11d7467de255bf6aba4054e8b7c",
+      "total_pages": 248,
+      "extracted_pages": 246,
+      "skipped_blank_pages": 2,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 111,
+      "table_fallback_count": 5,
+      "total_chars": 760345,
+      "method_counts": {
+        "tesseract_ocr": 1,
+        "pymupdf_text": 134,
+        "pymupdf_table_verified": 111
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY20.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "25ac91cc1264d0f7a050659c69b938e8a6d6a8fee54c2b7616603cbd440ecfdf",
+      "total_pages": 141,
+      "extracted_pages": 141,
+      "skipped_blank_pages": 0,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 75,
+      "table_fallback_count": 2,
+      "total_chars": 908189,
+      "method_counts": {
+        "tesseract_ocr": 1,
+        "pymupdf_text": 65,
+        "pymupdf_table_verified": 75
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "3cbe9350aa995349b07746f5e3baaeee0e55b8f04adf40c1a841d6c8e9f27f98",
+      "total_pages": 411,
+      "extracted_pages": 409,
+      "skipped_blank_pages": 2,
+      "ocr_pages_count": 8,
+      "verified_table_pages_count": 139,
+      "table_fallback_count": 3,
+      "total_chars": 1088518,
+      "method_counts": {
+        "pymupdf_text": 262,
+        "tesseract_ocr": 8,
+        "pymupdf_table_verified": 139
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY22.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "4ea943d5eafa31ff0fb4cb29b4532612f7df6ad651fc06500c393f934961d67b",
+      "total_pages": 540,
+      "extracted_pages": 538,
+      "skipped_blank_pages": 2,
+      "ocr_pages_count": 7,
+      "verified_table_pages_count": 194,
+      "table_fallback_count": 5,
+      "total_chars": 1382641,
+      "method_counts": {
+        "pymupdf_text": 337,
+        "tesseract_ocr": 7,
+        "pymupdf_table_verified": 194
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY23.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "b1e9d1d273a854d014d6327899f82d4ecc18ad27c004023bf7ec3abf2d5c1416",
+      "total_pages": 607,
+      "extracted_pages": 606,
+      "skipped_blank_pages": 1,
+      "ocr_pages_count": 18,
+      "verified_table_pages_count": 239,
+      "table_fallback_count": 3,
+      "total_chars": 1590170,
+      "method_counts": {
+        "pymupdf_text": 348,
+        "tesseract_ocr": 18,
+        "pymupdf_text_cover_fallback": 1,
+        "pymupdf_table_verified": 239
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY24.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "edd0e0f76202350184da02a7ab3c32605d52067276d640ec1d379a69a655dcbc",
+      "total_pages": 602,
+      "extracted_pages": 599,
+      "skipped_blank_pages": 3,
+      "ocr_pages_count": 5,
+      "verified_table_pages_count": 205,
+      "table_fallback_count": 23,
+      "total_chars": 1641409,
+      "method_counts": {
+        "tesseract_ocr": 5,
+        "pymupdf_text": 389,
+        "pymupdf_table_verified": 205
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_FY25.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "26400bd6ae2c3e12cf4c88943f2db3e6c91f37a53382f61abab55f14bb0b8e2d",
+      "total_pages": 584,
+      "extracted_pages": 583,
+      "skipped_blank_pages": 1,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 149,
+      "table_fallback_count": 97,
+      "total_chars": 1860935,
+      "method_counts": {
+        "pymupdf_text": 433,
+        "tesseract_ocr": 1,
+        "pymupdf_table_verified": 149
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "b056d19cd10c12ab5a1f6c8de1e3cb47944d96c8b4165dcd523213e59039b44a",
+      "total_pages": 50,
+      "extracted_pages": 50,
+      "skipped_blank_pages": 0,
+      "ocr_pages_count": 35,
+      "verified_table_pages_count": 8,
+      "table_fallback_count": 0,
+      "total_chars": 145423,
+      "method_counts": {
+        "pymupdf_text": 7,
+        "pymupdf_table_verified": 8,
+        "embedded_ocr_retained": 18,
+        "tesseract_ocr": 17
+      },
+      "error_count": 0,
+      "errors": [],
+      "elapsed_seconds": 43.72
+    },
+    {
+      "filename": "renew_FY22.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "93dd93edbcb29509e5af9c0f2c759325cecccd3361777d3ecbb46c3fdd094a4c",
+      "total_pages": 238,
+      "extracted_pages": 238,
+      "skipped_blank_pages": 0,
+      "ocr_pages_count": 2,
+      "verified_table_pages_count": 117,
+      "table_fallback_count": 7,
+      "total_chars": 917508,
+      "method_counts": {
+        "tesseract_ocr": 2,
+        "pymupdf_text": 119,
+        "pymupdf_table_verified": 117
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "renew_FY23.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "c9bea9702e0de973161492862dceb328ee4a810cace8a4178254129e8c5b1de7",
+      "total_pages": 245,
+      "extracted_pages": 245,
+      "skipped_blank_pages": 0,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 131,
+      "table_fallback_count": 0,
+      "total_chars": 931864,
+      "method_counts": {
+        "tesseract_ocr": 1,
+        "pymupdf_text": 113,
+        "pymupdf_table_verified": 131
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "renew_FY24.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "e8e7dab6db353c9b29c455be009d9e58624320dcbe00daa265fa2aeaeb50ee31",
+      "total_pages": 244,
+      "extracted_pages": 242,
+      "skipped_blank_pages": 2,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 113,
+      "table_fallback_count": 4,
+      "total_chars": 940153,
+      "method_counts": {
+        "tesseract_ocr": 1,
+        "pymupdf_text": 128,
+        "pymupdf_table_verified": 113
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "waree_FY23.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "bcc60ac683f66aa9f79fb46acc3d1761f230c826b0158a8938f4245768c4e907",
+      "total_pages": 292,
+      "extracted_pages": 290,
+      "skipped_blank_pages": 2,
+      "ocr_pages_count": 4,
+      "verified_table_pages_count": 149,
+      "table_fallback_count": 4,
+      "total_chars": 880387,
+      "method_counts": {
+        "pymupdf_text": 137,
+        "tesseract_ocr": 4,
+        "pymupdf_table_verified": 149
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "filename": "waree_FY24.pdf",
+      "file_type": "pdf",
+      "status": "ok",
+      "sha256": "e963c5839202dae9587b5d54a0c90051520cd66e0fcc2228bb6709d92c6ae291",
+      "total_pages": 348,
+      "extracted_pages": 345,
+      "skipped_blank_pages": 3,
+      "ocr_pages_count": 1,
+      "verified_table_pages_count": 145,
+      "table_fallback_count": 6,
+      "total_chars": 893824,
+      "method_counts": {
+        "pymupdf_text": 199,
+        "tesseract_ocr": 1,
+        "pymupdf_table_verified": 145
+      },
+      "error_count": 0,
+      "errors": []
+    }
+  ],
+  "unsupported_files": [],
+  "errors": [],
+  "pre_ocr_audit": [
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 11,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 2896,
+        "word_count": 581,
+        "numeric_tokens": 20,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9313,
+        "composite_score": 104.54
+      },
+      "embedded_score": {
+        "alnum_chars": 2836,
+        "word_count": 541,
+        "numeric_tokens": 20,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9624,
+        "composite_score": 107.65
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 12,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3699,
+        "word_count": 704,
+        "numeric_tokens": 4,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9819,
+        "composite_score": 97.65
+      },
+      "embedded_score": {
+        "alnum_chars": 3630,
+        "word_count": 667,
+        "numeric_tokens": 2,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9829,
+        "composite_score": 96.44
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 13,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3534,
+        "word_count": 727,
+        "numeric_tokens": 34,
+        "noisy_tokens": 0,
+        "clean_word_ratio": 0.9891,
+        "composite_score": 121.01
+      },
+      "embedded_score": {
+        "alnum_chars": 3344,
+        "word_count": 643,
+        "numeric_tokens": 27,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9867,
+        "composite_score": 114.64
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 14,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 2949,
+        "word_count": 592,
+        "numeric_tokens": 23,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9723,
+        "composite_score": 109.01
+      },
+      "embedded_score": {
+        "alnum_chars": 2873,
+        "word_count": 552,
+        "numeric_tokens": 21,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.977,
+        "composite_score": 109.76
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 15,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 800,
+        "word_count": 179,
+        "numeric_tokens": 11,
+        "noisy_tokens": 6,
+        "clean_word_ratio": 0.9562,
+        "composite_score": 92.09
+      },
+      "embedded_score": {
+        "alnum_chars": 715,
+        "word_count": 133,
+        "numeric_tokens": 11,
+        "noisy_tokens": 4,
+        "clean_word_ratio": 0.9558,
+        "composite_score": 95.22
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 16,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 2305,
+        "word_count": 465,
+        "numeric_tokens": 17,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.8731,
+        "composite_score": 96.75
+      },
+      "embedded_score": {
+        "alnum_chars": 2296,
+        "word_count": 435,
+        "numeric_tokens": 31,
+        "noisy_tokens": 9,
+        "clean_word_ratio": 0.8416,
+        "composite_score": 89.77
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 17,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1143,
+        "word_count": 257,
+        "numeric_tokens": 5,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.8775,
+        "composite_score": 85.91
+      },
+      "embedded_score": {
+        "alnum_chars": 2830,
+        "word_count": 567,
+        "numeric_tokens": 47,
+        "noisy_tokens": 19,
+        "clean_word_ratio": 0.8542,
+        "composite_score": 85.8
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 18,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1440,
+        "word_count": 298,
+        "numeric_tokens": 5,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.8471,
+        "composite_score": 84.63
+      },
+      "embedded_score": {
+        "alnum_chars": 2568,
+        "word_count": 464,
+        "numeric_tokens": 30,
+        "noisy_tokens": 4,
+        "clean_word_ratio": 0.8258,
+        "composite_score": 95.65
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 19,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1201,
+        "word_count": 259,
+        "numeric_tokens": 8,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.901,
+        "composite_score": 93.61
+      },
+      "embedded_score": {
+        "alnum_chars": 2377,
+        "word_count": 452,
+        "numeric_tokens": 41,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.9044,
+        "composite_score": 112.26
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 20,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2142,
+        "word_count": 429,
+        "numeric_tokens": 37,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9341,
+        "composite_score": 115.84
+      },
+      "embedded_score": {
+        "alnum_chars": 2155,
+        "word_count": 409,
+        "numeric_tokens": 38,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9049,
+        "composite_score": 113.57
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 21,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 2455,
+        "word_count": 630,
+        "numeric_tokens": 131,
+        "noisy_tokens": 9,
+        "clean_word_ratio": 0.84,
+        "composite_score": 154.94
+      },
+      "embedded_score": {
+        "alnum_chars": 2553,
+        "word_count": 613,
+        "numeric_tokens": 186,
+        "noisy_tokens": 13,
+        "clean_word_ratio": 0.7373,
+        "composite_score": 150.67
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 22,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1854,
+        "word_count": 424,
+        "numeric_tokens": 87,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.851,
+        "composite_score": 133.56
+      },
+      "embedded_score": {
+        "alnum_chars": 2044,
+        "word_count": 405,
+        "numeric_tokens": 92,
+        "noisy_tokens": 6,
+        "clean_word_ratio": 0.8502,
+        "composite_score": 135.08
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 23,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2728,
+        "word_count": 590,
+        "numeric_tokens": 84,
+        "noisy_tokens": 4,
+        "clean_word_ratio": 0.9014,
+        "composite_score": 138.41
+      },
+      "embedded_score": {
+        "alnum_chars": 3066,
+        "word_count": 588,
+        "numeric_tokens": 94,
+        "noisy_tokens": 12,
+        "clean_word_ratio": 0.8587,
+        "composite_score": 127.95
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 24,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3365,
+        "word_count": 743,
+        "numeric_tokens": 55,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.9339,
+        "composite_score": 121.3
+      },
+      "embedded_score": {
+        "alnum_chars": 3254,
+        "word_count": 657,
+        "numeric_tokens": 51,
+        "noisy_tokens": 9,
+        "clean_word_ratio": 0.9317,
+        "composite_score": 112.14
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 25,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 3382,
+        "word_count": 687,
+        "numeric_tokens": 37,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9528,
+        "composite_score": 117.76
+      },
+      "embedded_score": {
+        "alnum_chars": 3348,
+        "word_count": 653,
+        "numeric_tokens": 45,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9503,
+        "composite_score": 122.7
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 26,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3597,
+        "word_count": 748,
+        "numeric_tokens": 47,
+        "noisy_tokens": 0,
+        "clean_word_ratio": 0.9581,
+        "composite_score": 126.36
+      },
+      "embedded_score": {
+        "alnum_chars": 3574,
+        "word_count": 713,
+        "numeric_tokens": 47,
+        "noisy_tokens": 8,
+        "clean_word_ratio": 0.9531,
+        "composite_score": 113.3
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 27,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3557,
+        "word_count": 747,
+        "numeric_tokens": 44,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9521,
+        "composite_score": 122.24
+      },
+      "embedded_score": {
+        "alnum_chars": 3526,
+        "word_count": 701,
+        "numeric_tokens": 43,
+        "noisy_tokens": 6,
+        "clean_word_ratio": 0.9499,
+        "composite_score": 113.51
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 28,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 3636,
+        "word_count": 741,
+        "numeric_tokens": 16,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.966,
+        "composite_score": 102.3
+      },
+      "embedded_score": {
+        "alnum_chars": 3581,
+        "word_count": 688,
+        "numeric_tokens": 16,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.9712,
+        "composite_score": 102.8
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 29,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 3011,
+        "word_count": 592,
+        "numeric_tokens": 22,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9656,
+        "composite_score": 109.28
+      },
+      "embedded_score": {
+        "alnum_chars": 3131,
+        "word_count": 592,
+        "numeric_tokens": 26,
+        "noisy_tokens": 0,
+        "clean_word_ratio": 0.9634,
+        "composite_score": 113.24
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 30,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3370,
+        "word_count": 658,
+        "numeric_tokens": 29,
+        "noisy_tokens": 15,
+        "clean_word_ratio": 0.9432,
+        "composite_score": 89.53
+      },
+      "embedded_score": {
+        "alnum_chars": 3331,
+        "word_count": 613,
+        "numeric_tokens": 30,
+        "noisy_tokens": 20,
+        "clean_word_ratio": 0.9331,
+        "composite_score": 81.18
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 31,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3262,
+        "word_count": 667,
+        "numeric_tokens": 30,
+        "noisy_tokens": 9,
+        "clean_word_ratio": 0.9512,
+        "composite_score": 100.44
+      },
+      "embedded_score": {
+        "alnum_chars": 3218,
+        "word_count": 625,
+        "numeric_tokens": 29,
+        "noisy_tokens": 16,
+        "clean_word_ratio": 0.9445,
+        "composite_score": 88.02
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 32,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2798,
+        "word_count": 578,
+        "numeric_tokens": 14,
+        "noisy_tokens": 8,
+        "clean_word_ratio": 0.9639,
+        "composite_score": 92.8
+      },
+      "embedded_score": {
+        "alnum_chars": 2728,
+        "word_count": 527,
+        "numeric_tokens": 13,
+        "noisy_tokens": 16,
+        "clean_word_ratio": 0.9563,
+        "composite_score": 78.57
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 33,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1247,
+        "word_count": 318,
+        "numeric_tokens": 55,
+        "noisy_tokens": 6,
+        "clean_word_ratio": 0.9086,
+        "composite_score": 116.67
+      },
+      "embedded_score": {
+        "alnum_chars": 1182,
+        "word_count": 233,
+        "numeric_tokens": 80,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.9154,
+        "composite_score": 138.39
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 34,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3183,
+        "word_count": 637,
+        "numeric_tokens": 30,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.9225,
+        "composite_score": 103.86
+      },
+      "embedded_score": {
+        "alnum_chars": 3136,
+        "word_count": 596,
+        "numeric_tokens": 34,
+        "noisy_tokens": 8,
+        "clean_word_ratio": 0.9439,
+        "composite_score": 103.82
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 35,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 918,
+        "word_count": 208,
+        "numeric_tokens": 12,
+        "noisy_tokens": 0,
+        "clean_word_ratio": 0.9704,
+        "composite_score": 104.84
+      },
+      "embedded_score": {
+        "alnum_chars": 825,
+        "word_count": 159,
+        "numeric_tokens": 14,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9718,
+        "composite_score": 104.47
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 36,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2463,
+        "word_count": 504,
+        "numeric_tokens": 20,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9354,
+        "composite_score": 104.94
+      },
+      "embedded_score": {
+        "alnum_chars": 2041,
+        "word_count": 391,
+        "numeric_tokens": 19,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9475,
+        "composite_score": 103.85
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 37,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3751,
+        "word_count": 723,
+        "numeric_tokens": 4,
+        "noisy_tokens": 0,
+        "clean_word_ratio": 0.9733,
+        "composite_score": 99.93
+      },
+      "embedded_score": {
+        "alnum_chars": 3666,
+        "word_count": 689,
+        "numeric_tokens": 2,
+        "noisy_tokens": 3,
+        "clean_word_ratio": 0.9893,
+        "composite_score": 95.51
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 38,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1603,
+        "word_count": 314,
+        "numeric_tokens": 12,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.964,
+        "composite_score": 95.91
+      },
+      "embedded_score": {
+        "alnum_chars": 1489,
+        "word_count": 262,
+        "numeric_tokens": 10,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.9794,
+        "composite_score": 95.99
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 39,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1607,
+        "word_count": 434,
+        "numeric_tokens": 76,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.8197,
+        "composite_score": 123.29
+      },
+      "embedded_score": {
+        "alnum_chars": 1888,
+        "word_count": 451,
+        "numeric_tokens": 127,
+        "noisy_tokens": 11,
+        "clean_word_ratio": 0.7547,
+        "composite_score": 140.3
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 40,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1659,
+        "word_count": 388,
+        "numeric_tokens": 71,
+        "noisy_tokens": 6,
+        "clean_word_ratio": 0.8584,
+        "composite_score": 122.21
+      },
+      "embedded_score": {
+        "alnum_chars": 1810,
+        "word_count": 373,
+        "numeric_tokens": 86,
+        "noisy_tokens": 7,
+        "clean_word_ratio": 0.8377,
+        "composite_score": 128.23
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 41,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2827,
+        "word_count": 597,
+        "numeric_tokens": 78,
+        "noisy_tokens": 5,
+        "clean_word_ratio": 0.8814,
+        "composite_score": 130.92
+      },
+      "embedded_score": {
+        "alnum_chars": 2849,
+        "word_count": 526,
+        "numeric_tokens": 82,
+        "noisy_tokens": 8,
+        "clean_word_ratio": 0.8401,
+        "composite_score": 124.55
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 42,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 2823,
+        "word_count": 590,
+        "numeric_tokens": 22,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.962,
+        "composite_score": 107.34
+      },
+      "embedded_score": {
+        "alnum_chars": 2784,
+        "word_count": 547,
+        "numeric_tokens": 21,
+        "noisy_tokens": 8,
+        "clean_word_ratio": 0.9534,
+        "composite_score": 96.26
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 43,
+      "chosen": "tesseract",
+      "tesseract_score": {
+        "alnum_chars": 3311,
+        "word_count": 690,
+        "numeric_tokens": 33,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9604,
+        "composite_score": 115.92
+      },
+      "embedded_score": {
+        "alnum_chars": 3264,
+        "word_count": 637,
+        "numeric_tokens": 27,
+        "noisy_tokens": 9,
+        "clean_word_ratio": 0.9497,
+        "composite_score": 98.32
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 44,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 3073,
+        "word_count": 610,
+        "numeric_tokens": 18,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9347,
+        "composite_score": 102.0
+      },
+      "embedded_score": {
+        "alnum_chars": 2999,
+        "word_count": 551,
+        "numeric_tokens": 14,
+        "noisy_tokens": 2,
+        "clean_word_ratio": 0.9623,
+        "composite_score": 102.15
+      }
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "page_number": 45,
+      "chosen": "embedded_ocr",
+      "tesseract_score": {
+        "alnum_chars": 1160,
+        "word_count": 238,
+        "numeric_tokens": 16,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9648,
+        "composite_score": 105.17
+      },
+      "embedded_score": {
+        "alnum_chars": 1118,
+        "word_count": 211,
+        "numeric_tokens": 16,
+        "noisy_tokens": 1,
+        "clean_word_ratio": 0.9734,
+        "composite_score": 106.0
+      }
+    }
+  ]
+}

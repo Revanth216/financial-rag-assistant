@@ -1,0 +1,185 @@
+{
+  "verified_at": "2026-12-17T10:08:37.926283+00:00",
+  "results_file": "data/eval_results_dev.json",
+  "evaluation_scope": "development_41_chunks",
+  "total_numbers": 15,
+  "total_verified": 15,
+  "all_verified": true,
+  "cases": [
+    {
+      "id": "T1",
+      "cited_pages": [
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 2,
+      "numbers_verified_on_cited_pdf_pages": 2,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "1,02,776",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "1,11,398",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T1_followup",
+      "cited_pages": [
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 1,
+      "numbers_verified_on_cited_pdf_pages": 1,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "88,538",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "cited_pages": [
+        "agel_Q4-FY25.pdf p.21"
+      ],
+      "numbers_in_answer": 3,
+      "numbers_verified_on_cited_pdf_pages": 3,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "12,422",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "9,495",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "3,278",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "cited_pages": [
+        "waree_FY24.pdf p.238",
+        "waree_FY23.pdf p.182",
+        "waree_FY23.pdf p.264"
+      ],
+      "numbers_in_answer": 9,
+      "numbers_verified_on_cited_pdf_pages": 9,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "11,493.50",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "9,912.16",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "5,648.33",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "5,181.72",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "466.61",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "33,006.46",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,369.79",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,678.37",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "8,932.35",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "cited_pages": [
+        "renew_FY24.pdf p.170"
+      ],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": []
+    },
+    {
+      "id": "T5",
+      "cited_pages": [],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": []
+    }
+  ]
+}

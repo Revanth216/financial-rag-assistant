@@ -1,0 +1,169 @@
+{
+  "verified_at": "2026-12-17T10:54:46.832159+00:00",
+  "results_file": "data/eval_results_dev_phase7.json",
+  "evaluation_scope": "development_41_chunks",
+  "total_numbers": 12,
+  "total_verified": 12,
+  "all_verified": true,
+  "cases": [
+    {
+      "id": "T1",
+      "cited_pages": [
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 2,
+      "numbers_verified_on_cited_pdf_pages": 2,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "1,02,776",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "1,11,398",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T1_followup",
+      "cited_pages": [
+        "agel_FY25.pdf p.364"
+      ],
+      "numbers_in_answer": 1,
+      "numbers_verified_on_cited_pdf_pages": 1,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "88,538",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "cited_pages": [
+        "agel_Q4-FY25.pdf p.21"
+      ],
+      "numbers_in_answer": 3,
+      "numbers_verified_on_cited_pdf_pages": 3,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": [
+        {
+          "value": "9,495",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "12,422",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "3,278",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "cited_pages": [
+        "waree_FY23.pdf p.182",
+        "waree_FY24.pdf p.238"
+      ],
+      "numbers_in_answer": 6,
+      "numbers_verified_on_cited_pdf_pages": 6,
+      "unverified_values": [],
+      "derived_values": [
+        {
+          "value": "308.58",
+          "derivation": "|19,678.37 - 19,369.79|"
+        }
+      ],
+      "checks": [
+        {
+          "value": "9,912.16",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "11,493.50",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,678.37",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "19,369.79",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        },
+        {
+          "value": "308.58",
+          "found_exact": false,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": "|19,678.37 - 19,369.79|",
+          "verification_type": "derived_arithmetic_from_cited_values"
+        },
+        {
+          "value": "33,006.46",
+          "found_exact": true,
+          "found_digits_only": false,
+          "verified": true,
+          "derived_arithmetic": null
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "cited_pages": [
+        "renew_FY24.pdf p.170"
+      ],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": []
+    },
+    {
+      "id": "T5",
+      "cited_pages": [],
+      "numbers_in_answer": 0,
+      "numbers_verified_on_cited_pdf_pages": 0,
+      "unverified_values": [],
+      "derived_values": [],
+      "checks": []
+    }
+  ]
+}
