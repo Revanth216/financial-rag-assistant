@@ -1,8 +1,8 @@
 \documentclass[aspectratio=169,16pt]{beamer}
 
-% Financial Document RAG Assistant - Concise 9-Slide Video Presentation (2-4 Minutes)
+% Financial Document RAG Assistant - Humanized 9-Slide Video Presentation (2-4 Minutes)
 % Compile: tectonic financial_rag_assistant.tex (or xelatex financial_rag_assistant.tex)
-% Spoken "% VIDEO CUE" notes appear above every slide to pace a smooth 2-4 minute recording.
+% Each slide includes a conversational "% VIDEO CUE" guide for live narration.
 
 \usepackage{fontspec}
 \geometry{paperwidth=13.333in,paperheight=7.5in}
@@ -37,6 +37,7 @@
 \setbeamertemplate{blocks}[rounded][shadow=false]
 \setbeamercolor{normal text}{fg=Ink,bg=Paper}
 \setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{alerted text}{fg=TealDark}
 \setbeamercolor{frametitle}{fg=Navy,bg=Paper}
 \setbeamerfont{frametitle}{size=\fontsize{23}{27}\selectfont,series=\bfseries}
 \setbeamerfont{framesubtitle}{size=\fontsize{13}{16}\selectfont,series=\mdseries}
@@ -45,19 +46,23 @@
 \setbeamercolor{block body}{fg=Ink,bg=BlueWash}
 \setbeamercolor{block title alerted}{fg=White,bg=TealDark}
 \setbeamercolor{block body alerted}{fg=Ink,bg=Mint}
-\setbeamertemplate{itemize item}{\color{Teal}\small$\blacktriangleright$}
-\setbeamertemplate{itemize subitem}{\color{Slate}\tiny$\bullet$}
+\setbeamercolor{itemize item}{fg=Teal}
+\setbeamercolor{itemize subitem}{fg=Slate}
+\setbeamercolor{enumerate item}{fg=TealDark}
+\setbeamerfont{enumerate item}{series=\bfseries}
+\setbeamertemplate{itemize item}{\small$\blacktriangleright$}
+\setbeamertemplate{itemize subitem}{\tiny$\bullet$}
 \setbeamersize{text margin left=.95cm,text margin right=.95cm}
 \setbeamertemplate{frametitle}{%
-  \vspace{.08cm}\insertframetitle\par
-  \vspace{.05cm}{\color{Teal}\rule{1.1cm}{1.8pt}}\par
-  \vspace{.08cm}{\usebeamerfont{framesubtitle}\usebeamercolor[fg]{framesubtitle}\insertframesubtitle\par}%
-  \vspace{.04cm}%
+  \vspace{.12cm}\insertframetitle\par
+  \vspace{.06cm}{\color{Teal}\rule{1.2cm}{2pt}}\par
+  \vspace{.10cm}{\usebeamerfont{framesubtitle}\usebeamercolor[fg]{framesubtitle}\insertframesubtitle\par}%
+  \vspace{.18cm}%
 }
 \setbeamertemplate{footline}{%
   \leavevmode\hbox{%
     \begin{beamercolorbox}[wd=.80\paperwidth,ht=2.2ex,dp=.8ex,leftskip=.95cm]{author in head/foot}%
-      \color{Slate}\tiny Financial Document RAG Assistant \;|\; 2--4 Min Walkthrough
+      \color{Slate}\tiny Financial Document RAG Assistant \;|\; Project Walkthrough
     \end{beamercolorbox}%
     \begin{beamercolorbox}[wd=.20\paperwidth,ht=2.2ex,dp=.8ex,rightskip=.95cm plus1fil]{date in head/foot}%
       \color{Slate}\tiny \insertframenumber\,/\,\inserttotalframenumber
@@ -65,18 +70,19 @@
   }%
 }
 
-\newcommand{\source}[1]{\par\vspace{.12cm}{\color{Slate}\fontsize{8}{9.5}\selectfont #1}}
+\newcommand{\source}[1]{\vfill{\color{Slate}\fontsize{8}{9.5}\selectfont #1}\vspace{.12cm}}
 \newcommand{\pill}[2]{\tikz[baseline=(P.base)]\node[rounded corners=3pt,fill=#1,inner xsep=6pt,inner ysep=2.5pt](P){\scriptsize\color{Navy}\textbf{#2}};}
 \newcommand{\code}[1]{{\color{TealDark}\texttt{#1}}}
-\newcommand{\tightitems}{\setlength{\itemsep}{5pt}\setlength{\topsep}{3pt}}
+\newcommand{\tightitems}{\setlength{\itemsep}{6pt}\setlength{\topsep}{4pt}}
 
 \begin{document}
 
 % ============================================================================
 % SLIDE 1 — TITLE (~15s)
-% VIDEO CUE: "Hi, I'm presenting the Financial Document RAG Assistant.
-% The goal is simple: turn complex financial PDFs — including dense tables and
-% scanned filings — into a live chatbot where every answer shows its exact page."
+% VIDEO CUE: "Hi, I'm Revanth. Today I'm walking through the Financial Document
+% RAG Assistant I built and deployed live on Vercel. The idea is simple: you
+% ask a question about real financial filings, and every number comes back
+% with its unit, period, and a direct link to that exact PDF page."
 % ============================================================================
 \setbeamercolor{background canvas}{bg=Navy}
 \setbeamercolor{normal text}{fg=White,bg=Navy}
@@ -86,291 +92,304 @@
   \fill[Gold] ([xshift=-1.8cm,yshift=-4.2cm]current page.north east) -- ([xshift=-4.8cm,yshift=-4.2cm]current page.north east) -- ([xshift=-4.8cm,yshift=-7.4cm]current page.north east) -- cycle;
 \end{tikzpicture}
 \vspace{.55cm}
-{\color{Mint}\small\bfseries END-TO-END AI APPLICATION \;|\; LIVE ON VERCEL}\par
-\vspace{.5cm}
-{\color{White}\fontsize{44}{50}\selectfont\bfseries Financial Document\\RAG Assistant}\par
+{\color{Mint}\small\bfseries FINANCIAL AI CHATBOT \;|\; LIVE ON VERCEL}\par
+\vspace{.55cm}
+{\color{White}\fontsize{42}{52}\selectfont\bfseries Financial Document\\RAG Assistant}\par
 \vspace{.35cm}
-{\color{White!90}\LARGE Turning financial reports into evidence-backed answers}\par
+{\color{White!90}\LARGE Ask questions across financial reports and verify every number on the exact page}\par
 \vfill
 \begin{columns}[T,onlytextwidth]
-  \column{.32\textwidth}{\color{White}\fontsize{22}{24}\selectfont\bfseries 14 Reports\par}{\color{White!75}\small AGEL, ReNew \& Waaree PDFs}
-  \column{.33\textwidth}{\color{White}\fontsize{22}{24}\selectfont\bfseries Text + Tables + OCR\par}{\color{White!75}\small Page-locked citations}
-  \column{.33\textwidth}{\color{White}\fontsize{22}{24}\selectfont\bfseries Live on Vercel\par}{\color{White!75}\small Clickable Blob PDF links}
+  \column{.32\textwidth}{\color{White}\fontsize{21}{24}\selectfont\bfseries 14 Reports\par\vspace{.06cm}}{\color{White!75}\small AGEL, ReNew \& Waaree PDFs}
+  \column{.33\textwidth}{\color{White}\fontsize{21}{24}\selectfont\bfseries Text, Tables \& Scans\par\vspace{.06cm}}{\color{White!75}\small Direct page citations}
+  \column{.33\textwidth}{\color{White}\fontsize{21}{24}\selectfont\bfseries Live on Vercel\par\vspace{.06cm}}{\color{White!75}\small Clickable PDF source links}
 \end{columns}
 \vspace{.45cm}
-{\color{Mint}\scriptsize Live App: financial-rag-assistant-amber.vercel.app \;|\; Code: github.com/Revanth216/financial-rag-assistant}
+{\color{Mint}\scriptsize Live App: financial-rag-assistant-amber.vercel.app \quad|\quad GitHub: github.com/Revanth216/financial-rag-assistant}
 \end{frame}
 \setbeamercolor{background canvas}{bg=Paper}
 \setbeamercolor{normal text}{fg=Ink,bg=Paper}
 
 % ============================================================================
-% SLIDE 2 — WHY THIS MATTERS (~15-20s)
-% VIDEO CUE: "Normal chatbots often struggle on financial filings because key
-% numbers live inside wide tables or scanned pages. If a model drops a unit or
-% guesses a year, the answer is useless. So we built four strict rules into
-% the assistant: use only retrieved pages, keep units clear, link the exact
-% page, and say I don't know if the evidence isn't in the files."
+% SLIDE 2 — THE PROBLEM (~15-20s)
+% VIDEO CUE: "Why do regular AI chatbots struggle with financial reports?
+% Because reports run hundreds of pages, key figures sit in wide multi-year
+% tables, and some filings are scanned images. Without the right year, unit,
+% and page, a fluent answer isn't trustworthy — so I designed this assistant
+% around four simple promises."
 % ============================================================================
-\begin{frame}{Why financial reports break normal chatbots}
-\framesubtitle{In finance, getting a fluent sentence isn't enough — you need the right figure, period, unit, and source page.}
+\begin{frame}[t]{Why regular AI chatbots get financial reports wrong}
+\framesubtitle{In finance, a fluent paragraph isn't enough — you need the right figure, period, unit, and page.}
+\vspace{.25cm}
 \begin{columns}[T,onlytextwidth]
   \column{.48\textwidth}
-  \begin{block}{What makes financial PDFs hard}
+  \begin{block}{What makes financial reports difficult}
     \begin{itemize}\tightitems
-      \item Reports span hundreds of pages.
-      \item Metrics sit in dense multi-year tables.
-      \item Scanned filings need OCR before search.
-      \item Missing periods or currency units mislead.
+      \item Reports can run hundreds of pages long.
+      \item Key figures sit inside wide multi-year tables.
+      \item Scanned filings need OCR before they can be searched.
+      \item Leaving out the period or currency unit misleads the reader.
     \end{itemize}
   \end{block}
   \column{.48\textwidth}
-  \begin{alertblock}{Four guarantees of our assistant}
+  \begin{alertblock}{What this assistant does instead}
     \begin{enumerate}\tightitems
-      \item Answer \textbf{only} from retrieved evidence.
-      \item Preserve \textbf{company, period, and unit}.
-      \item Open the \textbf{exact PDF page} in one click.
-      \item \textbf{Refuse safely} when data is missing.
+      \item Answers \textbf{only} from pages found in the files.
+      \item Keeps the \textbf{company, period, and unit} clear.
+      \item Links straight to the \textbf{exact source page}.
+      \item Says \textbf{``not found''} when the files don't cover it.
     \end{enumerate}
   \end{alertblock}
 \end{columns}
-\vspace{.38cm}
-\begin{center}\tikz[baseline=(N.base)]\node[rounded corners=6pt,fill=Navy,text=White,inner sep=10pt,font=\large\bfseries](N){Question \quad$\longrightarrow$\quad Verified Pages \quad$\longrightarrow$\quad Grounded Answer + Clickable Page Link};\end{center}
+\vspace{.55cm}
+\begin{center}\tikz[baseline=(N.base)]\node[rounded corners=6pt,fill=Navy,text=White,inner sep=11pt,font=\large\bfseries](N){Question \quad$\longrightarrow$\quad Matching Pages \quad$\longrightarrow$\quad Clear Answer + Exact Page Link};\end{center}
 \end{frame}
 
 % ============================================================================
-% SLIDE 3 — THE ACTUAL DATASET (~15s)
-% VIDEO CUE: "Before coding, I checked the actual dataset: 14 annual and
-% quarterly PDFs across Adani Green, ReNew, and Waaree. Note that the assignment
-% prompt used fictional example names like Innovate Inc., which aren't in
-% these PDFs — so our system cleanly refuses those instead of hallucinating."
+% SLIDE 3 — WHAT I WORKED WITH (~15s)
+% VIDEO CUE: "My first step was opening the actual dataset instead of assuming
+% what was inside. I found 14 PDFs from three renewable energy companies: Adani
+% Green, ReNew, and Waaree. Notice also that the assignment's fictional sample
+% names like Innovate Inc. aren't in these files, so our chatbot refuses them
+% honestly instead of guessing."
 % ============================================================================
-\begin{frame}{Built around the 14 supplied financial reports}
-\framesubtitle{We inspected the real files first rather than assuming what was inside.}
+\begin{frame}[t]{What I worked with: 14 real financial reports}
+\framesubtitle{I audited the supplied files first so the pipeline handled real formatting, scans, and company names.}
+\vspace{.20cm}
 \begin{columns}[T,onlytextwidth]
-  \column{.54\textwidth}
-  \begin{block}{Companies \& filings covered}
+  \column{.53\textwidth}
+  \begin{block}{Companies \& filings in the dataset}
     \begin{tabularx}{\linewidth}{@{}Xlr@{}}\toprule
     \textbf{Company} & \textbf{Reporting Periods} & \textbf{PDFs}\\\midrule
     Adani Green Energy (AGEL) & FY18--FY25 + Q4 FY25 & 9\\
     ReNew Energy Global PLC & FY22--FY24 Filings & 3\\
     Waaree Energies Limited & FY23--FY24 Reports & 2\\\bottomrule
     \end{tabularx}
+    \vspace{.14cm}
+    \small Covers clean annual reports, multi-column balance sheets, and scanned quarterly filings.
   \end{block}
-  \column{.42\textwidth}
-  \begin{alertblock}{Transparency notes}
+  \column{.43\textwidth}
+  \begin{alertblock}{Two honest things to know upfront}
     \begin{itemize}\tightitems
-      \item Fictional sample companies (\textit{Innovate Inc.}, \textit{Global Corp}) are absent from these PDFs and trigger safe refusal.
-      \item Image OCR (PNG/JPEG) is built and tested, though the supplied dataset contained PDFs only.
+      \item The brief mentions fictional companies (\textit{Innovate Inc.}, \textit{Global Corp}). Because they aren't in these 14 files, the assistant cleanly refuses them.
+      \item Image OCR (PNG/JPEG) is built and tested, though the supplied folder contained PDFs only.
     \end{itemize}
   \end{alertblock}
 \end{columns}
-\vspace{.22cm}
+\vspace{.45cm}
 \begin{center}
-  \pill{Mint}{14 PDFs Audited} \quad
-  \pill{BlueWash}{Native Text + Financial Tables + Scanned OCR} \quad
-  \pill{GoldWash}{All 14 PDFs Live on Vercel Blob}
+  \pill{Mint}{14 PDFs Checked} \qquad
+  \pill{BlueWash}{Text, Tables \& Scanned OCR} \qquad
+  \pill{GoldWash}{All 14 PDFs Hosted Live}
 \end{center}
 \end{frame}
 
 % ============================================================================
-% SLIDE 4 — ARCHITECTURE (~20s)
-% VIDEO CUE: "Our key architectural decision was splitting the pipeline in two.
-% Offline in Python, we extract text, parse tables, run Tesseract OCR on scans,
-% and save a lightweight vector index. Online in Next.js on Vercel, we just
-% embed the user's question, run hybrid search, and ask Gemini to answer with
-% clickable links pointing to the PDFs hosted on Vercel Blob."
+% SLIDE 4 — HOW IT'S BUILT (~20s)
+% VIDEO CUE: "Here is how I structured the system. Heavy PDF parsing and OCR
+% run once offline in Python — extracting text, checking tables, scanning
+% image pages, and building a lightweight search index. The live Next.js app
+% on Vercel simply embeds your question, searches that index, and sends the
+% best pages to Gemini, while citation links open the PDFs stored on Vercel Blob."
 % ============================================================================
-\begin{frame}{Two-stage architecture: heavy PDF work offline, fast chat online}
-\framesubtitle{Keeping heavy OCR libraries and raw PDFs out of Vercel keeps the live app fast and lightweight.}
+\begin{frame}[t]{How it's built: heavy PDF work offline, fast chat online}
+\framesubtitle{Keeping heavy OCR libraries and raw PDFs out of Vercel keeps the live web app fast and lightweight.}
+\vspace{.12cm}
 \centering
-\begin{tikzpicture}[scale=1.32,transform shape,node distance=.26cm and .26cm,>=Stealth]
-  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.05cm,minimum height=.85cm,align=center] (a) {\textbf{14 PDFs}\\\scriptsize offline corpus};
-  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.05cm,minimum height=.85cm,align=center,right=of a] (b) {\textbf{Extract + OCR}\\\scriptsize text, tables, scans};
-  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.05cm,minimum height=.85cm,align=center,right=of b] (c) {\textbf{Chunk + Tag}\\\scriptsize page \& unit info};
-  \node[draw=Teal,fill=Mint,rounded corners=4pt,minimum width=2.05cm,minimum height=.85cm,align=center,right=of c] (d) {\textbf{Embed + Save}\\\scriptsize compact index};
+\begin{tikzpicture}[scale=1.32,transform shape,node distance=.28cm and .28cm,>=Stealth]
+  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.1cm,minimum height=.90cm,align=center] (a) {\textbf{14 PDFs}\\\scriptsize offline files};
+  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.1cm,minimum height=.90cm,align=center,right=of a] (b) {\textbf{Read + OCR}\\\scriptsize text, tables, scans};
+  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=2.1cm,minimum height=.90cm,align=center,right=of b] (c) {\textbf{Chunk + Label}\\\scriptsize keep page \& unit};
+  \node[draw=Teal,fill=Mint,rounded corners=4pt,minimum width=2.1cm,minimum height=.90cm,align=center,right=of c] (d) {\textbf{Save Index}\\\scriptsize vectors + text};
   \draw[->,thick,Teal] (a)--(b);\draw[->,thick,Teal] (b)--(c);\draw[->,thick,Teal] (c)--(d);
-  \node[above=.16cm of b,font=\small\bfseries,color=TealDark] {STAGE 1 — OFFLINE PYTHON PIPELINE};
+  \node[above=.16cm of b,font=\small\bfseries,color=TealDark] {STAGE 1 — OFFLINE PYTHON PREPARATION};
 
-  \node[draw=Line,fill=White,rounded corners=4pt,minimum width=1.85cm,minimum height=.85cm,align=center,below=1.22cm of a] (u) {\textbf{User Chat}\\\scriptsize Next.js UI};
-  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=1.85cm,minimum height=.85cm,align=center,right=.28cm of u] (q) {\textbf{Embed Query}\\\scriptsize follow-up aware};
-  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=1.85cm,minimum height=.85cm,align=center,right=.28cm of q] (r) {\textbf{Hybrid Search}\\\scriptsize vectors + keywords};
-  \node[draw=Teal,fill=Mint,rounded corners=4pt,minimum width=1.95cm,minimum height=.85cm,align=center,right=.28cm of r] (g) {\textbf{Gemini Answer}\\\scriptsize + Blob PDF link};
+  \node[draw=Line,fill=White,rounded corners=4pt,minimum width=1.9cm,minimum height=.90cm,align=center,below=1.25cm of a] (u) {\textbf{User Question}\\\scriptsize browser chat};
+  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=1.9cm,minimum height=.90cm,align=center,right=.28cm of u] (q) {\textbf{Follow-Up + Query}\\\scriptsize embed question};
+  \node[draw=Line,fill=BlueWash,rounded corners=4pt,minimum width=1.9cm,minimum height=.90cm,align=center,right=.28cm of q] (r) {\textbf{Hybrid Search}\\\scriptsize meaning + words};
+  \node[draw=Teal,fill=Mint,rounded corners=4pt,minimum width=2.0cm,minimum height=.90cm,align=center,right=.28cm of r] (g) {\textbf{Gemini Answer}\\\scriptsize + PDF page link};
   \draw[->,thick,Teal] (u)--(q);\draw[->,thick,Teal] (q)--(r);\draw[->,thick,Teal] (r)--(g);
-  \node[below=.16cm of r,font=\small\bfseries,color=Navy] {STAGE 2 — LIVE NEXT.JS APP ON VERCEL};
+  \node[below=.16cm of r,font=\small\bfseries,color=Navy] {STAGE 2 — LIVE NEXT.JS CHATBOT ON VERCEL};
 
-  \draw[->,dashed,thick,Gold] (d.south) -- ++(0,-.50) -| (r.north) node[pos=.18,right,font=\scriptsize,color=Slate]{saved index};
+  \draw[->,dashed,thick,Gold] (d.south) -- ++(0,-.52) -| (r.north) node[pos=.18,right,font=\scriptsize,color=Slate]{prebuilt index};
 \end{tikzpicture}
 \vspace{.35cm}
 \begin{columns}[T,onlytextwidth]
-  \column{.48\textwidth}\begin{block}{Why split it?}OCR binaries, Python libraries, and raw PDFs stay completely out of serverless chat requests.\end{block}
-  \column{.48\textwidth}\begin{block}{Why does PDF viewing still work?}All 14 PDFs sit on public Vercel Blob, so every citation jumps straight to its page.\end{block}
+  \column{.48\textwidth}\begin{block}{Why split it in two?}OCR software, Python tools, and bulky PDFs stay out of every chat request.\end{block}
+  \column{.48\textwidth}\begin{block}{How do PDF links open?}All 14 PDFs sit on public Vercel Blob, so clicking any source opens that page.\end{block}
 \end{columns}
 \end{frame}
 
 % ============================================================================
-% SLIDE 5 — THREE ACCURACY GUARDRAILS (~20s)
-% VIDEO CUE: "To make sure financial numbers stay trustworthy, we built three
-% guardrails: first, extracted tables and OCR scans pass a numeric safety
-% check; second, chunks never cross pages and keep split table headers; third,
-% hybrid search combines meaning plus exact keywords and blocks guessing."
+% SLIDE 5 — HOW I KEPT NUMBERS ACCURATE (~20s)
+% VIDEO CUE: "To stop bad answers before they happen, I focused on three
+% habits: first, double-check every extracted table and scanned page so digits
+% aren't dropped; second, lock chunks to single pages and repeat split table
+% headers; third, combine semantic search with exact keyword matching and build
+% citations directly from backend metadata."
 % ============================================================================
-\begin{frame}{Three guardrails that protect financial accuracy}
-\framesubtitle{Design choices focused on numeric correctness and exact page attribution.}
+\begin{frame}[t]{How I kept numbers accurate and citations honest}
+\framesubtitle{Three straightforward checks that mattered most during ingestion and search.}
+\vspace{.22cm}
 \begin{columns}[T,onlytextwidth]
-  \column{.32\textwidth}
-  \begin{block}{1. Table \& OCR checks}
+  \column{.315\textwidth}
+  \begin{block}{1. Check tables \& scans}
     \begin{itemize}\tightitems
-      \item Extracts tables cleanly, falling back to text if columns drop digits.
-      \item Runs local Tesseract OCR on scans and compares against embedded OCR.
-      \item Tags OCR evidence clearly.
+      \item Extracts tables cleanly, falling back to plain page text if a table drops digits.
+      \item Runs local Tesseract OCR on scans and compares against built-in PDF OCR.
+      \item Marks scanned pages clearly.
     \end{itemize}
   \end{block}
-  \column{.32\textwidth}
-  \begin{block}{2. Page-locked chunks}
+  \column{.315\textwidth}
+  \begin{block}{2. Keep context on the page}
     \begin{itemize}\tightitems
-      \item One PDF page per chunk — zero wrong-page citations.
-      \item Repeats column headers if a long table splits.
-      \item Stores company, period, currency, and Text/OCR labels.
+      \item Never merges text across two different PDF pages.
+      \item Repeats column years if a tall balance sheet splits.
+      \item Tags every piece with company, period, unit, and Text/OCR.
     \end{itemize}
   \end{block}
-  \column{.32\textwidth}
-  \begin{alertblock}{3. Hybrid search \& grounding}
+  \column{.315\textwidth}
+  \begin{alertblock}{3. Search \& stay grounded}
     \begin{itemize}\tightitems
-      \item Blends semantic vectors, exact keywords, and metadata.
-      \item Balances pages for multi-report comparisons.
-      \item Enforces evidence-only answers or clear refusals.
+      \item Mixes meaning search with exact keyword matching.
+      \item Pulls diverse pages for multi-year comparisons.
+      \item Builds links in backend code — never lets the LLM guess URLs.
     \end{itemize}
   \end{alertblock}
 \end{columns}
-\vspace{.22cm}
+\vspace{.45cm}
 \begin{center}
-  \pill{Mint}{Semantic Meaning + Exact Digits} \quad
-  \pill{BlueWash}{Backend-Resolved Citations} \quad
-  \pill{GoldWash}{Zero Free-Form LLM Links}
+  \pill{Mint}{Meaning + Exact Words} \qquad
+  \pill{BlueWash}{Page-Locked Provenance} \qquad
+  \pill{GoldWash}{Backend-Built Source Links}
 \end{center}
 \end{frame}
 
 % ============================================================================
-% SLIDE 6 — WHAT IT HANDLES (~20s)
-% VIDEO CUE: "In testing, we verified four key scenarios directly against the
-% original PDFs: native balance-sheet tables with multi-turn follow-ups,
-% scanned PDFs flagged with an OCR badge, cross-year comparisons that catch
-% restated figures across Waaree's filings, and safe refusals when asked about
-% unsupported companies."
+% SLIDE 6 — WHAT IT CAN ANSWER (~20s)
+% VIDEO CUE: "Here are four real examples I tested straight against the PDFs:
+% first, pulling AGEL's FY25 Total Assets of 1,11,398 crore on page 364 and
+% answering follow-ups on the same table; second, reading scanned Q4 FY25
+% pages with a clear orange OCR badge; third, catching restated prior-year
+% numbers across Waaree's filings; and fourth, refusing cleanly when a company
+% isn't in the dataset."
 % ============================================================================
-\begin{frame}{Four real-world scenarios verified end-to-end}
-\framesubtitle{From clean annual report tables and scanned filings to restatement awareness and safe refusals.}
+\begin{frame}[t]{Real examples checked straight against the PDFs}
+\framesubtitle{Clean tables, follow-ups, scanned filings, restatements, and safe refusals.}
+\vspace{.16cm}
 \begin{columns}[T,onlytextwidth]
   \column{.48\textwidth}
-  \begin{block}{Native tables \& follow-ups}
-    Finds AGEL's Consolidated Total Assets (\textbf{INR 1,11,398 crore} on p. 364) and keeps context on follow-ups like non-current assets.
+  \begin{block}{Balance sheets \& follow-ups}
+    Pulls AGEL's Consolidated Total Assets (\textbf{INR 1,11,398 crore} on p. 364) and carries context when you ask follow-ups about the same sheet.
   \end{block}
-  \vspace{.12cm}
-  \begin{block}{Cross-report restatements}
-    Compares Waaree FY23 vs. FY24 while citing both PDFs and flagging restated comparative figures instead of misreading them.
+  \vspace{.22cm}
+  \begin{block}{Catching restated numbers}
+    Compares Waaree FY23 vs. FY24 while citing both reports and noting where FY23 comparative numbers were restated.
   \end{block}
   \column{.48\textwidth}
-  \begin{alertblock}{Scanned PDFs with OCR badge}
-    Reads scanned AGEL Q4 FY25 results and displays an explicit \pill{GoldWash}{OCR source} pill so users know when figures came from OCR.
+  \begin{alertblock}{Scanned filings with clear OCR tags}
+    Reads scanned AGEL Q4 FY25 pages and adds an orange \pill{GoldWash}{OCR source} badge so anyone reviewing knows the text came from a scan.
   \end{alertblock}
-  \vspace{.12cm}
-  \begin{alertblock}{Missing-evidence refusal}
-    When asked about unsupported entities (\textit{Innovate Inc.}), clearly states no documents exist rather than fabricating numbers.
+  \vspace{.22cm}
+  \begin{alertblock}{Refusing when evidence is missing}
+    If asked about an unlisted company like \textit{Innovate Inc.}, it explains that no matching files exist rather than guessing a figure.
   \end{alertblock}
 \end{columns}
-\source{Also verified document attribution (e.g., correctly identifying \code{renew\_FY24.pdf} as ReNew Energy Global PLC, FY24).}
+\source{Also checks filing attribution accurately (for example, identifying \code{renew\_FY24.pdf} as ReNew Energy Global PLC, FY24).}
 \end{frame}
 
 % ============================================================================
-% SLIDE 7 — LIVE DEMO TRANSITION (~30-45s INCLUDING LIVE BROWSER)
-% VIDEO CUE: "[SWITCH TO LIVE BROWSER HERE!] Let's see it live at
-% financial-rag-assistant-amber.vercel.app. I'll click a sample question, ask
-% a quick follow-up, show the Text vs. OCR source cards underneath, and click
-% the citation link to open the hosted PDF straight at the cited page."
+% SLIDE 7 — LIVE DEMO (~30-45s INCLUDING LIVE BROWSER)
+% VIDEO CUE: "[SWITCH TO LIVE BROWSER DEMO HERE!] Now let's look at the live
+% app at financial-rag-assistant-amber.vercel.app. I'll run a sample question
+% and a follow-up, look at the Text vs. OCR source cards below the answer,
+% and click a citation to open the actual PDF straight at the cited page."
 % ============================================================================
-\begin{frame}{Live demo: chat UI, source cards, and one-click PDF pages}
-\framesubtitle{Every answer links straight to the hosted Vercel Blob PDF at its exact cited page.}
+\begin{frame}[t]{Trying it live: chat, source cards, and one-click PDF pages}
+\framesubtitle{Every answer shows source cards underneath and opens the hosted PDF right at its page.}
+\vspace{.14cm}
 \begin{columns}[T,onlytextwidth]
-  \column{.55\textwidth}
-  \begin{tikzpicture}[scale=1.22,transform shape]
-    \draw[Line,fill=White,rounded corners=6pt] (0,0) rectangle (7.3,4.45);
+  \column{.56\textwidth}
+  \begin{tikzpicture}[scale=1.24,transform shape]
+    \draw[Line,fill=White,rounded corners=6pt] (0,0) rectangle (7.4,4.45);
     \node[anchor=west,font=\small\bfseries,color=Navy] at (.25,4.15){Financial Document RAG Assistant};
-    \draw[Line,fill=BlueWash,rounded corners=4pt] (.35,3.35) rectangle (6.95,3.85);
+    \draw[Line,fill=BlueWash,rounded corners=4pt] (.35,3.35) rectangle (7.05,3.85);
     \node[anchor=west,font=\scriptsize] at (.52,3.59){What were AGEL's Total Assets in FY25?};
-    \draw[Teal,fill=Mint,rounded corners=4pt] (.35,1.95) rectangle (6.95,3.15);
-    \node[anchor=west,font=\scriptsize\bfseries] at (.52,2.87){Evidence-backed answer};
+    \draw[Teal,fill=Mint,rounded corners=4pt] (.35,1.95) rectangle (7.05,3.15);
+    \node[anchor=west,font=\scriptsize\bfseries] at (.52,2.87){Answer from retrieved files};
     \node[anchor=west,font=\scriptsize] at (.52,2.54){Total Assets were INR 1,11,398 crore.};
-    \node[anchor=west,font=\scriptsize,color=TealDark] at (.52,2.18){\underline{[agel\_FY25.pdf, p. 364]} \,(opens at p. 364)};
-    \draw[Line,fill=White,rounded corners=4pt] (.35,.45) rectangle (6.95,1.72);
-    \node[anchor=west,font=\scriptsize\bfseries] at (.52,1.42){Interactive Source Card};
+    \node[anchor=west,font=\scriptsize,color=TealDark] at (.52,2.18){\underline{[agel\_FY25.pdf, p. 364]} \,(opens page 364)};
+    \draw[Line,fill=White,rounded corners=4pt] (.35,.45) rectangle (7.05,1.72);
+    \node[anchor=west,font=\scriptsize\bfseries] at (.52,1.42){Source Card};
     \node[anchor=west,font=\scriptsize] at (.52,1.10){AGEL  |  FY25  |  INR crore  |  Page 364};
-    \node[anchor=west,font=\scriptsize,color=Slate] at (.52,.72){Text badge  -  excerpt + direct PDF link};
+    \node[anchor=west,font=\scriptsize,color=Slate] at (.52,.72){Text badge  —  excerpt + direct PDF link};
   \end{tikzpicture}
-  \column{.41\textwidth}
-  \begin{block}{What to watch in the live UI}
+  \column{.40\textwidth}
+  \begin{block}{In the live browser demo}
     \begin{enumerate}\tightitems
-      \item Suggested starter questions.
-      \item Grounded answer + follow-up turns.
-      \item Source cards with \textbf{Text / OCR} pills.
-      \item Clicking any citation opens the Vercel Blob PDF at \code{\#page=N}.
+      \item Pick a starter question.
+      \item Ask a natural follow-up.
+      \item Check the \textbf{Text / OCR} badge.
+      \item Click to open the PDF at \code{\#page=N}.
     \end{enumerate}
   \end{block}
-  \begin{alertblock}{Live production endpoint}
+  \vspace{.18cm}
+  \begin{alertblock}{Live app link}
     \code{financial-rag-assistant-amber.vercel.app}
   \end{alertblock}
 \end{columns}
 \end{frame}
 
 % ============================================================================
-% SLIDE 8 — ENGINEERING CHOICES & HONEST LIMITS (~20s)
-% VIDEO CUE: "To wrap up the engineering choices: plain Python kept table and
-% OCR rules easy to inspect, compact Gemini embeddings removed the need for an
-% extra vector database while staying fast on Vercel, and API keys stay 100%
-% server-side. On limits, scanned OCR can still carry minor noise — which is
-% why we always surface the OCR badge and direct page link."
+% SLIDE 8 — WHY THIS STACK & TRADE-OFFS (~20s)
+% VIDEO CUE: "To wrap up the engineering side: I chose plain Python over heavy
+% wrapper frameworks so table and OCR behavior stayed completely transparent,
+% used a lightweight Gemini file index on Vercel so we didn't need an external
+% vector DB, and kept all API keys server-side. On limits, shaded scans can
+% still have minor OCR noise — which is why the UI flags OCR clearly."
 % ============================================================================
-\begin{frame}{Practical tech choices — and honest boundaries}
-\framesubtitle{Chosen for transparency, fast Vercel hosting, and easy scaling if the corpus grows.}
+\begin{frame}[t]{Keeping the project simple, clear, and honest}
+\framesubtitle{Practical tool choices and where the current design has clear boundaries.}
+\vspace{.22cm}
 \begin{columns}[T,onlytextwidth]
   \column{.485\textwidth}
-  \begin{block}{Why we picked this stack}
+  \begin{block}{Why I built it this way}
     \begin{itemize}\tightitems
-      \item \textbf{Plain Python + PyMuPDF + Tesseract:} Full control over table checks and zero-cost local OCR.
-      \item \textbf{Compact Gemini vector index:} Fast in-memory search on Vercel with no separate vector DB needed at this scale.
-      \item \textbf{Next.js + Gemini Flash Lite + Blob:} Unified UI/API, server-side keys only, and fast retries on transient errors.
+      \item \textbf{Plain Python + PyMuPDF + Tesseract:} Full visibility into table checks and free local OCR.
+      \item \textbf{Compact file-based Gemini search:} Fast inside Vercel without running a separate vector database.
+      \item \textbf{Next.js + Gemini Flash Lite + Vercel Blob:} One clean app, server-side API keys, and fast PDF page links.
     \end{itemize}
   \end{block}
   \column{.485\textwidth}
-  \begin{alertblock}{Honest scope \& limitations}
+  \begin{alertblock}{Where it has honest limits}
     \begin{itemize}\tightitems
-      \item Complex shaded scans can keep minor OCR noise (flagged openly via the UI OCR badge).
-      \item Supplied dataset held PDFs only (PNG/JPEG OCR is coded and tested separately).
-      \item Automated tests cover ingestion, retrieval, UI, and live Vercel checks; much larger corpora swap cleanly to a hosted vector DB.
+      \item Complex shaded scans can still have minor OCR noise, so the UI tags OCR answers clearly.
+      \item This dataset held PDFs only — image OCR is implemented and tested separately.
+      \item Automated tests cover extraction, search, UI, and live routes; larger corpora swap easily to a hosted vector DB.
     \end{itemize}
   \end{alertblock}
 \end{columns}
-\vspace{.18cm}
-\begin{center}\color{TealDark}\bfseries Priority throughout: verifiable numbers and exact citations over unnecessary complexity.\end{center}
+\vspace{.35cm}
+\begin{center}\color{TealDark}\bfseries Guiding principle: get the numbers and page links right rather than adding extra complexity.\end{center}
 \end{frame}
 
 % ============================================================================
 % SLIDE 9 — CLOSING (~10s)
-% VIDEO CUE: "Thanks for watching! You can try the deployed chatbot live on
-% Vercel or inspect the code and docs on GitHub. Takeaway: a financial answer
-% should always come with proof."
+% VIDEO CUE: "Thanks for watching! You can try the live app on Vercel or check
+% out the code and documentation on GitHub. Main takeaway: every financial
+% answer should come with proof you can verify yourself."
 % ============================================================================
 \setbeamercolor{background canvas}{bg=Navy}
 \setbeamercolor{normal text}{fg=White,bg=Navy}
 \begin{frame}[plain]
 \vspace{1.05cm}
-{\color{Mint}\large\bfseries KEY TAKEAWAY}\par
-\vspace{.3cm}
-{\color{White}\fontsize{34}{40}\selectfont\bfseries A financial answer\\should always come with proof.}\par
+{\color{Mint}\large\bfseries TAKEAWAY}\par
+\vspace{.35cm}
+{\color{White}\fontsize{36}{44}\selectfont\bfseries Every financial answer\\should come with proof.}\par
 \vspace{.45cm}
-{\color{White!85}\Large Find the right report. Keep the period and unit.\\Open the exact page. Refuse when evidence is missing.}\par
+{\color{White!85}\Large Find the right report. Keep the period and unit.\\Open the exact page. Say when evidence is missing.}\par
 \vfill
-{\color{White}\Large\bfseries Thank you}\par
-\vspace{.20cm}
+{\color{White}\Large\bfseries Thank you for watching}\par
+\vspace{.22cm}
 {\color{Mint}\small Live App: https://financial-rag-assistant-amber.vercel.app}\par
 {\color{White!78}\small GitHub: https://github.com/Revanth216/financial-rag-assistant}\par
 \vspace{.45cm}
