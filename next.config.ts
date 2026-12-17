@@ -9,13 +9,18 @@ const nextConfig: NextConfig = {
       "./data/chunks.json",
       "./data/embeddings.f32",
       "./data/manifest.json",
+      "./data/document_urls.json",
     ],
     "/api/health": [
       "./data/chunks.json",
       "./data/embeddings.f32",
       "./data/manifest.json",
+      "./data/document_urls.json",
     ],
-    "/api/documents/[filename]": ["./data/manifest.json"],
+    "/api/documents/[filename]": [
+      "./data/manifest.json",
+      "./data/document_urls.json",
+    ],
   },
   outputFileTracingExcludes: {
     "/**": [

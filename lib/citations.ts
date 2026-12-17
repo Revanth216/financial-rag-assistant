@@ -1,4 +1,7 @@
-import { resolveExternalDocumentUrl } from "./documentStorage";
+import {
+  buildCitationDocumentHref,
+  hasDocumentUrl,
+} from "./documentStorage";
 import type { RetrievedChunk } from "./retrieval";
 import type { CitationSource } from "./types";
 
@@ -47,19 +50,25 @@ export function extractCitedSourceNumbers(answer: string, maxIndex: number): num
 export function formatSourceMarkers(
   answer: string,
   retrieved: RetrievedChunk[],
-  enableDocumentLinks: boolean = Boolean(resolveExternalDocumentUrl("check.pdf"))
+  enableDocumentLinks?: boolean
 ): string {
   return answer.replace(SOURCE_TAG_RE, (tag, contents: string) => {
     const sourceNumbers = contents.match(/\d+/g) || [];
     const locations = sourceNumbers
       .map((raw) => retrieved[Number.parseInt(raw, 10) - 1]?.chunk)
       .filter((chunk): chunk is RetrievedChunk["chunk"] => Boolean(chunk))
-      .map((chunk) => ({
-        label: `${chunk.source_document}, p. ${chunk.page_number}`,
-        href: enableDocumentLinks
-          ? `/api/documents/${encodeURIComponent(chunk.source_document)}#page=${chunk.page_number}`
-          : undefined,
-      }));
+      .map((chunk) => {
+        const allowLink =
+          enableDocumentLinks !== undefined
+            ? enableDocumentLinks
+            : hasDocumentUrl(chunk.source_document);
+        return {
+          label: `${chunk.source_document}, p. ${chunk.page_number}`,
+          href: allowLink
+            ? buildCitationDocumentHref(chunk.source_document, chunk.page_number)
+            : undefined,
+        };
+      });
     const uniqueLocations = Array.from(
       new Map(locations.map((location) => [location.label, location])).values()
     );

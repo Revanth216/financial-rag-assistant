@@ -14,9 +14,16 @@ import {
 import { createChatPostHandler } from "../lib/chatHandler";
 import { handleChatRequest } from "../lib/chatService";
 import {
+  appendPageFragment,
+  buildCitationDocumentHref,
+  clearDocumentUrlCache,
+  hasDocumentUrl,
+  isDocumentStorageConfigured,
   isSafePdfFilename,
+  loadDocumentUrlMap,
   resolveExternalDocumentUrl,
 } from "../lib/documentStorage";
+import { createDocumentGetHandler } from "../lib/documentHandler";
 import { l2Normalize } from "../lib/embeddings";
 import { withSingleTransientRetry } from "../lib/gemini";
 import { clearIndexCache, getIndexStatus, IndexNotReadyError, loadIndex } from "../lib/indexStore";
@@ -132,13 +139,14 @@ test("citations module derives citations strictly from backend metadata", () => 
   // Refusals (grounded=false) must emit 0 citations
   assert.deepEqual(buildCitations(retrieved, false, [1]), []);
 
-  // formatSourceMarkers omits dead /api/documents URLs when external storage is disabled
+  // formatSourceMarkers omits dead /api/documents URLs when explicitly disabled
   const plainMarkers = formatSourceMarkers("Value [SOURCE 1].", retrieved, false);
   assert.ok(!plainMarkers.includes("/api/documents/"));
   assert.match(plainMarkers, /\[[A-Za-z0-9_-]+\.pdf, p\. \d+\]/);
 
   const linkedMarkers = formatSourceMarkers("Value [SOURCE 1].", retrieved, true);
   assert.ok(linkedMarkers.includes("/api/documents/"));
+  assert.match(linkedMarkers, /\?page=\d+#page=\d+\)/);
 });
 
 test("follow-up detection triggers only on conversational references", () => {
@@ -362,4 +370,121 @@ test("resolveExternalDocumentUrl validates filenames and requires HTTPS storage 
     resolveExternalDocumentUrl("agel_FY25.pdf", "https://blob.example.com/pdfs/"),
     "https://blob.example.com/pdfs/agel_FY25.pdf"
   );
+});
+
+test("all 14 manifest PDFs resolve via actual Blob URLs with exact page fragments and precedence", async () => {
+  clearDocumentUrlCache();
+  const manifestPath = path.resolve(process.cwd(), "data/manifest.json");
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf-8")) as {
+    document_hashes: Record<string, string>;
+  };
+  const allPdfs = Object.keys(manifest.document_hashes).sort();
+  assert.equal(allPdfs.length, 14);
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "blob-url-map-"));
+  const origIndexDir = process.env.INDEX_DATA_DIR;
+  const origDocUrls = process.env.DOCUMENT_URLS_JSON;
+  const origBaseUrl = process.env.DOCUMENT_STORAGE_BASE_URL;
+  try {
+    fs.copyFileSync(manifestPath, path.join(tmpDir, "manifest.json"));
+
+    // Unconfigured directory disables document links cleanly and returns 503 on route
+    fs.writeFileSync(
+      path.join(tmpDir, "document_urls.json"),
+      JSON.stringify({ version: "1.0", provider: "vercel_blob", documents: {} })
+    );
+    delete process.env.DOCUMENT_URLS_JSON;
+    delete process.env.DOCUMENT_STORAGE_BASE_URL;
+    process.env.INDEX_DATA_DIR = tmpDir;
+    clearDocumentUrlCache();
+
+    const documentGetHandler = createDocumentGetHandler(tmpDir);
+    assert.equal(isDocumentStorageConfigured({ dataDir: tmpDir }), false);
+    assert.equal(hasDocumentUrl("agel_FY25.pdf", { dataDir: tmpDir }), false);
+
+    const resUnconf = await documentGetHandler(
+      new Request("http://localhost/api/documents/agel_FY25.pdf?page=364"),
+      { params: Promise.resolve({ filename: "agel_FY25.pdf" }) }
+    );
+    assert.equal(resUnconf.status, 503);
+    const bodyUnconf = (await resUnconf.json()) as { code: string };
+    assert.equal(bodyUnconf.code, "DOCUMENT_STORAGE_NOT_CONFIGURED");
+
+    // Populate actual Blob URLs (with distinct paths/hashes so naive filename joining cannot pass)
+    const blobDocuments: Record<string, { url: string }> = {};
+    allPdfs.forEach((fn, idx) => {
+      blobDocuments[fn] = {
+        url: `https://demo123.public.blob.vercel-storage.com/financial-reports/${idx + 10}-${fn}`,
+      };
+    });
+    fs.writeFileSync(
+      path.join(tmpDir, "document_urls.json"),
+      JSON.stringify({ version: "1.0", provider: "vercel_blob", documents: blobDocuments })
+    );
+    clearDocumentUrlCache();
+
+    assert.equal(isDocumentStorageConfigured({ dataDir: tmpDir }), true);
+    const loaded = loadDocumentUrlMap(tmpDir);
+    assert.equal(Object.keys(loaded).length, 14);
+
+    // Every one of the 14 PDFs resolves to its exact Blob URL and preserves ?page=N#page=N on redirect
+    const samplePages: Record<string, number> = {
+      "agel_FY25.pdf": 364,
+      "agel_Q4-FY25.pdf": 21,
+      "waree_FY24.pdf": 238,
+      "waree_FY23.pdf": 182,
+      "renew_FY24.pdf": 115,
+    };
+    for (const fn of allPdfs) {
+      const page = samplePages[fn] || 2;
+      const expectedBase = blobDocuments[fn].url;
+      assert.equal(resolveExternalDocumentUrl(fn, { dataDir: tmpDir }), expectedBase);
+      assert.equal(appendPageFragment(expectedBase, page), `${expectedBase}#page=${page}`);
+      assert.equal(
+        buildCitationDocumentHref(fn, page),
+        `/api/documents/${encodeURIComponent(fn)}?page=${page}#page=${page}`
+      );
+
+      const redirectRes = await documentGetHandler(
+        new Request(`http://localhost/api/documents/${encodeURIComponent(fn)}?page=${page}`),
+        { params: Promise.resolve({ filename: fn }) }
+      );
+      assert.equal(redirectRes.status, 307);
+      assert.equal(redirectRes.headers.get("location"), `${expectedBase}#page=${page}`);
+    }
+
+    // Precedence: DOCUMENT_URLS_JSON overrides data/document_urls.json & DOCUMENT_STORAGE_BASE_URL
+    const overrideUrl = "https://override.public.blob.vercel-storage.com/custom-agel.pdf";
+    assert.equal(
+      resolveExternalDocumentUrl("agel_FY25.pdf", {
+        dataDir: tmpDir,
+        documentUrlsJson: JSON.stringify({ "agel_FY25.pdf": overrideUrl }),
+        baseUrl: "https://fallback.example.com",
+      }),
+      overrideUrl
+    );
+    // Reject invalid/unsafe URLs inside JSON map
+    assert.equal(
+      resolveExternalDocumentUrl("agel_FY25.pdf", {
+        dataDir: "__skip_disk_map__",
+        documentUrlsJson: JSON.stringify({ "agel_FY25.pdf": "http://insecure.example.com/a.pdf" }),
+      }),
+      null
+    );
+    // Path traversal / non-indexed PDF still returns 404
+    const badRes = await documentGetHandler(
+      new Request("http://localhost/api/documents/not_in_corpus.pdf?page=1"),
+      { params: Promise.resolve({ filename: "not_in_corpus.pdf" }) }
+    );
+    assert.equal(badRes.status, 404);
+  } finally {
+    clearDocumentUrlCache();
+    if (origIndexDir === undefined) delete process.env.INDEX_DATA_DIR;
+    else process.env.INDEX_DATA_DIR = origIndexDir;
+    if (origDocUrls === undefined) delete process.env.DOCUMENT_URLS_JSON;
+    else process.env.DOCUMENT_URLS_JSON = origDocUrls;
+    if (origBaseUrl === undefined) delete process.env.DOCUMENT_STORAGE_BASE_URL;
+    else process.env.DOCUMENT_STORAGE_BASE_URL = origBaseUrl;
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });

@@ -24,7 +24,7 @@ NUMBER_RE = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+\.\d+)(?![
 DATE_LIKE_RE = re.compile(r"^\d{2}\.\d{2}(?:\.\d{4})?$")
 
 FORMATTED_DOC_LINK_RE = re.compile(
-    r"\[([A-Za-z0-9_-]+\.pdf),\s*p\.\s*(\d+)\](?:\(/api/documents/[^)]+#page=\d+\))?",
+    r"\[([A-Za-z0-9_-]+\.pdf),\s*p\.\s*(\d+)\](?:\(/api/documents/[^)]+(?:\?page=\d+)?#page=\d+\))?",
     re.IGNORECASE,
 )
 RAW_SOURCE_TAG_RE = re.compile(r"\[([^\]]*\bSOURCES?\b[^\]]*)\]", re.IGNORECASE)

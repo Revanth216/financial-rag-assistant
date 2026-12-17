@@ -13,7 +13,7 @@ export function SourceCard({
 }: SourceCardProps) {
   const isOcr = source.document_type === "OCR";
   const docHref = documentLinksEnabled
-    ? `/api/documents/${encodeURIComponent(source.source_document)}#page=${source.page_number}`
+    ? `/api/documents/${encodeURIComponent(source.source_document)}?page=${source.page_number}#page=${source.page_number}`
     : undefined;
 
   return (

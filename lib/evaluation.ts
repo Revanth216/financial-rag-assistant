@@ -448,7 +448,7 @@ export async function runRetrievalSweep(
 }
 
 const FORMATTED_DOC_LINK_RE =
-  /\[([A-Za-z0-9_-]+\.pdf),\s*p\.\s*(\d+)\](?:\(\/api\/documents\/[^)]+#page=\d+\))?/gi;
+  /\[([A-Za-z0-9_-]+\.pdf),\s*p\.\s*(\d+)\](?:\(\/api\/documents\/[^)]+(?:\?page=\d+)?#page=\d+\))?/gi;
 const RAW_SOURCE_TAG_RE = /\[([^\]]*\bSOURCES?\b[^\]]*)\]/gi;
 const CLAIM_NUMBER_RE = /(?<![\w.])(\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+\.\d+)(?![\w])/g;
 const CLAIM_FACT_CUE_RE =

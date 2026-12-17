@@ -57,16 +57,34 @@ financial-rag-assistant/
 | `GEMINI_EMBEDDING_DIM` | Required | `768` | Must match `manifest.json` (`embedding_dim`). |
 | `GEMINI_CHAT_MODEL` | Required | `gemini-3.5-flash-lite` | Grounded answer generation & follow-up rewrite model. |
 | `RETRIEVAL_TOP_K` | Optional | `8` | Top chunks passed to the LLM per query (`vector=0.80`, `keyword=0.15`, `metadata=0.05`). |
-| `DOCUMENT_STORAGE_BASE_URL` | Optional | `https://...` *(or leave unset)* | HTTPS base URL hosting the PDFs for clickable source links. When unset, PDF links are rendered safely as plain `[file.pdf, p. N]` pills and `/api/documents/[filename]` returns `503 DOCUMENT_STORAGE_NOT_CONFIGURED` so raw PDFs never bloat serverless bundles. |
-| `ASSESSMENT_DATA_DIR` | Local Ingestion Only | `../Assessment_Data` | Read only by offline Python ingestion/verification scripts; excluded from Vercel bundles. |
+| `DOCUMENT_URLS_JSON` | Optional | JSON map *(or `data/document_urls.json`)* | Optional JSON mapping `"<filename>.pdf" -> "https://..."` overriding `data/document_urls.json`. Generated automatically by `npm run blob:upload` with public Vercel Blob URLs (no tokens stored in JSON). |
+| `DOCUMENT_STORAGE_BASE_URL` | Optional | `https://...` *(fallback prefix)* | Fallback HTTPS base URL prefix if neither `DOCUMENT_URLS_JSON` nor `data/document_urls.json` has an entry. When no external URL is configured, PDF links render cleanly as `[file.pdf, p. N]` pills and `/api/documents/[filename]` returns `503 DOCUMENT_STORAGE_NOT_CONFIGURED`. |
+| `VERCEL_OIDC_TOKEN` + `BLOB_STORE_ID` | Local Upload Only *(OIDC, Secret)* | Pulled into `.env.local` via `vercel env pull` | Preferred OIDC credentials for offline `npm run blob:upload` (with `@vercel/blob` `put()`). Never commit `.env.local`. |
+| `BLOB_READ_WRITE_TOKEN` | Local Upload Only *(Fallback Secret)* | Put only in `.env.local` | Fallback read-write token for offline `npm run blob:upload` if OIDC is not used. Never needed in Next.js serverless runtime once `data/document_urls.json` is generated, and never commit to Git. |
+| `ASSESSMENT_DATA_DIR` | Local Ingestion Only | `../Assessment_Data` | Read only by offline Python ingestion/verification & Blob upload scripts; excluded from Git and Vercel bundles. |
+
+## Vercel Blob PDF Setup (Clickable Source Page Links)
+
+1. In your **Vercel Dashboard -> Storage -> Create Database -> Blob**, create a **Public** Blob store (so browser PDF tabs open directly without exposing server tokens).
+2. Connect/authenticate locally in gitignored `.env.local` using either:
+   - **OIDC (Recommended):** `vercel link`, `vercel env pull .env.local`, and ensure `BLOB_STORE_ID=<your-store-id>` is set alongside `VERCEL_OIDC_TOKEN`.
+   - **Token fallback:** add `BLOB_READ_WRITE_TOKEN=<your-token>` into `.env.local`.
+3. Verify locally without uploading:
+   ```bash
+   npm run blob:dry-run
+   ```
+4. Once ready, upload all 14 PDFs (preserving exact filenames and `application/pdf` content type) and write public URLs into `data/document_urls.json`:
+   ```bash
+   npm run blob:upload
+   ```
+5. Commit `data/document_urls.json` (contains only public HTTPS URLs, zero secrets) so `/api/documents/[filename]?page=N#page=N` redirects directly to each PDF's cited `#page=N` in Vercel.
 
 ## Vercel Deployment Checklist
 
-1. Set **Root Directory** to `financial-rag-assistant` (ensures `data/` index files resolve cleanly and parent folders are excluded).
-2. Confirm `data/chunks.json`, `data/embeddings.f32`, and `data/manifest.json` are committed/uploaded with the project, and verify `data/` stays outside `public/`.
-3. Configure the environment variables above in **Vercel Project Settings -> Environment Variables** (Production & Preview).
-4. Optional: If clickable full-PDF tabs are wanted in production, upload the 14 PDFs to HTTPS storage (e.g., Vercel Blob) and set `DOCUMENT_STORAGE_BASE_URL`.
-5. Deploy (`vercel deploy`) and verify live `/api/health` (`ready: true`, `totalChunks: 14909`) and `/api/chat` (`T1`–`T5` + follow-up).
+1. Import the repository into Vercel (Root Directory `/` when repo root is `financial-rag-assistant/`).
+2. Confirm `data/chunks.json`, `data/embeddings.f32`, `data/manifest.json`, and `data/document_urls.json` stay outside `public/`.
+3. Configure `GEMINI_API_KEY`, `INDEX_DATA_DIR=data`, `GEMINI_EMBEDDING_MODEL=gemini-embedding-001`, `GEMINI_EMBEDDING_DIM=768`, and `GEMINI_CHAT_MODEL=gemini-3.5-flash-lite` in **Vercel Project Settings -> Environment Variables**.
+4. Deploy and verify live `/api/health` (`ready: true`, `totalChunks: 14909`) and `/api/chat` (`T1`–`T5` + follow-up + PDF `#page=` links).
 
 ## Production Evaluation Summary (14,909 Chunks)
 

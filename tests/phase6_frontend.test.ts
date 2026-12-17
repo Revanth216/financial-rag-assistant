@@ -75,12 +75,12 @@ test("parseInlineFormatting parses bold text and SOURCE citations without HTML i
   assert.deepEqual(plainRef[1], { type: "source_ref", value: "[agel_FY25.pdf, p. 364]" });
 
   const linkedRef = parseInlineFormatting(
-    "Total Assets [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf#page=364) in FY25."
+    "Total Assets [agel_FY25.pdf, p. 364](/api/documents/agel_FY25.pdf?page=364#page=364) in FY25."
   );
   assert.deepEqual(linkedRef[1], {
     type: "source_ref",
     value: "agel_FY25.pdf, p. 364",
-    href: "/api/documents/agel_FY25.pdf#page=364",
+    href: "/api/documents/agel_FY25.pdf?page=364#page=364",
   });
 });
 

@@ -11,7 +11,9 @@
     "test": "tsc -p tsconfig.test.json && node --test .tmp_test/tests/phase5_rag.test.js .tmp_test/tests/phase6_frontend.test.js .tmp_test/tests/phase7_evaluation.test.js",
     "eval": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js",
     "eval:dev": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js --data-dir data/dev_index --output data/eval_results_dev.json",
-    "eval:prod": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js --data-dir data --output data/eval_results_prod.json"
+    "eval:prod": "tsc -p tsconfig.test.json && node .tmp_test/scripts/run_evaluation.js --data-dir data --output data/eval_results_prod.json",
+    "blob:dry-run": "node scripts/upload_pdfs_to_blob.mjs --dry-run",
+    "blob:upload": "node scripts/upload_pdfs_to_blob.mjs --upload"
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
@@ -25,6 +27,7 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "@vercel/blob": "^2.9.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.8.0"
   }

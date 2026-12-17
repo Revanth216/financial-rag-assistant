@@ -35,3 +35,5 @@ Assessment_Data/
 
 # OS
 .DS_Store
+.vercel
+.env*

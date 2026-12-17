@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getServerConfig } from "@/lib/config";
-import { resolveExternalDocumentUrl } from "@/lib/documentStorage";
+import { isDocumentStorageConfigured } from "@/lib/documentStorage";
 import { getIndexStatus } from "@/lib/indexStore";
 
 export async function GET() {
@@ -18,7 +18,7 @@ export async function GET() {
         indexFormat: cfg.indexFormat,
         retrievalTopK: cfg.retrievalTopK,
         geminiKeyConfigured: cfg.geminiKeyConfigured,
-        documentLinksEnabled: Boolean(resolveExternalDocumentUrl("check.pdf")),
+        documentLinksEnabled: isDocumentStorageConfigured({ dataDir: cfg.indexDataDir }),
       },
       index: {
         ready: idxStatus.ready,

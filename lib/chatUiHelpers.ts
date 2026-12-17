@@ -156,7 +156,7 @@ export function trimHistoryForRequest(
     }));
 }
 
-const INLINE_TOKEN_RE = /(\*\*[^*]+\*\*|\[[^\]]+\.pdf,\s*p\.\s*\d+\]\(\/api\/documents\/[\w%.-]+\.pdf#page=\d+\)|\[[^\]]+\.pdf,\s*p\.\s*\d+\]|\[SOURCES?\s*[0-9,\s]+\]|\[[^\]]*\bSOURCES?\b[^\]]*\])/gi;
+const INLINE_TOKEN_RE = /(\*\*[^*]+\*\*|\[[^\]]+\.pdf,\s*p\.\s*\d+\]\(\/api\/documents\/[\w%.-]+\.pdf(?:\?page=\d+)?#page=\d+\)|\[[^\]]+\.pdf,\s*p\.\s*\d+\]|\[SOURCES?\s*[0-9,\s]+\]|\[[^\]]*\bSOURCES?\b[^\]]*\])/gi;
 
 export function parseInlineFormatting(line: string): InlineSegment[] {
   if (!line) return [];

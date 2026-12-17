@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "provider": "vercel_blob",
+  "uploaded_at": "2026-12-17T16:27:57.052Z",
+  "documents": {
+    "agel_FY18.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY18.pdf",
+      "pathname": "financial-reports/agel_FY18.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 2933395,
+      "sha256": "1bffd0ddcd773fa2220b54ae6f8a5dfc31a47ce57b9e1126dcab6a33c59c7c24"
+    },
+    "agel_FY19.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY19.pdf",
+      "pathname": "financial-reports/agel_FY19.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 4961462,
+      "sha256": "3aae9cfd631ec2bef0a483f8f9b65c64e63ab11d7467de255bf6aba4054e8b7c"
+    },
+    "agel_FY20.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY20.pdf",
+      "pathname": "financial-reports/agel_FY20.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 5240313,
+      "sha256": "25ac91cc1264d0f7a050659c69b938e8a6d6a8fee54c2b7616603cbd440ecfdf"
+    },
+    "agel_FY21.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY21.pdf",
+      "pathname": "financial-reports/agel_FY21.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 11609734,
+      "sha256": "3cbe9350aa995349b07746f5e3baaeee0e55b8f04adf40c1a841d6c8e9f27f98"
+    },
+    "agel_FY22.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY22.pdf",
+      "pathname": "financial-reports/agel_FY22.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 24476111,
+      "sha256": "4ea943d5eafa31ff0fb4cb29b4532612f7df6ad651fc06500c393f934961d67b"
+    },
+    "agel_FY23.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY23.pdf",
+      "pathname": "financial-reports/agel_FY23.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 7899468,
+      "sha256": "b1e9d1d273a854d014d6327899f82d4ecc18ad27c004023bf7ec3abf2d5c1416"
+    },
+    "agel_FY24.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY24.pdf",
+      "pathname": "financial-reports/agel_FY24.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 13877936,
+      "sha256": "edd0e0f76202350184da02a7ab3c32605d52067276d640ec1d379a69a655dcbc"
+    },
+    "agel_FY25.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_FY25.pdf",
+      "pathname": "financial-reports/agel_FY25.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 12370520,
+      "sha256": "26400bd6ae2c3e12cf4c88943f2db3e6c91f37a53382f61abab55f14bb0b8e2d"
+    },
+    "agel_Q4-FY25.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/agel_Q4-FY25.pdf",
+      "pathname": "financial-reports/agel_Q4-FY25.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 3448273,
+      "sha256": "b056d19cd10c12ab5a1f6c8de1e3cb47944d96c8b4165dcd523213e59039b44a"
+    },
+    "renew_FY22.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/renew_FY22.pdf",
+      "pathname": "financial-reports/renew_FY22.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 2458174,
+      "sha256": "93dd93edbcb29509e5af9c0f2c759325cecccd3361777d3ecbb46c3fdd094a4c"
+    },
+    "renew_FY23.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/renew_FY23.pdf",
+      "pathname": "financial-reports/renew_FY23.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 11455541,
+      "sha256": "c9bea9702e0de973161492862dceb328ee4a810cace8a4178254129e8c5b1de7"
+    },
+    "renew_FY24.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/renew_FY24.pdf",
+      "pathname": "financial-reports/renew_FY24.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 5572193,
+      "sha256": "e8e7dab6db353c9b29c455be009d9e58624320dcbe00daa265fa2aeaeb50ee31"
+    },
+    "waree_FY23.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/waree_FY23.pdf",
+      "pathname": "financial-reports/waree_FY23.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 5989285,
+      "sha256": "bcc60ac683f66aa9f79fb46acc3d1761f230c826b0158a8938f4245768c4e907"
+    },
+    "waree_FY24.pdf": {
+      "url": "https://wptg6morff7f8y2p.public.blob.vercel-storage.com/financial-reports/waree_FY24.pdf",
+      "pathname": "financial-reports/waree_FY24.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 9821111,
+      "sha256": "e963c5839202dae9587b5d54a0c90051520cd66e0fcc2228bb6709d92c6ae291"
+    }
+  }
+}
